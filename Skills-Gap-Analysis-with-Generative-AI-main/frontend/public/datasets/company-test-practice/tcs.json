@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the time complexity of searching an element in a balanced binary search tree?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "correctAnswer": "O(log n)",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which data structure is used internally in recursion?",
+    "options": [
+      "Linked List",
+      "Heap",
+      "Queue",
+      "Stack"
+    ],
+    "correctAnswer": "Stack",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is the worst-case time complexity of Binary Search?",
+    "options": [
+      "O(n log n)",
+      "O(log n)",
+      "O(1)",
+      "O(n)"
+    ],
+    "correctAnswer": "O(log n)",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which normal form eliminates partial dependency?",
+    "options": [
+      "BCNF",
+      "3NF",
+      "Second Normal Form (2NF)",
+      "1NF"
+    ],
+    "correctAnswer": "Second Normal Form (2NF)",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "What does ACID property 'Atomicity' ensure?",
+    "options": [
+      "Transaction executes completely or not at all",
+      "Data is encrypted",
+      "Parallel execution",
+      "Queries run faster"
+    ],
+    "correctAnswer": "Transaction executes completely or not at all",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which scheduling algorithm gives minimum average waiting time?",
+    "options": [
+      "FCFS",
+      "Round Robin",
+      "Priority Scheduling",
+      "Shortest Job First"
+    ],
+    "correctAnswer": "Shortest Job First",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is a deadlock?",
+    "options": [
+      "Processes waiting indefinitely for resources",
+      "Network failure",
+      "CPU overheating",
+      "Memory overflow"
+    ],
+    "correctAnswer": "Processes waiting indefinitely for resources",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which traversal gives sorted output in a BST?",
+    "options": [
+      "Postorder",
+      "Inorder Traversal",
+      "Level Order",
+      "Preorder"
+    ],
+    "correctAnswer": "Inorder Traversal",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is the default port number of HTTP?",
+    "options": [
+      "21",
+      "25",
+      "80",
+      "443"
+    ],
+    "correctAnswer": "80",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which OS concept allows multiple programs to run simultaneously?",
+    "options": [
+      "Buffering",
+      "Spooling",
+      "Multitasking",
+      "Caching"
+    ],
+    "correctAnswer": "Multitasking",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which data structure works on FIFO principle?",
+    "options": [
+      "Graph",
+      "Queue",
+      "Stack",
+      "Tree"
+    ],
+    "correctAnswer": "Queue",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which SQL clause is used to remove duplicate rows?",
+    "options": [
+      "HAVING",
+      "GROUP BY",
+      "ORDER BY",
+      "DISTINCT"
+    ],
+    "correctAnswer": "DISTINCT",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is normalization in DBMS?",
+    "options": [
+      "Reducing redundancy in tables",
+      "Encrypting data",
+      "Increasing storage",
+      "Faster hardware access"
+    ],
+    "correctAnswer": "Reducing redundancy in tables",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which algorithm is used to find shortest path in weighted graphs?",
+    "options": [
+      "Dijkstra\u2019s Algorithm",
+      "BFS",
+      "DFS",
+      "Kruskal"
+    ],
+    "correctAnswer": "Dijkstra\u2019s Algorithm",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which layer of OSI model handles routing?",
+    "options": [
+      "Network Layer",
+      "Transport Layer",
+      "Application Layer",
+      "Session Layer"
+    ],
+    "correctAnswer": "Network Layer",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is polymorphism in OOP?",
+    "options": [
+      "Inheritance removal",
+      "Memory allocation",
+      "Data hiding",
+      "Same interface with different implementations"
+    ],
+    "correctAnswer": "Same interface with different implementations",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which keyword is used for inheritance in Java?",
+    "options": [
+      "extends",
+      "implements",
+      "super",
+      "inherits"
+    ],
+    "correctAnswer": "extends",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is a primary key?",
+    "options": [
+      "Encrypted column",
+      "Temporary value",
+      "Unique identifier for table records",
+      "Duplicate field"
+    ],
+    "correctAnswer": "Unique identifier for table records",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which sorting algorithm is stable?",
+    "options": [
+      "Merge Sort",
+      "Selection Sort",
+      "Heap Sort",
+      "Quick Sort"
+    ],
+    "correctAnswer": "Merge Sort",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is the function of DNS?",
+    "options": [
+      "Encrypt data",
+      "Transfer files",
+      "Translate domain names to IP addresses",
+      "Store databases"
+    ],
+    "correctAnswer": "Translate domain names to IP addresses",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which memory is volatile?",
+    "options": [
+      "Hard Disk",
+      "SSD",
+      "RAM",
+      "ROM"
+    ],
+    "correctAnswer": "RAM",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is a thread?",
+    "options": [
+      "Network protocol",
+      "Lightweight unit of process execution",
+      "Database connection",
+      "Complete program"
+    ],
+    "correctAnswer": "Lightweight unit of process execution",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which join returns matching rows from both tables?",
+    "options": [
+      "FULL JOIN",
+      "INNER JOIN",
+      "LEFT JOIN",
+      "RIGHT JOIN"
+    ],
+    "correctAnswer": "INNER JOIN",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is encapsulation?",
+    "options": [
+      "Binding data and methods together",
+      "Parallel execution",
+      "Multiple inheritance",
+      "Code duplication"
+    ],
+    "correctAnswer": "Binding data and methods together",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which protocol is used for secure communication?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "HTTPS"
+    ],
+    "correctAnswer": "HTTPS",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is time complexity of BFS?",
+    "options": [
+      "O(E log V)",
+      "O(V + E)",
+      "O(V^2)",
+      "O(log V)"
+    ],
+    "correctAnswer": "O(V + E)",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which structure is used for function calls?",
+    "options": [
+      "Call Stack",
+      "Array",
+      "Heap",
+      "Queue"
+    ],
+    "correctAnswer": "Call Stack",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is hashing used for?",
+    "options": [
+      "Sorting only",
+      "Compression only",
+      "Encryption only",
+      "Fast data lookup"
+    ],
+    "correctAnswer": "Fast data lookup",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which operator is used for pointer dereferencing in C?",
+    "options": [
+      "*",
+      "&",
+      "%",
+      "#"
+    ],
+    "correctAnswer": "*",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is a foreign key?",
+    "options": [
+      "Field referencing primary key of another table",
+      "Temporary key",
+      "Encrypted key",
+      "Duplicate key"
+    ],
+    "correctAnswer": "Field referencing primary key of another table",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which concept supports code reusability?",
+    "options": [
+      "Compilation",
+      "Linking",
+      "Inheritance",
+      "Execution"
+    ],
+    "correctAnswer": "Inheritance",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is load balancing?",
+    "options": [
+      "Blocking traffic",
+      "Deleting logs",
+      "Encrypting data",
+      "Distributing workload across servers"
+    ],
+    "correctAnswer": "Distributing workload across servers",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which HTTP status code indicates success?",
+    "options": [
+      "404",
+      "200",
+      "500",
+      "301"
+    ],
+    "correctAnswer": "200",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which algorithm technique solves overlapping subproblems?",
+    "options": [
+      "Dynamic Programming",
+      "Divide only",
+      "Greedy Method",
+      "Linear Search"
+    ],
+    "correctAnswer": "Dynamic Programming",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is virtual memory?",
+    "options": [
+      "Register memory",
+      "GPU memory",
+      "Cache memory",
+      "Using disk as extension of RAM"
+    ],
+    "correctAnswer": "Using disk as extension of RAM",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which data structure represents hierarchical relationships?",
+    "options": [
+      "Array",
+      "Tree",
+      "Queue",
+      "Stack"
+    ],
+    "correctAnswer": "Tree",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which command is used to compile Java code?",
+    "options": [
+      "compile",
+      "run",
+      "java",
+      "javac"
+    ],
+    "correctAnswer": "javac",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is exception handling?",
+    "options": [
+      "Debugging hardware",
+      "Compiling programs",
+      "Optimizing memory",
+      "Managing runtime errors"
+    ],
+    "correctAnswer": "Managing runtime errors",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which protocol sends emails?",
+    "options": [
+      "FTP",
+      "SNMP",
+      "SMTP",
+      "HTTP"
+    ],
+    "correctAnswer": "SMTP",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is abstraction?",
+    "options": [
+      "Showing essential features while hiding details",
+      "Memory allocation",
+      "Code duplication",
+      "Compilation"
+    ],
+    "correctAnswer": "Showing essential features while hiding details",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which structure allows dynamic memory allocation?",
+    "options": [
+      "Stack",
+      "Array",
+      "Linked List",
+      "Queue"
+    ],
+    "correctAnswer": "Linked List",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which SQL command modifies existing data?",
+    "options": [
+      "DROP",
+      "CREATE",
+      "UPDATE",
+      "ALTER"
+    ],
+    "correctAnswer": "UPDATE",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is concurrency?",
+    "options": [
+      "Multiple tasks progressing simultaneously",
+      "Compilation",
+      "Sequential processing",
+      "Single execution"
+    ],
+    "correctAnswer": "Multiple tasks progressing simultaneously",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which algorithm uses divide and conquer?",
+    "options": [
+      "Bubble Sort",
+      "Insertion Sort",
+      "Merge Sort",
+      "Linear Search"
+    ],
+    "correctAnswer": "Merge Sort",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which key uniquely identifies rows?",
+    "options": [
+      "Foreign Key",
+      "Alternate Key",
+      "Primary Key",
+      "Composite Key"
+    ],
+    "correctAnswer": "Primary Key",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is API?",
+    "options": [
+      "Compiler",
+      "Interface for software communication",
+      "Database",
+      "Operating System"
+    ],
+    "correctAnswer": "Interface for software communication",
+    "difficulty": "medium",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which memory allocation occurs at runtime?",
+    "options": [
+      "Heap memory",
+      "ROM",
+      "Cache",
+      "Register"
+    ],
+    "correctAnswer": "Heap memory",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "What is cloud computing?",
+    "options": [
+      "Delivering computing services over internet",
+      "Hardware assembly",
+      "Local storage",
+      "Offline processing"
+    ],
+    "correctAnswer": "Delivering computing services over internet",
+    "difficulty": "hard",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which testing verifies individual components?",
+    "options": [
+      "Acceptance Testing",
+      "Unit Testing",
+      "Integration Removal",
+      "System Testing"
+    ],
+    "correctAnswer": "Unit Testing",
+    "difficulty": "easy",
+    "topic": "TCS"
+  },
+  {
+    "question": "Which DevOps practice automates code integration?",
+    "options": [
+      "Code Freeze",
+      "Waterfall Model",
+      "Manual Deployment",
+      "Continuous Integration"
+    ],
+    "correctAnswer": "Continuous Integration",
+    "difficulty": "easy",
+    "topic": "TCS"
+  }
+]

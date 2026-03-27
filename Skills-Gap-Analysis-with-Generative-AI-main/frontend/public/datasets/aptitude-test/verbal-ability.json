@@ -1,0 +1,602 @@
+[
+  {
+    "question": "Choose synonym of 'Rapid'.",
+    "options": [
+      "Slow",
+      "Weak",
+      "Late",
+      "Fast"
+    ],
+    "correctAnswer": "Fast",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Antonym of 'Expand'?",
+    "options": [
+      "Increase",
+      "Contract",
+      "Grow",
+      "Stretch"
+    ],
+    "correctAnswer": "Contract",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Correct spelling?",
+    "options": [
+      "Accomodation",
+      "Acommodation",
+      "Acomodation",
+      "Accommodation"
+    ],
+    "correctAnswer": "Accommodation",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Fill: She ___ to school daily.",
+    "options": [
+      "going",
+      "gone",
+      "go",
+      "goes"
+    ],
+    "correctAnswer": "goes",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Meaning of 'Optimistic'?",
+    "options": [
+      "Angry",
+      "Fearful",
+      "Hopeful",
+      "Sad"
+    ],
+    "correctAnswer": "Hopeful",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Choose correct article: ___ apple.",
+    "options": [
+      "No article",
+      "The",
+      "An",
+      "A"
+    ],
+    "correctAnswer": "An",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Plural of 'Child'?",
+    "options": [
+      "Childrens",
+      "Childs",
+      "Children",
+      "Childes"
+    ],
+    "correctAnswer": "Children",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Past tense of 'Run'?",
+    "options": [
+      "Running",
+      "Ran",
+      "Runed",
+      "Runs"
+    ],
+    "correctAnswer": "Ran",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Synonym of 'Begin'?",
+    "options": [
+      "Stop",
+      "End",
+      "Start",
+      "Close"
+    ],
+    "correctAnswer": "Start",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Antonym of 'Ancient'?",
+    "options": [
+      "Old",
+      "Modern",
+      "Historic",
+      "Past"
+    ],
+    "correctAnswer": "Modern",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Fill: They have ___ their work.",
+    "options": [
+      "completing",
+      "completed",
+      "completes",
+      "complete"
+    ],
+    "correctAnswer": "completed",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Meaning of 'Brief'?",
+    "options": [
+      "Long",
+      "Wide",
+      "Big",
+      "Short"
+    ],
+    "correctAnswer": "Short",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Choose correct sentence.",
+    "options": [
+      "She is taller than me.",
+      "She is tall me",
+      "She tall than me",
+      "She taller me"
+    ],
+    "correctAnswer": "She is taller than me.",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Opposite of 'Victory'?",
+    "options": [
+      "Gain",
+      "Defeat",
+      "Win",
+      "Success"
+    ],
+    "correctAnswer": "Defeat",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Synonym of 'Smart'?",
+    "options": [
+      "Lazy",
+      "Weak",
+      "Slow",
+      "Intelligent"
+    ],
+    "correctAnswer": "Intelligent",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Correct preposition: afraid ___ dogs.",
+    "options": [
+      "on",
+      "of",
+      "with",
+      "from"
+    ],
+    "correctAnswer": "of",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Meaning of 'Accurate'?",
+    "options": [
+      "Rough",
+      "Wrong",
+      "Correct",
+      "Late"
+    ],
+    "correctAnswer": "Correct",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Choose adjective.",
+    "options": [
+      "Run",
+      "Quickly",
+      "Jump",
+      "Beautiful"
+    ],
+    "correctAnswer": "Beautiful",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Verb in sentence: 'He writes fast.'",
+    "options": [
+      "writes",
+      "none",
+      "fast",
+      "He"
+    ],
+    "correctAnswer": "writes",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Plural of 'Mouse'?",
+    "options": [
+      "Mouses",
+      "Mousees",
+      "Mice",
+      "Mices"
+    ],
+    "correctAnswer": "Mice",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Fill blank: I ___ a car.",
+    "options": [
+      "having",
+      "has",
+      "haded",
+      "have"
+    ],
+    "correctAnswer": "have",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Synonym of 'Calm'?",
+    "options": [
+      "Loud",
+      "Wild",
+      "Peaceful",
+      "Angry"
+    ],
+    "correctAnswer": "Peaceful",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Antonym of 'Accept'?",
+    "options": [
+      "Allow",
+      "Reject",
+      "Permit",
+      "Agree"
+    ],
+    "correctAnswer": "Reject",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Correct tense: She ___ dinner now.",
+    "options": [
+      "cook",
+      "cooks",
+      "is cooking",
+      "cooked"
+    ],
+    "correctAnswer": "is cooking",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Meaning of 'Generous'?",
+    "options": [
+      "Selfish",
+      "Rude",
+      "Kind",
+      "Greedy"
+    ],
+    "correctAnswer": "Kind",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Choose noun.",
+    "options": [
+      "Quick",
+      "Table",
+      "Run",
+      "Slowly"
+    ],
+    "correctAnswer": "Table",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Opposite of 'Increase'?",
+    "options": [
+      "Rise",
+      "Expand",
+      "Grow",
+      "Decrease"
+    ],
+    "correctAnswer": "Decrease",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Correct form: He ___ finished.",
+    "options": [
+      "having",
+      "had",
+      "have",
+      "has"
+    ],
+    "correctAnswer": "has",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Synonym of 'Brave'?",
+    "options": [
+      "Weak",
+      "Shy",
+      "Fearful",
+      "Courageous"
+    ],
+    "correctAnswer": "Courageous",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Meaning of 'Lazy'?",
+    "options": [
+      "Fast",
+      "Unwilling to work",
+      "Active",
+      "Energetic"
+    ],
+    "correctAnswer": "Unwilling to work",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "How does Verbal Ability impact efficiency in Aptitude Test?",
+    "options": [
+      "By making it harder for teams to collaborate",
+      "By optimizing resource allocation and reducing waste",
+      "By increasing the cost of operations",
+      "It has no impact"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Which of the following is a common misconception about Verbal Ability?",
+    "options": [
+      "That it improves results over time",
+      "That it is an essential part of {topic}",
+      "That it can be implemented without proper planning",
+      "That it requires skilled professionals"
+    ],
+    "correctAnswer": "That it can be implemented without proper planning",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "What is the most critical factor for success in Verbal Ability?",
+    "options": [
+      "Having the most expensive tools",
+      "Consistent practice and continuous learning",
+      "Relying solely on theoretical knowledge",
+      "Working alone without feedback"
+    ],
+    "correctAnswer": "Consistent practice and continuous learning",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "In a professional setting, Verbal Ability is best used for:",
+    "options": [
+      "Slowing down the development lifecycle",
+      "Enhancing the overall quality and reliability of work",
+      "Creating unnecessary documentation",
+      "Replacing all manual processes"
+    ],
+    "correctAnswer": "Enhancing the overall quality and reliability of work",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "A common pitfall in Verbal Ability implementation is:",
+    "options": [
+      "Training the workforce effectively",
+      "Collaborating with stakeholders",
+      "Setting realistic goals",
+      "Failing to account for unique organizational needs"
+    ],
+    "correctAnswer": "Failing to account for unique organizational needs",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "How does Verbal Ability impact efficiency in Aptitude Test?",
+    "options": [
+      "It has no impact",
+      "By increasing the cost of operations",
+      "By making it harder for teams to collaborate",
+      "By optimizing resource allocation and reducing waste"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Which of the following is a common misconception about Verbal Ability?",
+    "options": [
+      "That it improves results over time",
+      "That it can be implemented without proper planning",
+      "That it requires skilled professionals",
+      "That it is an essential part of {topic}"
+    ],
+    "correctAnswer": "That it can be implemented without proper planning",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "What is the most critical factor for success in Verbal Ability?",
+    "options": [
+      "Relying solely on theoretical knowledge",
+      "Working alone without feedback",
+      "Consistent practice and continuous learning",
+      "Having the most expensive tools"
+    ],
+    "correctAnswer": "Consistent practice and continuous learning",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "In a professional setting, Verbal Ability is best used for:",
+    "options": [
+      "Enhancing the overall quality and reliability of work",
+      "Replacing all manual processes",
+      "Slowing down the development lifecycle",
+      "Creating unnecessary documentation"
+    ],
+    "correctAnswer": "Enhancing the overall quality and reliability of work",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "A common pitfall in Verbal Ability implementation is:",
+    "options": [
+      "Setting realistic goals",
+      "Failing to account for unique organizational needs",
+      "Collaborating with stakeholders",
+      "Training the workforce effectively"
+    ],
+    "correctAnswer": "Failing to account for unique organizational needs",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "How does Verbal Ability impact efficiency in Aptitude Test?",
+    "options": [
+      "By optimizing resource allocation and reducing waste",
+      "It has no impact",
+      "By increasing the cost of operations",
+      "By making it harder for teams to collaborate"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Which of the following is a common misconception about Verbal Ability?",
+    "options": [
+      "That it can be implemented without proper planning",
+      "That it is an essential part of {topic}",
+      "That it requires skilled professionals",
+      "That it improves results over time"
+    ],
+    "correctAnswer": "That it can be implemented without proper planning",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "What is the most critical factor for success in Verbal Ability?",
+    "options": [
+      "Consistent practice and continuous learning",
+      "Having the most expensive tools",
+      "Working alone without feedback",
+      "Relying solely on theoretical knowledge"
+    ],
+    "correctAnswer": "Consistent practice and continuous learning",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "In a professional setting, Verbal Ability is best used for:",
+    "options": [
+      "Slowing down the development lifecycle",
+      "Replacing all manual processes",
+      "Enhancing the overall quality and reliability of work",
+      "Creating unnecessary documentation"
+    ],
+    "correctAnswer": "Enhancing the overall quality and reliability of work",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "A common pitfall in Verbal Ability implementation is:",
+    "options": [
+      "Failing to account for unique organizational needs",
+      "Training the workforce effectively",
+      "Collaborating with stakeholders",
+      "Setting realistic goals"
+    ],
+    "correctAnswer": "Failing to account for unique organizational needs",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "How does Verbal Ability impact efficiency in Aptitude Test?",
+    "options": [
+      "It has no impact",
+      "By making it harder for teams to collaborate",
+      "By increasing the cost of operations",
+      "By optimizing resource allocation and reducing waste"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "Which of the following is a common misconception about Verbal Ability?",
+    "options": [
+      "That it is an essential part of {topic}",
+      "That it requires skilled professionals",
+      "That it can be implemented without proper planning",
+      "That it improves results over time"
+    ],
+    "correctAnswer": "That it can be implemented without proper planning",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "What is the most critical factor for success in Verbal Ability?",
+    "options": [
+      "Having the most expensive tools",
+      "Consistent practice and continuous learning",
+      "Working alone without feedback",
+      "Relying solely on theoretical knowledge"
+    ],
+    "correctAnswer": "Consistent practice and continuous learning",
+    "difficulty": "medium",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "In a professional setting, Verbal Ability is best used for:",
+    "options": [
+      "Slowing down the development lifecycle",
+      "Replacing all manual processes",
+      "Creating unnecessary documentation",
+      "Enhancing the overall quality and reliability of work"
+    ],
+    "correctAnswer": "Enhancing the overall quality and reliability of work",
+    "difficulty": "hard",
+    "topic": "Verbal Ability"
+  },
+  {
+    "question": "A common pitfall in Verbal Ability implementation is:",
+    "options": [
+      "Training the workforce effectively",
+      "Collaborating with stakeholders",
+      "Setting realistic goals",
+      "Failing to account for unique organizational needs"
+    ],
+    "correctAnswer": "Failing to account for unique organizational needs",
+    "difficulty": "easy",
+    "topic": "Verbal Ability"
+  }
+]

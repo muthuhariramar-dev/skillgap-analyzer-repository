@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is mobile app development?",
+    "options": [
+      "Managing servers",
+      "Building desktop hardware",
+      "Creating applications for smartphones and tablets",
+      "Designing databases"
+    ],
+    "correctAnswer": "Creating applications for smartphones and tablets",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "Which language is primarily used for Android development?",
+    "options": [
+      "Kotlin",
+      "Python",
+      "Swift",
+      "Ruby"
+    ],
+    "correctAnswer": "Kotlin",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "Which language is commonly used for iOS development?",
+    "options": [
+      "C#",
+      "PHP",
+      "Java",
+      "Swift"
+    ],
+    "correctAnswer": "Swift",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is Android Studio?",
+    "options": [
+      "Version control system",
+      "Cloud platform",
+      "Database tool",
+      "Official IDE for Android app development"
+    ],
+    "correctAnswer": "Official IDE for Android app development",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is Xcode?",
+    "options": [
+      "Apple\u2019s IDE for iOS development",
+      "Cloud storage tool",
+      "Web browser",
+      "Android emulator"
+    ],
+    "correctAnswer": "Apple\u2019s IDE for iOS development",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is an APK file?",
+    "options": [
+      "iOS app file",
+      "Database file",
+      "Android application package file",
+      "Image format"
+    ],
+    "correctAnswer": "Android application package file",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is an IPA file?",
+    "options": [
+      "iOS application package file",
+      "Video format",
+      "Android build file",
+      "Backup archive"
+    ],
+    "correctAnswer": "iOS application package file",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is a mobile emulator?",
+    "options": [
+      "Software that simulates a mobile device",
+      "Database engine",
+      "Cloud server",
+      "Security scanner"
+    ],
+    "correctAnswer": "Software that simulates a mobile device",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is responsive design?",
+    "options": [
+      "Data encryption",
+      "Fixed layout design",
+      "UI adapting to different screen sizes",
+      "Server optimization"
+    ],
+    "correctAnswer": "UI adapting to different screen sizes",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is Flutter?",
+    "options": [
+      "Operating system",
+      "Database system",
+      "Web server",
+      "UI toolkit for building cross-platform apps"
+    ],
+    "correctAnswer": "UI toolkit for building cross-platform apps",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "Which language does Flutter use?",
+    "options": [
+      "Swift",
+      "Java",
+      "Go",
+      "Dart"
+    ],
+    "correctAnswer": "Dart",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is React Native?",
+    "options": [
+      "Operating system",
+      "Framework for building mobile apps using JavaScript",
+      "Cloud provider",
+      "Database framework"
+    ],
+    "correctAnswer": "Framework for building mobile apps using JavaScript",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is cross-platform development?",
+    "options": [
+      "Single-device coding",
+      "Building apps for multiple platforms using one codebase",
+      "Hardware programming",
+      "Backend hosting"
+    ],
+    "correctAnswer": "Building apps for multiple platforms using one codebase",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is native app development?",
+    "options": [
+      "Web hosting",
+      "Database tuning",
+      "Cloud computing",
+      "Building apps specifically for one platform"
+    ],
+    "correctAnswer": "Building apps specifically for one platform",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is UI in mobile apps?",
+    "options": [
+      "Server logic",
+      "Database schema",
+      "Network routing",
+      "User Interface elements users interact with"
+    ],
+    "correctAnswer": "User Interface elements users interact with",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is UX?",
+    "options": [
+      "Overall user experience while using an app",
+      "Hardware configuration",
+      "Server deployment",
+      "Code optimization"
+    ],
+    "correctAnswer": "Overall user experience while using an app",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is an activity in Android?",
+    "options": [
+      "Network request",
+      "Background service",
+      "A single screen with user interface",
+      "Database table"
+    ],
+    "correctAnswer": "A single screen with user interface",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is a fragment in Android?",
+    "options": [
+      "Server module",
+      "Reusable portion of UI within an activity",
+      "App installer",
+      "Cloud function"
+    ],
+    "correctAnswer": "Reusable portion of UI within an activity",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is an intent in Android?",
+    "options": [
+      "Security rule",
+      "Message used to communicate between components",
+      "Database query",
+      "UI layout"
+    ],
+    "correctAnswer": "Message used to communicate between components",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is SDK?",
+    "options": [
+      "Software Development Kit",
+      "Server Deployment Kit",
+      "System Disk Kernel",
+      "Secure Data Key"
+    ],
+    "correctAnswer": "Software Development Kit",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is API in mobile development?",
+    "options": [
+      "Database schema",
+      "Device hardware",
+      "Interface allowing apps to communicate with services",
+      "User interface"
+    ],
+    "correctAnswer": "Interface allowing apps to communicate with services",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is push notification?",
+    "options": [
+      "Database update",
+      "Local alert only",
+      "Code compiler",
+      "Message sent to users from an app server"
+    ],
+    "correctAnswer": "Message sent to users from an app server",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is mobile backend?",
+    "options": [
+      "Server-side logic supporting mobile apps",
+      "Local settings",
+      "Device storage",
+      "UI layout"
+    ],
+    "correctAnswer": "Server-side logic supporting mobile apps",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is offline capability?",
+    "options": [
+      "App working without internet connection",
+      "Cloud-only function",
+      "Server monitoring",
+      "Real-time streaming"
+    ],
+    "correctAnswer": "App working without internet connection",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is app store deployment?",
+    "options": [
+      "Server migration",
+      "Local installation",
+      "Database backup",
+      "Publishing app to app distribution platforms"
+    ],
+    "correctAnswer": "Publishing app to app distribution platforms",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is Google Play Store?",
+    "options": [
+      "Cloud service",
+      "Web framework",
+      "Platform for distributing Android apps",
+      "Database manager"
+    ],
+    "correctAnswer": "Platform for distributing Android apps",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is Apple App Store?",
+    "options": [
+      "Programming IDE",
+      "Platform for distributing iOS apps",
+      "Server platform",
+      "Network tool"
+    ],
+    "correctAnswer": "Platform for distributing iOS apps",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is app testing?",
+    "options": [
+      "Data encryption",
+      "UI drawing",
+      "Server hosting",
+      "Checking app functionality and performance"
+    ],
+    "correctAnswer": "Checking app functionality and performance",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is unit testing?",
+    "options": [
+      "Testing individual components of an app",
+      "UI design",
+      "Cloud deployment",
+      "Full system testing"
+    ],
+    "correctAnswer": "Testing individual components of an app",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is debugging?",
+    "options": [
+      "Finding and fixing errors in code",
+      "Writing documentation",
+      "Deploying servers",
+      "Designing UI"
+    ],
+    "correctAnswer": "Finding and fixing errors in code",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is mobile UI framework?",
+    "options": [
+      "Cloud provider",
+      "Library for building app interfaces",
+      "Security software",
+      "Database tool"
+    ],
+    "correctAnswer": "Library for building app interfaces",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is Gradle?",
+    "options": [
+      "Design software",
+      "Build automation system used in Android",
+      "Database engine",
+      "Programming language"
+    ],
+    "correctAnswer": "Build automation system used in Android",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is app lifecycle?",
+    "options": [
+      "Network routing",
+      "Server scaling",
+      "Stages an app goes through during execution",
+      "Database workflow"
+    ],
+    "correctAnswer": "Stages an app goes through during execution",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is background service?",
+    "options": [
+      "Database query",
+      "UI layout",
+      "Task running without user interaction",
+      "Screen animation"
+    ],
+    "correctAnswer": "Task running without user interaction",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is location service?",
+    "options": [
+      "File storage",
+      "Feature accessing device GPS location",
+      "Camera control",
+      "Audio processing"
+    ],
+    "correctAnswer": "Feature accessing device GPS location",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is mobile security?",
+    "options": [
+      "Protecting apps and user data",
+      "Server cooling",
+      "UI enhancement",
+      "Code formatting"
+    ],
+    "correctAnswer": "Protecting apps and user data",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is biometric authentication?",
+    "options": [
+      "Password reset",
+      "Login using fingerprint or face recognition",
+      "Email login",
+      "Captcha verification"
+    ],
+    "correctAnswer": "Login using fingerprint or face recognition",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is app performance optimization?",
+    "options": [
+      "Improving speed and efficiency of app",
+      "Increasing file size",
+      "Reducing features",
+      "Adding delays"
+    ],
+    "correctAnswer": "Improving speed and efficiency of app",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is memory management?",
+    "options": [
+      "Efficient handling of app memory usage",
+      "Server scaling",
+      "Database migration",
+      "Cloud backup"
+    ],
+    "correctAnswer": "Efficient handling of app memory usage",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is mobile database?",
+    "options": [
+      "Network router",
+      "Cloud server",
+      "Web browser",
+      "Local storage system within mobile apps"
+    ],
+    "correctAnswer": "Local storage system within mobile apps",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is SQLite?",
+    "options": [
+      "Programming language",
+      "Cloud storage",
+      "Web framework",
+      "Lightweight database used in mobile apps"
+    ],
+    "correctAnswer": "Lightweight database used in mobile apps",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is REST API?",
+    "options": [
+      "UI toolkit",
+      "Database schema",
+      "Operating system",
+      "Standard for communication between client and server"
+    ],
+    "correctAnswer": "Standard for communication between client and server",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is JSON?",
+    "options": [
+      "Programming language",
+      "Lightweight data format used for data exchange",
+      "Database engine",
+      "UI component"
+    ],
+    "correctAnswer": "Lightweight data format used for data exchange",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is version control in mobile development?",
+    "options": [
+      "UI editing",
+      "Server monitoring",
+      "Tracking code changes using tools like Git",
+      "Database backup"
+    ],
+    "correctAnswer": "Tracking code changes using tools like Git",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is GitHub?",
+    "options": [
+      "Platform for hosting and managing code repositories",
+      "Operating system",
+      "Mobile emulator",
+      "Cloud database"
+    ],
+    "correctAnswer": "Platform for hosting and managing code repositories",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is continuous integration for mobile apps?",
+    "options": [
+      "Offline coding",
+      "UI animation",
+      "Automatically building and testing apps",
+      "Manual deployment"
+    ],
+    "correctAnswer": "Automatically building and testing apps",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is accessibility in mobile apps?",
+    "options": [
+      "Designing apps usable by people with disabilities",
+      "Database optimization",
+      "Server encryption",
+      "Cloud scaling"
+    ],
+    "correctAnswer": "Designing apps usable by people with disabilities",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is adaptive layout?",
+    "options": [
+      "Server-side rendering",
+      "Static layout",
+      "Data caching",
+      "Layout adjusting based on device orientation and size"
+    ],
+    "correctAnswer": "Layout adjusting based on device orientation and size",
+    "difficulty": "easy",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is app analytics?",
+    "options": [
+      "Tracking user behavior and app performance",
+      "UI drawing",
+      "Server reboot",
+      "Database schema"
+    ],
+    "correctAnswer": "Tracking user behavior and app performance",
+    "difficulty": "hard",
+    "topic": "Mobile Development"
+  },
+  {
+    "question": "What is crash reporting?",
+    "options": [
+      "Database indexing",
+      "Monitoring and logging app failures",
+      "Code compilation",
+      "UI animation"
+    ],
+    "correctAnswer": "Monitoring and logging app failures",
+    "difficulty": "medium",
+    "topic": "Mobile Development"
+  }
+]

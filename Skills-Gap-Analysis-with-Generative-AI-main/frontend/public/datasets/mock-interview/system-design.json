@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the primary goal of system design?",
+    "options": [
+      "Write code faster",
+      "Design scalable and reliable systems",
+      "Reduce documentation",
+      "Avoid testing"
+    ],
+    "correctAnswer": "Design scalable and reliable systems",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What does scalability mean in system design?",
+    "options": [
+      "Avoiding databases",
+      "Reducing features",
+      "Using fewer servers",
+      "Ability to handle increased load"
+    ],
+    "correctAnswer": "Ability to handle increased load",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Horizontal scaling refers to?",
+    "options": [
+      "Adding more machines to distribute load",
+      "Upgrading single server hardware",
+      "Reducing storage",
+      "Removing services"
+    ],
+    "correctAnswer": "Adding more machines to distribute load",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "Vertical scaling refers to?",
+    "options": [
+      "Using microservices",
+      "Increasing resources of a single machine",
+      "Adding multiple servers",
+      "Reducing CPU usage"
+    ],
+    "correctAnswer": "Increasing resources of a single machine",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is load balancing?",
+    "options": [
+      "Distributing traffic across multiple servers",
+      "Increasing latency",
+      "Blocking requests",
+      "Storing user data"
+    ],
+    "correctAnswer": "Distributing traffic across multiple servers",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Which component stores frequently accessed data for faster retrieval?",
+    "options": [
+      "Gateway",
+      "Compiler",
+      "Firewall",
+      "Cache"
+    ],
+    "correctAnswer": "Cache",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is a microservices architecture?",
+    "options": [
+      "System split into independent services",
+      "Single large application",
+      "Frontend-only system",
+      "Database-only system"
+    ],
+    "correctAnswer": "System split into independent services",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is a monolithic architecture?",
+    "options": [
+      "Serverless architecture",
+      "Distributed storage",
+      "Multiple independent services",
+      "Single unified application"
+    ],
+    "correctAnswer": "Single unified application",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is database sharding?",
+    "options": [
+      "Index optimization",
+      "Splitting database across multiple servers",
+      "Database backup",
+      "Data deletion"
+    ],
+    "correctAnswer": "Splitting database across multiple servers",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Replication in databases improves?",
+    "options": [
+      "Availability and reliability",
+      "Compilation speed",
+      "UI design",
+      "Code readability"
+    ],
+    "correctAnswer": "Availability and reliability",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is an API gateway?",
+    "options": [
+      "Database engine",
+      "Entry point managing API requests",
+      "Frontend framework",
+      "Monitoring tool"
+    ],
+    "correctAnswer": "Entry point managing API requests",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What does high availability mean?",
+    "options": [
+      "Small database",
+      "System remains operational with minimal downtime",
+      "Fast coding",
+      "Single server usage"
+    ],
+    "correctAnswer": "System remains operational with minimal downtime",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is fault tolerance?",
+    "options": [
+      "Reducing testing",
+      "Ignoring errors",
+      "Restarting manually",
+      "System continues working despite failures"
+    ],
+    "correctAnswer": "System continues working despite failures",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is eventual consistency?",
+    "options": [
+      "Data becomes consistent over time",
+      "No consistency",
+      "Manual synchronization",
+      "Immediate consistency always"
+    ],
+    "correctAnswer": "Data becomes consistent over time",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is CAP theorem related to?",
+    "options": [
+      "CPU architecture",
+      "Frontend design",
+      "Consistency, Availability, Partition tolerance",
+      "Caching strategy"
+    ],
+    "correctAnswer": "Consistency, Availability, Partition tolerance",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "Which system component manages asynchronous communication?",
+    "options": [
+      "Message Queue",
+      "Compiler",
+      "Browser",
+      "IDE"
+    ],
+    "correctAnswer": "Message Queue",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Example of message queue usage?",
+    "options": [
+      "Background task processing",
+      "CSS styling",
+      "Code compilation",
+      "UI rendering"
+    ],
+    "correctAnswer": "Background task processing",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is latency?",
+    "options": [
+      "CPU cores",
+      "Time taken for a request to get response",
+      "Data size",
+      "Server storage"
+    ],
+    "correctAnswer": "Time taken for a request to get response",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Throughput refers to?",
+    "options": [
+      "Request delay",
+      "Number of requests processed per unit time",
+      "Network cables",
+      "Disk usage"
+    ],
+    "correctAnswer": "Number of requests processed per unit time",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is CDN used for?",
+    "options": [
+      "Code compilation",
+      "Authentication",
+      "Database storage",
+      "Deliver content from nearest server"
+    ],
+    "correctAnswer": "Deliver content from nearest server",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Why use caching?",
+    "options": [
+      "Duplicate code",
+      "Increase latency",
+      "Reduce database load and improve speed",
+      "Reduce scalability"
+    ],
+    "correctAnswer": "Reduce database load and improve speed",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is rate limiting?",
+    "options": [
+      "Deleting requests",
+      "Restricting number of requests per user",
+      "Encrypting data",
+      "Increasing bandwidth"
+    ],
+    "correctAnswer": "Restricting number of requests per user",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is a reverse proxy?",
+    "options": [
+      "Frontend renderer",
+      "Programming language",
+      "Server forwarding client requests to backend",
+      "Database optimizer"
+    ],
+    "correctAnswer": "Server forwarding client requests to backend",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is stateless architecture?",
+    "options": [
+      "Server does not store session data",
+      "Stores all user sessions",
+      "Single-user system",
+      "Uses local storage only"
+    ],
+    "correctAnswer": "Server does not store session data",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is session management?",
+    "options": [
+      "Code formatting",
+      "UI design",
+      "Database indexing",
+      "Tracking user interactions across requests"
+    ],
+    "correctAnswer": "Tracking user interactions across requests",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Why use distributed systems?",
+    "options": [
+      "Avoid networking",
+      "Reduce coding",
+      "Simplify UI",
+      "Improve scalability and reliability"
+    ],
+    "correctAnswer": "Improve scalability and reliability",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is service discovery?",
+    "options": [
+      "Database query",
+      "File search",
+      "UI routing",
+      "Finding available services dynamically"
+    ],
+    "correctAnswer": "Finding available services dynamically",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is blue-green deployment?",
+    "options": [
+      "Stopping servers",
+      "Manual testing",
+      "Deleting old version",
+      "Switching between two environments safely"
+    ],
+    "correctAnswer": "Switching between two environments safely",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is canary deployment?",
+    "options": [
+      "Deploying everywhere instantly",
+      "Releasing update to small user group first",
+      "Testing locally only",
+      "Stopping production"
+    ],
+    "correctAnswer": "Releasing update to small user group first",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What does monitoring help with?",
+    "options": [
+      "Reducing features",
+      "Writing code",
+      "Detecting performance and failures",
+      "Designing UI"
+    ],
+    "correctAnswer": "Detecting performance and failures",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is logging used for?",
+    "options": [
+      "Improving graphics",
+      "Tracking system events and debugging",
+      "Styling layouts",
+      "Compiling code"
+    ],
+    "correctAnswer": "Tracking system events and debugging",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is autoscaling?",
+    "options": [
+      "Automatically adjusting resources based on load",
+      "Limiting users",
+      "Reducing servers permanently",
+      "Manual scaling"
+    ],
+    "correctAnswer": "Automatically adjusting resources based on load",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is data partitioning?",
+    "options": [
+      "Encrypting files",
+      "Dividing data into segments",
+      "Compressing logs",
+      "Deleting data"
+    ],
+    "correctAnswer": "Dividing data into segments",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is API versioning?",
+    "options": [
+      "Renaming servers",
+      "Managing changes without breaking clients",
+      "Deleting APIs",
+      "Changing database"
+    ],
+    "correctAnswer": "Managing changes without breaking clients",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is strong consistency?",
+    "options": [
+      "Delayed updates",
+      "Event logging",
+      "All users see same data instantly",
+      "Random synchronization"
+    ],
+    "correctAnswer": "All users see same data instantly",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is idempotency?",
+    "options": [
+      "Data duplication",
+      "Multiple outputs",
+      "Random behavior",
+      "Repeated requests produce same result"
+    ],
+    "correctAnswer": "Repeated requests produce same result",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is circuit breaker pattern?",
+    "options": [
+      "Improves UI",
+      "Caches images",
+      "Increases bandwidth",
+      "Stops repeated failing requests"
+    ],
+    "correctAnswer": "Stops repeated failing requests",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is a distributed cache?",
+    "options": [
+      "Database backup",
+      "Local memory only",
+      "API testing",
+      "Cache shared across multiple servers"
+    ],
+    "correctAnswer": "Cache shared across multiple servers",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Why use queues in system design?",
+    "options": [
+      "Speed up UI",
+      "Handle asynchronous workloads",
+      "Reduce storage",
+      "Increase latency"
+    ],
+    "correctAnswer": "Handle asynchronous workloads",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is database indexing?",
+    "options": [
+      "Encryption",
+      "Compression",
+      "Data deletion",
+      "Improving query performance"
+    ],
+    "correctAnswer": "Improving query performance",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is a bottleneck?",
+    "options": [
+      "Security layer",
+      "Backup system",
+      "Extra server",
+      "Component limiting system performance"
+    ],
+    "correctAnswer": "Component limiting system performance",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is redundancy?",
+    "options": [
+      "UI duplication",
+      "Code reuse",
+      "Feature removal",
+      "Duplicate components for reliability"
+    ],
+    "correctAnswer": "Duplicate components for reliability",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is disaster recovery?",
+    "options": [
+      "Stopping backups",
+      "Restoring system after failure",
+      "System shutdown",
+      "Data deletion"
+    ],
+    "correctAnswer": "Restoring system after failure",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is observability?",
+    "options": [
+      "Reducing servers",
+      "Writing code faster",
+      "Understanding system state using metrics/logs",
+      "Frontend design"
+    ],
+    "correctAnswer": "Understanding system state using metrics/logs",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is authentication?",
+    "options": [
+      "Caching data",
+      "Encrypting storage",
+      "Verifying user identity",
+      "Granting permissions"
+    ],
+    "correctAnswer": "Verifying user identity",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is authorization?",
+    "options": [
+      "Traffic routing",
+      "Server scaling",
+      "Login verification",
+      "Determining access permissions"
+    ],
+    "correctAnswer": "Determining access permissions",
+    "difficulty": "easy",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is a scalable database?",
+    "options": [
+      "Handles growth in data and users",
+      "Single-user database",
+      "Stores static files",
+      "Runs locally only"
+    ],
+    "correctAnswer": "Handles growth in data and users",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "Why separate frontend and backend?",
+    "options": [
+      "Remove database",
+      "Avoid APIs",
+      "Reduce code size",
+      "Improve maintainability and scalability"
+    ],
+    "correctAnswer": "Improve maintainability and scalability",
+    "difficulty": "hard",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is serverless architecture?",
+    "options": [
+      "Running code without managing servers",
+      "No backend",
+      "No deployment",
+      "Local execution"
+    ],
+    "correctAnswer": "Running code without managing servers",
+    "difficulty": "medium",
+    "topic": "System Design"
+  },
+  {
+    "question": "What is system reliability?",
+    "options": [
+      "System performs correctly over time",
+      "Fast UI",
+      "Small storage",
+      "Low CPU usage"
+    ],
+    "correctAnswer": "System performs correctly over time",
+    "difficulty": "easy",
+    "topic": "System Design"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "question": "Describe a time you handled a difficult teammate. What should your answer focus on?",
+    "options": [
+      "Ignoring the situation",
+      "Blaming the teammate",
+      "Conflict resolution and teamwork",
+      "Avoiding responsibility"
+    ],
+    "correctAnswer": "Conflict resolution and teamwork",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When answering behavioral questions, which method is commonly recommended?",
+    "options": [
+      "Agile method",
+      "FIFO method",
+      "STAR method",
+      "Binary method"
+    ],
+    "correctAnswer": "STAR method",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "What does the STAR method stand for?",
+    "options": [
+      "Skill, Talent, Ability, Result",
+      "Situation, Task, Action, Result",
+      "System, Task, Activity, Review",
+      "Strategy, Time, Action, Response"
+    ],
+    "correctAnswer": "Situation, Task, Action, Result",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about a failure, what should you emphasize?",
+    "options": [
+      "Avoiding details",
+      "Blaming others",
+      "Excuses",
+      "Lessons learned and improvement"
+    ],
+    "correctAnswer": "Lessons learned and improvement",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "Describe a time you worked under pressure. What should you highlight?",
+    "options": [
+      "Overworking without planning",
+      "Ignoring deadlines",
+      "Prioritization and calm decision-making",
+      "Stress complaints"
+    ],
+    "correctAnswer": "Prioritization and calm decision-making",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing leadership experience, you should?",
+    "options": [
+      "Avoid examples",
+      "Explain actions and measurable outcomes",
+      "Only define leadership",
+      "Talk about others only"
+    ],
+    "correctAnswer": "Explain actions and measurable outcomes",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "How should you answer questions about conflict?",
+    "options": [
+      "Focus on constructive resolution",
+      "Avoid responsibility",
+      "Criticize coworkers",
+      "Show anger"
+    ],
+    "correctAnswer": "Focus on constructive resolution",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "Behavioral questions mainly assess?",
+    "options": [
+      "Past behavior as predictor of future performance",
+      "Academic marks",
+      "Technical knowledge only",
+      "Typing speed"
+    ],
+    "correctAnswer": "Past behavior as predictor of future performance",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about teamwork success, you should?",
+    "options": [
+      "Take full credit",
+      "Ignore team role",
+      "Speak vaguely",
+      "Explain collaboration and contribution"
+    ],
+    "correctAnswer": "Explain collaboration and contribution",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing a challenge you solved, include?",
+    "options": [
+      "General statements",
+      "Only problem description",
+      "Problem, action taken, and result",
+      "Only result"
+    ],
+    "correctAnswer": "Problem, action taken, and result",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "What is important when giving behavioral examples?",
+    "options": [
+      "Specific real-life situations",
+      "Short yes/no answers",
+      "Memorized definitions",
+      "Hypothetical answers"
+    ],
+    "correctAnswer": "Specific real-life situations",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When describing initiative, you should?",
+    "options": [
+      "Delegating everything",
+      "Show proactive action",
+      "Avoiding responsibility",
+      "Waiting for instructions"
+    ],
+    "correctAnswer": "Show proactive action",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about handling deadlines, highlight?",
+    "options": [
+      "Working randomly",
+      "Planning and time management",
+      "Complaining",
+      "Ignoring tasks"
+    ],
+    "correctAnswer": "Planning and time management",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "How should you discuss mistakes?",
+    "options": [
+      "Blame team",
+      "Own responsibility and improvement",
+      "Deny error",
+      "Hide mistake"
+    ],
+    "correctAnswer": "Own responsibility and improvement",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When answering about adaptability, include?",
+    "options": [
+      "Discuss unrelated topics",
+      "Avoid examples",
+      "Example of adjusting to change",
+      "Definition only"
+    ],
+    "correctAnswer": "Example of adjusting to change",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "What should you avoid in behavioral answers?",
+    "options": [
+      "Clear examples",
+      "Negative language about others",
+      "Honesty",
+      "Structured responses"
+    ],
+    "correctAnswer": "Negative language about others",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about multitasking, explain?",
+    "options": [
+      "Doing everything at once without planning",
+      "How you prioritized tasks effectively",
+      "Avoiding tasks",
+      "Working slower"
+    ],
+    "correctAnswer": "How you prioritized tasks effectively",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "A strong behavioral answer should be?",
+    "options": [
+      "Structured and concise",
+      "Long and unfocused",
+      "Overly technical",
+      "One-word answers"
+    ],
+    "correctAnswer": "Structured and concise",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing achievements, include?",
+    "options": [
+      "Unrelated details",
+      "Quantifiable results",
+      "General praise",
+      "Opinions only"
+    ],
+    "correctAnswer": "Quantifiable results",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about learning something new quickly, focus on?",
+    "options": [
+      "Difficulty only",
+      "Complaints",
+      "Theory only",
+      "Your learning strategy and outcome"
+    ],
+    "correctAnswer": "Your learning strategy and outcome",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When answering about leadership failure, emphasize?",
+    "options": [
+      "Excuses",
+      "Reflection and growth",
+      "Avoiding discussion",
+      "Blaming team"
+    ],
+    "correctAnswer": "Reflection and growth",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "Behavioral interview questions usually begin with?",
+    "options": [
+      "Define\u2026",
+      "Calculate\u2026",
+      "List\u2026",
+      "'Tell me about a time\u2026'"
+    ],
+    "correctAnswer": "'Tell me about a time\u2026'",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When describing customer conflict resolution, highlight?",
+    "options": [
+      "Escalating conflict",
+      "Ignoring customer",
+      "Communication and empathy",
+      "Argument"
+    ],
+    "correctAnswer": "Communication and empathy",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "What makes a behavioral response convincing?",
+    "options": [
+      "Long stories",
+      "Real experiences and results",
+      "Guessing",
+      "Complex vocabulary"
+    ],
+    "correctAnswer": "Real experiences and results",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing teamwork conflict, focus on?",
+    "options": [
+      "Winning arguments",
+      "Collaboration and compromise",
+      "Ignoring issue",
+      "Avoiding interaction"
+    ],
+    "correctAnswer": "Collaboration and compromise",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about handling feedback, you should?",
+    "options": [
+      "Ignore it",
+      "Show openness and improvement",
+      "Argue",
+      "Reject feedback"
+    ],
+    "correctAnswer": "Show openness and improvement",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When explaining decision-making, include?",
+    "options": [
+      "Random choice",
+      "Reasoning and outcome",
+      "Opinion only",
+      "Only result"
+    ],
+    "correctAnswer": "Reasoning and outcome",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "A behavioral question about success measures?",
+    "options": [
+      "Luck",
+      "External factors only",
+      "Impact and contribution",
+      "Others\u2019 mistakes"
+    ],
+    "correctAnswer": "Impact and contribution",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing responsibility, emphasize?",
+    "options": [
+      "Ownership of tasks",
+      "Avoidance",
+      "Excuses",
+      "Delegation only"
+    ],
+    "correctAnswer": "Ownership of tasks",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about managing conflict in a team, highlight?",
+    "options": [
+      "Avoidance",
+      "Authority use only",
+      "Communication and resolution strategy",
+      "Blame"
+    ],
+    "correctAnswer": "Communication and resolution strategy",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "What should you demonstrate when discussing challenges?",
+    "options": [
+      "Complaints",
+      "Problem-solving ability",
+      "Stress only",
+      "Failure only"
+    ],
+    "correctAnswer": "Problem-solving ability",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When answering about innovation, include?",
+    "options": [
+      "Creative solution and result",
+      "General ideas",
+      "Theory only",
+      "Definitions"
+    ],
+    "correctAnswer": "Creative solution and result",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about time you helped someone, focus on?",
+    "options": [
+      "Personal benefit",
+      "Irrelevant details",
+      "Recognition only",
+      "Collaboration and positive impact"
+    ],
+    "correctAnswer": "Collaboration and positive impact",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "Behavioral answers should ideally be?",
+    "options": [
+      "Memorized blindly",
+      "Exaggerated",
+      "Vague",
+      "Honest and structured"
+    ],
+    "correctAnswer": "Honest and structured",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When describing a stressful situation, highlight?",
+    "options": [
+      "Panic",
+      "Avoidance",
+      "Blame",
+      "Calm response and solution"
+    ],
+    "correctAnswer": "Calm response and solution",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about handling multiple priorities, emphasize?",
+    "options": [
+      "Organization and prioritization",
+      "Delegating everything",
+      "Working randomly",
+      "Ignoring deadlines"
+    ],
+    "correctAnswer": "Organization and prioritization",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing motivation, include?",
+    "options": [
+      "Example showing initiative",
+      "Theory only",
+      "Definitions only",
+      "Irrelevant stories"
+    ],
+    "correctAnswer": "Example showing initiative",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about teamwork failure, explain?",
+    "options": [
+      "Avoid details",
+      "Blame team",
+      "What you learned and improved",
+      "Deny failure"
+    ],
+    "correctAnswer": "What you learned and improved",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When answering leadership questions, include?",
+    "options": [
+      "Definitions",
+      "Influence and outcomes",
+      "Job title only",
+      "Authority only"
+    ],
+    "correctAnswer": "Influence and outcomes",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "Behavioral questions help employers understand?",
+    "options": [
+      "Academic scores",
+      "Real workplace behavior",
+      "Memory power",
+      "Typing skills"
+    ],
+    "correctAnswer": "Real workplace behavior",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about handling change, highlight?",
+    "options": [
+      "Resistance",
+      "Complaints",
+      "Adaptability and learning",
+      "Avoidance"
+    ],
+    "correctAnswer": "Adaptability and learning",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing achievements, avoid?",
+    "options": [
+      "Clear explanation",
+      "Exaggeration",
+      "Real examples",
+      "Specific metrics"
+    ],
+    "correctAnswer": "Exaggeration",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about collaboration, explain?",
+    "options": [
+      "Individual success only",
+      "Isolation",
+      "Shared goals and communication",
+      "Competition"
+    ],
+    "correctAnswer": "Shared goals and communication",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "A strong behavioral response ends with?",
+    "options": [
+      "Blame",
+      "Positive outcome or lesson",
+      "Unresolved problem",
+      "Complaint"
+    ],
+    "correctAnswer": "Positive outcome or lesson",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When discussing conflict resolution, emphasize?",
+    "options": [
+      "Ignoring others",
+      "Avoidance",
+      "Listening and negotiation",
+      "Dominance"
+    ],
+    "correctAnswer": "Listening and negotiation",
+    "difficulty": "easy",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "Behavioral interviews focus on?",
+    "options": [
+      "Actions taken in past situations",
+      "Theory only",
+      "Technical definitions",
+      "Future guesses"
+    ],
+    "correctAnswer": "Actions taken in past situations",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When answering difficult behavioral questions, you should?",
+    "options": [
+      "Change topic",
+      "Pause and structure response",
+      "Rush answer",
+      "Avoid question"
+    ],
+    "correctAnswer": "Pause and structure response",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "If asked about accountability, include?",
+    "options": [
+      "Excuses",
+      "Avoiding ownership",
+      "Taking responsibility for results",
+      "Blaming others"
+    ],
+    "correctAnswer": "Taking responsibility for results",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "When describing teamwork success, highlight?",
+    "options": [
+      "Personal credit only",
+      "Luck",
+      "Collective achievement",
+      "Management only"
+    ],
+    "correctAnswer": "Collective achievement",
+    "difficulty": "medium",
+    "topic": "Behavioural Questions"
+  },
+  {
+    "question": "The key goal of behavioral interviews is?",
+    "options": [
+      "Test IQ",
+      "Evaluate handwriting",
+      "Test memory",
+      "Predict workplace performance"
+    ],
+    "correctAnswer": "Predict workplace performance",
+    "difficulty": "hard",
+    "topic": "Behavioural Questions"
+  }
+]

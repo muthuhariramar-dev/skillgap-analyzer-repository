@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is active listening?",
+    "options": [
+      "Ignoring non-verbal cues",
+      "Waiting to speak",
+      "Fully concentrating and understanding what the speaker is saying",
+      "Hearing without responding"
+    ],
+    "correctAnswer": "Fully concentrating and understanding what the speaker is saying",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which behavior shows active listening?",
+    "options": [
+      "Changing topics",
+      "Maintaining eye contact",
+      "Looking at phone",
+      "Interrupting"
+    ],
+    "correctAnswer": "Maintaining eye contact",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why is active listening important?",
+    "options": [
+      "It shortens conversations",
+      "It improves understanding and relationships",
+      "It avoids responses",
+      "It replaces speaking"
+    ],
+    "correctAnswer": "It improves understanding and relationships",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does paraphrasing help achieve?",
+    "options": [
+      "Confirming understanding of the message",
+      "Changing meaning",
+      "Avoiding discussion",
+      "Ending conversation"
+    ],
+    "correctAnswer": "Confirming understanding of the message",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which action should be avoided while listening?",
+    "options": [
+      "Nodding",
+      "Asking questions",
+      "Interrupting the speaker",
+      "Maintaining attention"
+    ],
+    "correctAnswer": "Interrupting the speaker",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is reflective listening?",
+    "options": [
+      "Ignoring emotions",
+      "Giving advice immediately",
+      "Changing subject",
+      "Restating key ideas to show understanding"
+    ],
+    "correctAnswer": "Restating key ideas to show understanding",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which skill supports active listening?",
+    "options": [
+      "Patience",
+      "Multitasking",
+      "Speaking loudly",
+      "Dominating conversation"
+    ],
+    "correctAnswer": "Patience",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does nodding during listening indicate?",
+    "options": [
+      "Boredom",
+      "Disagreement",
+      "Confusion",
+      "Engagement and understanding"
+    ],
+    "correctAnswer": "Engagement and understanding",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why should listeners ask clarifying questions?",
+    "options": [
+      "To criticize speaker",
+      "To control conversation",
+      "To avoid misunderstandings",
+      "To change topic"
+    ],
+    "correctAnswer": "To avoid misunderstandings",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is a key component of active listening?",
+    "options": [
+      "Paying full attention",
+      "Talking continuously",
+      "Planning responses early",
+      "Interrupting frequently"
+    ],
+    "correctAnswer": "Paying full attention",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What role does body language play in listening?",
+    "options": [
+      "Controls grammar",
+      "Shows interest and attentiveness",
+      "Replaces speech",
+      "Ends discussion"
+    ],
+    "correctAnswer": "Shows interest and attentiveness",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which listening barrier involves distractions?",
+    "options": [
+      "Environmental barrier",
+      "Emotional intelligence",
+      "Language barrier",
+      "Feedback loop"
+    ],
+    "correctAnswer": "Environmental barrier",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does summarizing help in listening?",
+    "options": [
+      "Avoids response",
+      "Ensures shared understanding",
+      "Ends communication",
+      "Confuses speaker"
+    ],
+    "correctAnswer": "Ensures shared understanding",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why should listeners avoid judging quickly?",
+    "options": [
+      "Reduces listening time",
+      "Speeds conversation",
+      "It helps understand perspectives better",
+      "Improves dominance"
+    ],
+    "correctAnswer": "It helps understand perspectives better",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which response shows empathy?",
+    "options": [
+      "That's wrong",
+      "You are mistaken",
+      "I understand how you feel",
+      "Ignore it"
+    ],
+    "correctAnswer": "I understand how you feel",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is selective listening?",
+    "options": [
+      "Full attention",
+      "Hearing only parts of the message",
+      "Reflective listening",
+      "Empathetic listening"
+    ],
+    "correctAnswer": "Hearing only parts of the message",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why is silence useful in listening?",
+    "options": [
+      "Avoids engagement",
+      "Allows speaker to express fully",
+      "Ends conversation",
+      "Shows disagreement"
+    ],
+    "correctAnswer": "Allows speaker to express fully",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does active listening require mentally?",
+    "options": [
+      "Distraction",
+      "Rushing",
+      "Multitasking",
+      "Focus and concentration"
+    ],
+    "correctAnswer": "Focus and concentration",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which behavior encourages speakers?",
+    "options": [
+      "Ignoring",
+      "Looking away",
+      "Providing verbal feedback like 'I see'",
+      "Interrupting"
+    ],
+    "correctAnswer": "Providing verbal feedback like 'I see'",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is empathetic listening?",
+    "options": [
+      "Ignoring feelings",
+      "Understanding emotions behind words",
+      "Correcting immediately",
+      "Debating constantly"
+    ],
+    "correctAnswer": "Understanding emotions behind words",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which listening habit improves teamwork?",
+    "options": [
+      "Acknowledging others\u2019 ideas",
+      "Changing subject",
+      "Dominating discussion",
+      "Ignoring feedback"
+    ],
+    "correctAnswer": "Acknowledging others\u2019 ideas",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why is eye contact important in listening?",
+    "options": [
+      "Controls conversation",
+      "Signals disagreement",
+      "Shows attention and respect",
+      "Ends discussion"
+    ],
+    "correctAnswer": "Shows attention and respect",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does open posture indicate while listening?",
+    "options": [
+      "Anger",
+      "Defensiveness",
+      "Interest and receptiveness",
+      "Disinterest"
+    ],
+    "correctAnswer": "Interest and receptiveness",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which technique helps avoid misunderstanding?",
+    "options": [
+      "Interrupting",
+      "Clarifying and confirming information",
+      "Assuming meaning",
+      "Ignoring details"
+    ],
+    "correctAnswer": "Clarifying and confirming information",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is passive listening?",
+    "options": [
+      "Reflecting ideas",
+      "Providing feedback",
+      "Hearing without active engagement",
+      "Asking questions"
+    ],
+    "correctAnswer": "Hearing without active engagement",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why should listeners avoid distractions?",
+    "options": [
+      "They reduce comprehension",
+      "They improve memory",
+      "They shorten talks",
+      "They increase focus"
+    ],
+    "correctAnswer": "They reduce comprehension",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which statement reflects active listening?",
+    "options": [
+      "Stop talking",
+      "That's irrelevant",
+      "So you\u2019re saying the deadline changed?",
+      "I disagree immediately"
+    ],
+    "correctAnswer": "So you\u2019re saying the deadline changed?",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What role does patience play?",
+    "options": [
+      "Avoids listening",
+      "Allows full understanding before responding",
+      "Controls speaker",
+      "Speeds interruption"
+    ],
+    "correctAnswer": "Allows full understanding before responding",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which skill improves listening accuracy?",
+    "options": [
+      "Guessing meaning",
+      "Avoiding feedback",
+      "Taking mental or written notes",
+      "Interrupting"
+    ],
+    "correctAnswer": "Taking mental or written notes",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is the purpose of feedback in listening?",
+    "options": [
+      "To end talk",
+      "To show understanding and engagement",
+      "To criticize",
+      "To dominate"
+    ],
+    "correctAnswer": "To show understanding and engagement",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does emotional control help listeners do?",
+    "options": [
+      "Interrupt quickly",
+      "Ignore speaker",
+      "Respond thoughtfully",
+      "React aggressively"
+    ],
+    "correctAnswer": "Respond thoughtfully",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which listening behavior builds trust?",
+    "options": [
+      "Respectful attention",
+      "Judging quickly",
+      "Interrupting",
+      "Ignoring emotions"
+    ],
+    "correctAnswer": "Respectful attention",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does clarification involve?",
+    "options": [
+      "Correcting speaker immediately",
+      "Changing topic",
+      "Avoiding discussion",
+      "Asking questions to understand better"
+    ],
+    "correctAnswer": "Asking questions to understand better",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why should listeners avoid rehearsing responses while listening?",
+    "options": [
+      "It reduces attention to the speaker",
+      "It shows leadership",
+      "It improves focus",
+      "It speeds responses"
+    ],
+    "correctAnswer": "It reduces attention to the speaker",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is attentive listening?",
+    "options": [
+      "Ignoring context",
+      "Listening carefully to details",
+      "Multitasking",
+      "Speaking simultaneously"
+    ],
+    "correctAnswer": "Listening carefully to details",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which factor improves listening effectiveness?",
+    "options": [
+      "Talking loudly",
+      "Minimizing interruptions",
+      "Checking phone",
+      "Rushing speaker"
+    ],
+    "correctAnswer": "Minimizing interruptions",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does mirroring emotions help achieve?",
+    "options": [
+      "Better emotional connection",
+      "Disengagement",
+      "Confusion",
+      "Conflict"
+    ],
+    "correctAnswer": "Better emotional connection",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why is acknowledging feelings important?",
+    "options": [
+      "It validates the speaker",
+      "Avoids listening",
+      "Creates disagreement",
+      "Ends conversation"
+    ],
+    "correctAnswer": "It validates the speaker",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which action demonstrates engagement?",
+    "options": [
+      "Checking messages",
+      "Leaning slightly forward",
+      "Looking away",
+      "Yawning"
+    ],
+    "correctAnswer": "Leaning slightly forward",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is critical listening?",
+    "options": [
+      "Evaluating information carefully",
+      "Avoiding questions",
+      "Agreeing always",
+      "Ignoring facts"
+    ],
+    "correctAnswer": "Evaluating information carefully",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which listening mistake involves assumptions?",
+    "options": [
+      "Clarifying meaning",
+      "Reflecting ideas",
+      "Summarizing",
+      "Jumping to conclusions"
+    ],
+    "correctAnswer": "Jumping to conclusions",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why should listeners wait before responding?",
+    "options": [
+      "To ensure complete understanding",
+      "To avoid speaking",
+      "To delay conversation",
+      "To confuse speaker"
+    ],
+    "correctAnswer": "To ensure complete understanding",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What is the benefit of summarizing key points?",
+    "options": [
+      "Changes meaning",
+      "Confirms mutual understanding",
+      "Ends dialogue",
+      "Avoids listening"
+    ],
+    "correctAnswer": "Confirms mutual understanding",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which skill helps resolve conflicts?",
+    "options": [
+      "Listening without interrupting",
+      "Ignoring viewpoints",
+      "Dominating discussion",
+      "Arguing loudly"
+    ],
+    "correctAnswer": "Listening without interrupting",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What does attentive silence communicate?",
+    "options": [
+      "Confusion",
+      "Anger",
+      "Disinterest",
+      "Respect and focus"
+    ],
+    "correctAnswer": "Respect and focus",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which listening style focuses on emotions?",
+    "options": [
+      "Selective listening",
+      "Passive listening",
+      "Critical listening",
+      "Empathetic listening"
+    ],
+    "correctAnswer": "Empathetic listening",
+    "difficulty": "medium",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Why is listening considered an active process?",
+    "options": [
+      "It avoids thinking",
+      "It requires effort and engagement",
+      "It replaces speaking",
+      "It happens automatically"
+    ],
+    "correctAnswer": "It requires effort and engagement",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "What helps listeners remember information?",
+    "options": [
+      "Interrupting",
+      "Changing topics",
+      "Repeating or summarizing key ideas",
+      "Ignoring details"
+    ],
+    "correctAnswer": "Repeating or summarizing key ideas",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "Which habit improves listening over time?",
+    "options": [
+      "Practicing focus and seeking feedback",
+      "Avoiding conversations",
+      "Ignoring speakers",
+      "Interrupting often"
+    ],
+    "correctAnswer": "Practicing focus and seeking feedback",
+    "difficulty": "easy",
+    "topic": "Active Listening"
+  },
+  {
+    "question": "How does Active Listening impact efficiency in Communication Skills?",
+    "options": [
+      "By increasing the cost of operations",
+      "It has no impact",
+      "By optimizing resource allocation and reducing waste",
+      "By making it harder for teams to collaborate"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "hard",
+    "topic": "Active Listening"
+  }
+]

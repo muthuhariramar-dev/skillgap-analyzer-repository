@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What does 'culture fit' mean in hiring?",
+    "options": [
+      "Academic performance",
+      "Technical expertise only",
+      "Salary expectations",
+      "Alignment with company values and work environment"
+    ],
+    "correctAnswer": "Alignment with company values and work environment",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why do companies assess culture fit?",
+    "options": [
+      "To compare resumes",
+      "To ensure long-term collaboration and satisfaction",
+      "To test coding skills",
+      "To reduce interviews"
+    ],
+    "correctAnswer": "To ensure long-term collaboration and satisfaction",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What quality shows strong culture fit?",
+    "options": [
+      "Working alone always",
+      "Ignoring feedback",
+      "Adaptability to company values",
+      "Avoiding teamwork"
+    ],
+    "correctAnswer": "Adaptability to company values",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How can you demonstrate culture fit during interviews?",
+    "options": [
+      "Avoid questions",
+      "Talk only about salary",
+      "Memorize technical terms",
+      "Research company values and reflect them in answers"
+    ],
+    "correctAnswer": "Research company values and reflect them in answers",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is a collaborative work culture?",
+    "options": [
+      "Employees work together toward shared goals",
+      "Work independently only",
+      "Avoid communication",
+      "Employees compete constantly"
+    ],
+    "correctAnswer": "Employees work together toward shared goals",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why is teamwork important for culture fit?",
+    "options": [
+      "Limits creativity",
+      "Promotes cooperation and productivity",
+      "Avoids leadership",
+      "Reduces accountability"
+    ],
+    "correctAnswer": "Promotes cooperation and productivity",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What does a growth mindset indicate?",
+    "options": [
+      "Fear of feedback",
+      "Rejecting change",
+      "Avoiding challenges",
+      "Willingness to learn and improve"
+    ],
+    "correctAnswer": "Willingness to learn and improve",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Which behavior supports positive workplace culture?",
+    "options": [
+      "Interrupting others",
+      "Dominating discussions",
+      "Respectful communication",
+      "Ignoring opinions"
+    ],
+    "correctAnswer": "Respectful communication",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How should you respond to feedback in a strong culture fit?",
+    "options": [
+      "Argue immediately",
+      "Accept and learn from it",
+      "Ignore it",
+      "Take it personally"
+    ],
+    "correctAnswer": "Accept and learn from it",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What does accountability show?",
+    "options": [
+      "Ignoring deadlines",
+      "Avoiding tasks",
+      "Blaming others",
+      "Responsibility and reliability"
+    ],
+    "correctAnswer": "Responsibility and reliability",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why do employers value adaptability?",
+    "options": [
+      "Work environments change frequently",
+      "To reduce teamwork",
+      "To avoid planning",
+      "To increase workload"
+    ],
+    "correctAnswer": "Work environments change frequently",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What indicates respect for diversity?",
+    "options": [
+      "Avoiding collaboration",
+      "Valuing different perspectives",
+      "Favoring one group",
+      "Ignoring opinions"
+    ],
+    "correctAnswer": "Valuing different perspectives",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "A company emphasizing innovation values?",
+    "options": [
+      "Repetition",
+      "Creativity and new ideas",
+      "Strict routines only",
+      "Avoiding change"
+    ],
+    "correctAnswer": "Creativity and new ideas",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How can you show alignment with company mission?",
+    "options": [
+      "Discuss unrelated topics",
+      "Avoid company discussion",
+      "Talk only about yourself",
+      "Connect your goals with theirs"
+    ],
+    "correctAnswer": "Connect your goals with theirs",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is psychological safety in workplace culture?",
+    "options": [
+      "Strict supervision",
+      "Fear-based management",
+      "No communication",
+      "Feeling safe to share ideas and mistakes"
+    ],
+    "correctAnswer": "Feeling safe to share ideas and mistakes",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why is communication style important for culture fit?",
+    "options": [
+      "Ensures effective collaboration",
+      "Reduces workload",
+      "Eliminates meetings",
+      "Improves coding speed"
+    ],
+    "correctAnswer": "Ensures effective collaboration",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What does integrity mean in workplace culture?",
+    "options": [
+      "Following shortcuts",
+      "Hiding mistakes",
+      "Honesty and ethical behavior",
+      "Avoiding responsibility"
+    ],
+    "correctAnswer": "Honesty and ethical behavior",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How should you handle disagreements in a healthy culture?",
+    "options": [
+      "Avoid discussion",
+      "Argue aggressively",
+      "Ignore issue",
+      "Respectfully discuss solutions"
+    ],
+    "correctAnswer": "Respectfully discuss solutions",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What shows enthusiasm for company culture?",
+    "options": [
+      "Only asking about holidays",
+      "Interest in company goals and projects",
+      "Ignoring company values",
+      "Talking about competitors"
+    ],
+    "correctAnswer": "Interest in company goals and projects",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why do organizations promote inclusivity?",
+    "options": [
+      "Reduce communication",
+      "Limit feedback",
+      "Encourage belonging and innovation",
+      "Increase hierarchy"
+    ],
+    "correctAnswer": "Encourage belonging and innovation",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is a people-first culture?",
+    "options": [
+      "Ignoring feedback",
+      "Focusing only on profits",
+      "Strict control",
+      "Prioritizing employee well-being"
+    ],
+    "correctAnswer": "Prioritizing employee well-being",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How does transparency help culture?",
+    "options": [
+      "Builds trust among employees",
+      "Reduces communication",
+      "Limits teamwork",
+      "Creates confusion"
+    ],
+    "correctAnswer": "Builds trust among employees",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is work-life balance?",
+    "options": [
+      "Working constantly",
+      "Avoiding work",
+      "Ignoring deadlines",
+      "Maintaining healthy boundary between work and personal life"
+    ],
+    "correctAnswer": "Maintaining healthy boundary between work and personal life",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Which behavior reflects ownership?",
+    "options": [
+      "Waiting for instructions always",
+      "Avoiding decisions",
+      "Blaming others",
+      "Taking initiative and responsibility"
+    ],
+    "correctAnswer": "Taking initiative and responsibility",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why is empathy valued in workplace culture?",
+    "options": [
+      "Improves collaboration and understanding",
+      "Reduces productivity",
+      "Creates conflict",
+      "Avoids accountability"
+    ],
+    "correctAnswer": "Improves collaboration and understanding",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What defines a learning culture?",
+    "options": [
+      "Static roles",
+      "Ignoring feedback",
+      "Continuous skill development",
+      "Avoiding training"
+    ],
+    "correctAnswer": "Continuous skill development",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is open communication?",
+    "options": [
+      "Sharing ideas freely and respectfully",
+      "Silent meetings",
+      "Top-down communication only",
+      "Avoiding feedback"
+    ],
+    "correctAnswer": "Sharing ideas freely and respectfully",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How can candidates prepare for culture-fit interviews?",
+    "options": [
+      "Study company values and environment",
+      "Memorize technical syntax",
+      "Guess answers",
+      "Skip research"
+    ],
+    "correctAnswer": "Study company values and environment",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What shows alignment with team-oriented culture?",
+    "options": [
+      "Seeking personal credit only",
+      "Avoiding collaboration",
+      "Working secretly",
+      "Supporting team success"
+    ],
+    "correctAnswer": "Supporting team success",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why do startups value flexibility?",
+    "options": [
+      "Avoid planning",
+      "Limit growth",
+      "Roles and priorities change quickly",
+      "Reduce responsibility"
+    ],
+    "correctAnswer": "Roles and priorities change quickly",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is ethical workplace behavior?",
+    "options": [
+      "Avoiding accountability",
+      "Taking shortcuts",
+      "Ignoring rules",
+      "Acting responsibly and honestly"
+    ],
+    "correctAnswer": "Acting responsibly and honestly",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How does positivity contribute to culture?",
+    "options": [
+      "Boosts morale and teamwork",
+      "Avoids responsibility",
+      "Creates distraction",
+      "Reduces seriousness"
+    ],
+    "correctAnswer": "Boosts morale and teamwork",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What indicates strong cultural adaptability?",
+    "options": [
+      "Ability to work with different personalities",
+      "Avoiding interaction",
+      "Working alone",
+      "Ignoring diversity"
+    ],
+    "correctAnswer": "Ability to work with different personalities",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is company vision?",
+    "options": [
+      "Long-term organizational goal",
+      "Salary plan",
+      "Team schedule",
+      "Daily tasks"
+    ],
+    "correctAnswer": "Long-term organizational goal",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why is trust important in company culture?",
+    "options": [
+      "Limits innovation",
+      "Enhances collaboration and performance",
+      "Avoids communication",
+      "Reduces leadership"
+    ],
+    "correctAnswer": "Enhances collaboration and performance",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is employee engagement?",
+    "options": [
+      "Ignoring goals",
+      "Working minimum hours",
+      "Emotional commitment to organization",
+      "Avoiding teamwork"
+    ],
+    "correctAnswer": "Emotional commitment to organization",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How should you react to organizational change?",
+    "options": [
+      "Avoid involvement",
+      "Resist immediately",
+      "Stay flexible and supportive",
+      "Complain openly"
+    ],
+    "correctAnswer": "Stay flexible and supportive",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What does mutual respect create?",
+    "options": [
+      "Isolation",
+      "Competition only",
+      "Healthy work environment",
+      "Hierarchy conflicts"
+    ],
+    "correctAnswer": "Healthy work environment",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What role does leadership play in culture?",
+    "options": [
+      "Sets example for behavior and values",
+      "Avoids decisions",
+      "Handles coding only",
+      "Focuses on profits only"
+    ],
+    "correctAnswer": "Sets example for behavior and values",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is collaboration?",
+    "options": [
+      "Avoiding communication",
+      "Working jointly toward goals",
+      "Competing internally",
+      "Working independently"
+    ],
+    "correctAnswer": "Working jointly toward goals",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why do companies value proactive employees?",
+    "options": [
+      "They work slower",
+      "They avoid teamwork",
+      "They contribute ideas and improvements",
+      "They reduce supervision"
+    ],
+    "correctAnswer": "They contribute ideas and improvements",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is constructive feedback?",
+    "options": [
+      "Feedback aimed at improvement",
+      "Ignoring mistakes",
+      "Personal criticism",
+      "Negative comments"
+    ],
+    "correctAnswer": "Feedback aimed at improvement",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How can you show respect during interviews?",
+    "options": [
+      "Rush answers",
+      "Interrupt frequently",
+      "Listen actively and respond thoughtfully",
+      "Ignore questions"
+    ],
+    "correctAnswer": "Listen actively and respond thoughtfully",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What indicates commitment to company culture?",
+    "options": [
+      "Avoiding teamwork",
+      "Following trends",
+      "Focusing only on salary",
+      "Aligning behavior with organizational values"
+    ],
+    "correctAnswer": "Aligning behavior with organizational values",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why is adaptability linked to innovation?",
+    "options": [
+      "Creates confusion",
+      "Reduces creativity",
+      "Change enables new solutions",
+      "Stops progress"
+    ],
+    "correctAnswer": "Change enables new solutions",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is shared responsibility?",
+    "options": [
+      "Individual competition",
+      "Team members collectively own outcomes",
+      "Avoiding accountability",
+      "Manager-only responsibility"
+    ],
+    "correctAnswer": "Team members collectively own outcomes",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "How does recognition impact culture?",
+    "options": [
+      "Encourages motivation and morale",
+      "Creates conflict",
+      "Increases pressure",
+      "Reduces teamwork"
+    ],
+    "correctAnswer": "Encourages motivation and morale",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is inclusive communication?",
+    "options": [
+      "Ensuring everyone feels heard",
+      "Limiting discussion",
+      "Ignoring quiet members",
+      "Dominating conversation"
+    ],
+    "correctAnswer": "Ensuring everyone feels heard",
+    "difficulty": "hard",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "Why do companies value authenticity?",
+    "options": [
+      "Avoids structure",
+      "Builds trust and transparency",
+      "Limits feedback",
+      "Reduces authority"
+    ],
+    "correctAnswer": "Builds trust and transparency",
+    "difficulty": "easy",
+    "topic": "Culture Fit"
+  },
+  {
+    "question": "What is the goal of culture-fit evaluation?",
+    "options": [
+      "Measure typing speed",
+      "Test technical expertise",
+      "Evaluate academic grades",
+      "Ensure mutual compatibility between employee and organization"
+    ],
+    "correctAnswer": "Ensure mutual compatibility between employee and organization",
+    "difficulty": "medium",
+    "topic": "Culture Fit"
+  }
+]

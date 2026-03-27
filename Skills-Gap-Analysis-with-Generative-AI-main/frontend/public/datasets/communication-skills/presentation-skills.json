@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the primary goal of a presentation?",
+    "options": [
+      "To impress with complex slides",
+      "To clearly communicate ideas to an audience",
+      "To fill time",
+      "To read information aloud"
+    ],
+    "correctAnswer": "To clearly communicate ideas to an audience",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What should be prepared first before creating slides?",
+    "options": [
+      "The presentation objective and key message",
+      "Animations",
+      "Background music",
+      "Color themes"
+    ],
+    "correctAnswer": "The presentation objective and key message",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Which structure is commonly used in presentations?",
+    "options": [
+      "Data, Images, Silence",
+      "Introduction, Body, Conclusion",
+      "Start, Pause, End",
+      "Topic, Joke, Finish"
+    ],
+    "correctAnswer": "Introduction, Body, Conclusion",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What makes a presentation effective?",
+    "options": [
+      "Clear message and audience engagement",
+      "Long paragraphs",
+      "Reading slides",
+      "Complex vocabulary"
+    ],
+    "correctAnswer": "Clear message and audience engagement",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why is knowing your audience important?",
+    "options": [
+      "It avoids visuals",
+      "It helps tailor content and delivery",
+      "It removes preparation",
+      "It shortens slides"
+    ],
+    "correctAnswer": "It helps tailor content and delivery",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is the ideal amount of text per slide?",
+    "options": [
+      "Long explanations",
+      "Entire scripts",
+      "Full paragraphs",
+      "Minimal key points"
+    ],
+    "correctAnswer": "Minimal key points",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Which visual aid improves understanding?",
+    "options": [
+      "Blank slides",
+      "Charts and diagrams",
+      "Random images",
+      "Dense text"
+    ],
+    "correctAnswer": "Charts and diagrams",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is the purpose of an opening hook?",
+    "options": [
+      "To confuse listeners",
+      "To avoid introduction",
+      "To end presentation early",
+      "To capture audience attention"
+    ],
+    "correctAnswer": "To capture audience attention",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Which speaking style is most effective?",
+    "options": [
+      "Whispering",
+      "Very fast speaking",
+      "Conversational and confident",
+      "Monotone reading"
+    ],
+    "correctAnswer": "Conversational and confident",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should presenters maintain eye contact?",
+    "options": [
+      "To build connection with audience",
+      "To reduce speaking",
+      "To avoid questions",
+      "To memorize slides"
+    ],
+    "correctAnswer": "To build connection with audience",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What role does body language play?",
+    "options": [
+      "Shortens presentation",
+      "Replaces speech",
+      "Reinforces confidence and clarity",
+      "Confuses audience"
+    ],
+    "correctAnswer": "Reinforces confidence and clarity",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What should presenters avoid?",
+    "options": [
+      "Reading directly from slides",
+      "Using visuals",
+      "Practicing beforehand",
+      "Explaining examples"
+    ],
+    "correctAnswer": "Reading directly from slides",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why is rehearsal important?",
+    "options": [
+      "Improves timing and confidence",
+      "Avoids audience interaction",
+      "Removes need for slides",
+      "Reduces preparation"
+    ],
+    "correctAnswer": "Improves timing and confidence",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is slide consistency?",
+    "options": [
+      "Using random layouts",
+      "Using uniform fonts and colors",
+      "Changing design frequently",
+      "Adding excessive effects"
+    ],
+    "correctAnswer": "Using uniform fonts and colors",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "How should data be presented?",
+    "options": [
+      "Unexplained numbers",
+      "Using simple visuals and highlights",
+      "Large tables of text",
+      "Small unreadable fonts"
+    ],
+    "correctAnswer": "Using simple visuals and highlights",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What helps manage presentation anxiety?",
+    "options": [
+      "Avoiding eye contact",
+      "Practice and preparation",
+      "Skipping introduction",
+      "Speaking quickly"
+    ],
+    "correctAnswer": "Practice and preparation",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should presenters pause occasionally?",
+    "options": [
+      "To forget content",
+      "To distract audience",
+      "To emphasize points and allow understanding",
+      "To end early"
+    ],
+    "correctAnswer": "To emphasize points and allow understanding",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is storytelling in presentations?",
+    "options": [
+      "Avoiding structure",
+      "Adding unrelated jokes",
+      "Reading reports",
+      "Using narratives to explain ideas"
+    ],
+    "correctAnswer": "Using narratives to explain ideas",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Which tone is best for professional presentations?",
+    "options": [
+      "Clear and confident",
+      "Overly casual",
+      "Uncertain",
+      "Aggressive"
+    ],
+    "correctAnswer": "Clear and confident",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is audience engagement?",
+    "options": [
+      "Ignoring listeners",
+      "Encouraging interaction and attention",
+      "Reading continuously",
+      "Avoiding questions"
+    ],
+    "correctAnswer": "Encouraging interaction and attention",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should slides include visuals?",
+    "options": [
+      "They reduce focus",
+      "They replace speaking",
+      "They lengthen time",
+      "They improve retention and clarity"
+    ],
+    "correctAnswer": "They improve retention and clarity",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is a strong conclusion?",
+    "options": [
+      "Summary with a clear takeaway",
+      "Repeating entire presentation",
+      "Adding new topics",
+      "Ending abruptly"
+    ],
+    "correctAnswer": "Summary with a clear takeaway",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "How should presenters handle questions?",
+    "options": [
+      "Listen carefully and respond clearly",
+      "Ignore questions",
+      "Change topic",
+      "Argue with audience"
+    ],
+    "correctAnswer": "Listen carefully and respond clearly",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is the ideal font size for readability?",
+    "options": [
+      "Decorative fonts",
+      "Very small text",
+      "Mixed sizes",
+      "Large and easily readable text"
+    ],
+    "correctAnswer": "Large and easily readable text",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What does confidence in delivery show?",
+    "options": [
+      "Memorization only",
+      "Speed",
+      "Arrogance",
+      "Preparation and subject knowledge"
+    ],
+    "correctAnswer": "Preparation and subject knowledge",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should presenters avoid overcrowded slides?",
+    "options": [
+      "They look professional",
+      "They improve detail",
+      "They save time",
+      "They overwhelm the audience"
+    ],
+    "correctAnswer": "They overwhelm the audience",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What helps maintain audience attention?",
+    "options": [
+      "No movement",
+      "Constant reading",
+      "Monotone voice",
+      "Varied tone and pacing"
+    ],
+    "correctAnswer": "Varied tone and pacing",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is the role of examples?",
+    "options": [
+      "Confuse audience",
+      "Clarify complex ideas",
+      "Extend presentation unnecessarily",
+      "Replace explanation"
+    ],
+    "correctAnswer": "Clarify complex ideas",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why is timing important?",
+    "options": [
+      "Ensures all points are covered effectively",
+      "Avoids planning",
+      "Ends presentation faster",
+      "Removes discussion"
+    ],
+    "correctAnswer": "Ensures all points are covered effectively",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What should presenters do before starting?",
+    "options": [
+      "Skip preparation",
+      "Start immediately",
+      "Test equipment and slides",
+      "Avoid rehearsal"
+    ],
+    "correctAnswer": "Test equipment and slides",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is visual hierarchy?",
+    "options": [
+      "Hidden text",
+      "Random formatting",
+      "Equal emphasis everywhere",
+      "Highlighting important information clearly"
+    ],
+    "correctAnswer": "Highlighting important information clearly",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should presenters speak clearly?",
+    "options": [
+      "To sound formal",
+      "To avoid engagement",
+      "To ensure audience understanding",
+      "To finish quickly"
+    ],
+    "correctAnswer": "To ensure audience understanding",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is a call to action?",
+    "options": [
+      "Repeating introduction",
+      "Ending silently",
+      "Adding unrelated content",
+      "Encouraging audience to take next steps"
+    ],
+    "correctAnswer": "Encouraging audience to take next steps",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Which slide design is most effective?",
+    "options": [
+      "Overloaded graphics",
+      "Dense paragraphs",
+      "Simple and clean layout",
+      "Bright flashing colors"
+    ],
+    "correctAnswer": "Simple and clean layout",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should presenters avoid filler words?",
+    "options": [
+      "They add humor",
+      "They increase time",
+      "They improve engagement",
+      "They reduce professionalism and clarity"
+    ],
+    "correctAnswer": "They reduce professionalism and clarity",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is audience-centered presentation?",
+    "options": [
+      "Focusing on audience needs and interests",
+      "Ignoring feedback",
+      "Using technical jargon only",
+      "Focusing only on speaker"
+    ],
+    "correctAnswer": "Focusing on audience needs and interests",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why use bullet points?",
+    "options": [
+      "To add decoration",
+      "To present ideas clearly and briefly",
+      "To fill space",
+      "To avoid explanation"
+    ],
+    "correctAnswer": "To present ideas clearly and briefly",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What improves credibility during presentations?",
+    "options": [
+      "Complex words",
+      "Accurate data and confident delivery",
+      "Long slides",
+      "Speaking loudly only"
+    ],
+    "correctAnswer": "Accurate data and confident delivery",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What does pacing refer to?",
+    "options": [
+      "Room setup",
+      "Slide color",
+      "Speed and rhythm of speaking",
+      "Font choice"
+    ],
+    "correctAnswer": "Speed and rhythm of speaking",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should presenters vary voice tone?",
+    "options": [
+      "To confuse listeners",
+      "To maintain interest and emphasize points",
+      "To reduce clarity",
+      "To speed up"
+    ],
+    "correctAnswer": "To maintain interest and emphasize points",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is the benefit of visual storytelling?",
+    "options": [
+      "Extends duration",
+      "Adds confusion",
+      "Makes concepts easier to remember",
+      "Avoids explanation"
+    ],
+    "correctAnswer": "Makes concepts easier to remember",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "How should presenters respond to mistakes?",
+    "options": [
+      "Stay calm and continue confidently",
+      "Stop presentation",
+      "Blame equipment",
+      "Apologize repeatedly"
+    ],
+    "correctAnswer": "Stay calm and continue confidently",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is slide transition moderation?",
+    "options": [
+      "Avoiding slides",
+      "Changing themes often",
+      "Using many animations",
+      "Using minimal transitions for professionalism"
+    ],
+    "correctAnswer": "Using minimal transitions for professionalism",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why is feedback important after presenting?",
+    "options": [
+      "Ends discussion",
+      "Helps improve future presentations",
+      "Reduces confidence",
+      "Avoids improvement"
+    ],
+    "correctAnswer": "Helps improve future presentations",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What supports audience retention?",
+    "options": [
+      "Complex language",
+      "Clear structure and repetition of key ideas",
+      "Long paragraphs",
+      "Fast delivery"
+    ],
+    "correctAnswer": "Clear structure and repetition of key ideas",
+    "difficulty": "easy",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What should be included in an introduction?",
+    "options": [
+      "Unrelated stories",
+      "Technical data only",
+      "Purpose and overview of topics",
+      "Detailed conclusion"
+    ],
+    "correctAnswer": "Purpose and overview of topics",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What helps explain technical topics?",
+    "options": [
+      "Simple language and examples",
+      "Heavy jargon",
+      "Reading documents",
+      "Long equations only"
+    ],
+    "correctAnswer": "Simple language and examples",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "Why should presenters smile appropriately?",
+    "options": [
+      "Avoids engagement",
+      "Reduces authority",
+      "Ends talk quickly",
+      "Creates a positive connection"
+    ],
+    "correctAnswer": "Creates a positive connection",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "What is the final step after presenting?",
+    "options": [
+      "Ignore audience",
+      "Leave immediately",
+      "Restart presentation",
+      "Thank the audience and close confidently"
+    ],
+    "correctAnswer": "Thank the audience and close confidently",
+    "difficulty": "hard",
+    "topic": "Presentation Skills"
+  },
+  {
+    "question": "How does Presentation Skills impact efficiency in Communication Skills?",
+    "options": [
+      "It has no impact",
+      "By increasing the cost of operations",
+      "By making it harder for teams to collaborate",
+      "By optimizing resource allocation and reducing waste"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "medium",
+    "topic": "Presentation Skills"
+  }
+]

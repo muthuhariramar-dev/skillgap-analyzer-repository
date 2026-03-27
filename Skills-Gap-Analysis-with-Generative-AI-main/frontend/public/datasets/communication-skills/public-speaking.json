@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the primary goal of public speaking?",
+    "options": [
+      "Speak as long as possible",
+      "Communicate ideas clearly to an audience",
+      "Impress with vocabulary",
+      "Memorize scripts"
+    ],
+    "correctAnswer": "Communicate ideas clearly to an audience",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What helps reduce stage fright?",
+    "options": [
+      "Speak quickly",
+      "Avoid eye contact",
+      "Preparation and practice",
+      "Ignore audience"
+    ],
+    "correctAnswer": "Preparation and practice",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Good posture during speaking helps?",
+    "options": [
+      "Reduce visibility",
+      "Hide nervousness",
+      "End speech faster",
+      "Improve confidence and clarity"
+    ],
+    "correctAnswer": "Improve confidence and clarity",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is audience analysis?",
+    "options": [
+      "Counting audience members",
+      "Preparing slides only",
+      "Choosing venue",
+      "Understanding audience needs and expectations"
+    ],
+    "correctAnswer": "Understanding audience needs and expectations",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why is eye contact important?",
+    "options": [
+      "Reduces preparation",
+      "Builds connection with audience",
+      "Avoids questions",
+      "Speeds speech"
+    ],
+    "correctAnswer": "Builds connection with audience",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is vocal modulation?",
+    "options": [
+      "Varying tone and pitch while speaking",
+      "Speaking monotonously",
+      "Reading silently",
+      "Speaking loudly always"
+    ],
+    "correctAnswer": "Varying tone and pitch while speaking",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why are pauses useful in speeches?",
+    "options": [
+      "Emphasize important points",
+      "Fill time",
+      "Show confusion",
+      "Slow presentation unnecessarily"
+    ],
+    "correctAnswer": "Emphasize important points",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is the ideal speech opening?",
+    "options": [
+      "Long silence",
+      "Complex definition",
+      "Apology",
+      "An engaging hook or introduction"
+    ],
+    "correctAnswer": "An engaging hook or introduction",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What should speakers avoid?",
+    "options": [
+      "Audience interaction",
+      "Reading slides word-for-word",
+      "Practice",
+      "Clear examples"
+    ],
+    "correctAnswer": "Reading slides word-for-word",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What does body language communicate?",
+    "options": [
+      "Confidence and engagement",
+      "Slide quality",
+      "Speech duration",
+      "Technical accuracy"
+    ],
+    "correctAnswer": "Confidence and engagement",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why is storytelling effective in public speaking?",
+    "options": [
+      "Avoids facts",
+      "Increases speech length",
+      "Makes message memorable",
+      "Reduces clarity"
+    ],
+    "correctAnswer": "Makes message memorable",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is the role of gestures?",
+    "options": [
+      "Support and emphasize ideas",
+      "Distract audience",
+      "Replace speech",
+      "Avoid communication"
+    ],
+    "correctAnswer": "Support and emphasize ideas",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "How should a speaker handle mistakes?",
+    "options": [
+      "Apologize repeatedly",
+      "Stop speaking",
+      "Stay calm and continue",
+      "Leave stage"
+    ],
+    "correctAnswer": "Stay calm and continue",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is a call to action?",
+    "options": [
+      "Encouraging audience to take next step",
+      "Ignoring audience",
+      "Ending abruptly",
+      "Repeating introduction"
+    ],
+    "correctAnswer": "Encouraging audience to take next step",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why is practice important?",
+    "options": [
+      "Avoids planning",
+      "Reduces preparation",
+      "Replaces knowledge",
+      "Improves confidence and delivery"
+    ],
+    "correctAnswer": "Improves confidence and delivery",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is speech clarity?",
+    "options": [
+      "Avoiding pauses",
+      "Speaking fast",
+      "Using complex words",
+      "Easy-to-understand communication"
+    ],
+    "correctAnswer": "Easy-to-understand communication",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What helps maintain audience attention?",
+    "options": [
+      "Reading notes constantly",
+      "Interactive engagement",
+      "Monotone delivery",
+      "Long paragraphs"
+    ],
+    "correctAnswer": "Interactive engagement",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is the purpose of visual aids?",
+    "options": [
+      "Add decoration only",
+      "Support understanding of ideas",
+      "Increase text",
+      "Replace speaker"
+    ],
+    "correctAnswer": "Support understanding of ideas",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "How fast should a speaker talk?",
+    "options": [
+      "Random speed",
+      "Very slow",
+      "Very fast",
+      "Moderate and clear pace"
+    ],
+    "correctAnswer": "Moderate and clear pace",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What does confidence in speaking show?",
+    "options": [
+      "Loud voice",
+      "Arrogance",
+      "Memorization only",
+      "Preparation and belief in message"
+    ],
+    "correctAnswer": "Preparation and belief in message",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is audience feedback?",
+    "options": [
+      "Microphone quality",
+      "Speech script",
+      "Audience reactions during speech",
+      "Slide design"
+    ],
+    "correctAnswer": "Audience reactions during speech",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is an effective conclusion?",
+    "options": [
+      "Abrupt ending",
+      "Summary with strong closing message",
+      "New topic introduction",
+      "Apology"
+    ],
+    "correctAnswer": "Summary with strong closing message",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why is tone important?",
+    "options": [
+      "Changes slides",
+      "Controls timing",
+      "Conveys emotion and meaning",
+      "Reduces content"
+    ],
+    "correctAnswer": "Conveys emotion and meaning",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What should speakers do before presenting?",
+    "options": [
+      "Skip preparation",
+      "Copy content",
+      "Memorize without understanding",
+      "Understand topic thoroughly"
+    ],
+    "correctAnswer": "Understand topic thoroughly",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is persuasive speaking?",
+    "options": [
+      "Influencing audience opinions",
+      "Talking randomly",
+      "Reading information",
+      "Avoiding interaction"
+    ],
+    "correctAnswer": "Influencing audience opinions",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why avoid filler words?",
+    "options": [
+      "Add humor",
+      "Slow speech",
+      "Increase speech length",
+      "Improve professionalism and clarity"
+    ],
+    "correctAnswer": "Improve professionalism and clarity",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What does active audience engagement involve?",
+    "options": [
+      "Reading notes",
+      "Ignoring audience",
+      "Standing still",
+      "Asking questions or interaction"
+    ],
+    "correctAnswer": "Asking questions or interaction",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is rehearsal?",
+    "options": [
+      "Practicing speech beforehand",
+      "Writing slides",
+      "Ending presentation",
+      "Choosing clothes"
+    ],
+    "correctAnswer": "Practicing speech beforehand",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is stage presence?",
+    "options": [
+      "Confidence and control on stage",
+      "Standing still",
+      "Reading notes",
+      "Loud speaking only"
+    ],
+    "correctAnswer": "Confidence and control on stage",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why should speakers control breathing?",
+    "options": [
+      "Increase speed",
+      "Maintain calm and voice stability",
+      "Speak louder",
+      "Avoid pauses"
+    ],
+    "correctAnswer": "Maintain calm and voice stability",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is impromptu speaking?",
+    "options": [
+      "Script reading",
+      "Recorded speech",
+      "Speaking without preparation",
+      "Silent communication"
+    ],
+    "correctAnswer": "Speaking without preparation",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is informative speaking?",
+    "options": [
+      "Selling product",
+      "Sharing knowledge with audience",
+      "Arguing",
+      "Debating"
+    ],
+    "correctAnswer": "Sharing knowledge with audience",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "How should speakers respond to questions?",
+    "options": [
+      "Listen carefully and answer clearly",
+      "Argue",
+      "Ignore questions",
+      "Interrupt audience"
+    ],
+    "correctAnswer": "Listen carefully and answer clearly",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What makes slides effective?",
+    "options": [
+      "Too much text",
+      "Simple visuals and key points",
+      "Bright distractions",
+      "Large paragraphs"
+    ],
+    "correctAnswer": "Simple visuals and key points",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why is confidence built through preparation?",
+    "options": [
+      "Reduces uncertainty",
+      "Removes questions",
+      "Eliminates audience",
+      "Shortens speech"
+    ],
+    "correctAnswer": "Reduces uncertainty",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is speech structure?",
+    "options": [
+      "Random flow",
+      "Introduction, body, conclusion",
+      "Beginning only",
+      "Ending only"
+    ],
+    "correctAnswer": "Introduction, body, conclusion",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What should you do if audience loses interest?",
+    "options": [
+      "Speak louder only",
+      "Ignore audience",
+      "Change tone or engage interaction",
+      "End speech"
+    ],
+    "correctAnswer": "Change tone or engage interaction",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is articulation?",
+    "options": [
+      "Speaking fast",
+      "Clear pronunciation of words",
+      "Whispering",
+      "Using jargon"
+    ],
+    "correctAnswer": "Clear pronunciation of words",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why is authenticity important?",
+    "options": [
+      "Increases speech length",
+      "Avoids preparation",
+      "Adds humor",
+      "Builds trust with audience"
+    ],
+    "correctAnswer": "Builds trust with audience",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is persuasive tone?",
+    "options": [
+      "Silent delivery",
+      "Aggressive speech",
+      "Encouraging agreement respectfully",
+      "Monotone"
+    ],
+    "correctAnswer": "Encouraging agreement respectfully",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What helps remember speech points?",
+    "options": [
+      "Using keywords and structure",
+      "Memorizing every word",
+      "Reading slides",
+      "Improvising entirely"
+    ],
+    "correctAnswer": "Using keywords and structure",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is audience-centered speaking?",
+    "options": [
+      "Focusing on audience needs",
+      "Time limit only",
+      "Slides only",
+      "Speaker needs only"
+    ],
+    "correctAnswer": "Focusing on audience needs",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why is enthusiasm important?",
+    "options": [
+      "Keeps audience engaged",
+      "Ends presentation quickly",
+      "Avoids questions",
+      "Reduces speech time"
+    ],
+    "correctAnswer": "Keeps audience engaged",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is visual contact?",
+    "options": [
+      "Closing eyes",
+      "Looking down always",
+      "Watching slides",
+      "Looking at audience sections"
+    ],
+    "correctAnswer": "Looking at audience sections",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is speech pacing?",
+    "options": [
+      "Talking slowly always",
+      "Controlling speed for clarity",
+      "Talking fast",
+      "Random pauses"
+    ],
+    "correctAnswer": "Controlling speed for clarity",
+    "difficulty": "hard",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "Why summarize key points?",
+    "options": [
+      "Extend speech",
+      "Reinforce understanding",
+      "Avoid ending",
+      "Add new ideas"
+    ],
+    "correctAnswer": "Reinforce understanding",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is effective communication?",
+    "options": [
+      "Complex language",
+      "Clear message understood by audience",
+      "Long speeches",
+      "Technical jargon"
+    ],
+    "correctAnswer": "Clear message understood by audience",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What does confidence without preparation cause?",
+    "options": [
+      "Perfect speech",
+      "Poor delivery",
+      "Audience engagement",
+      "Better clarity"
+    ],
+    "correctAnswer": "Poor delivery",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What is audience engagement technique?",
+    "options": [
+      "Speaking softly",
+      "Ignoring audience",
+      "Reading text",
+      "Storytelling or questions"
+    ],
+    "correctAnswer": "Storytelling or questions",
+    "difficulty": "easy",
+    "topic": "Public Speaking"
+  },
+  {
+    "question": "What defines a successful speech?",
+    "options": [
+      "Many slides",
+      "Complex words",
+      "Audience understands and remembers message",
+      "Long duration"
+    ],
+    "correctAnswer": "Audience understands and remembers message",
+    "difficulty": "medium",
+    "topic": "Public Speaking"
+  }
+]

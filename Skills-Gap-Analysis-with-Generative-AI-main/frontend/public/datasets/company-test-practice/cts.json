@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the time complexity of inserting an element into a hash table on average?",
+    "options": [
+      "O(n log n)",
+      "O(1)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "correctAnswer": "O(1)",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which data structure is most suitable for implementing recursion?",
+    "options": [
+      "Heap",
+      "Stack",
+      "Graph",
+      "Queue"
+    ],
+    "correctAnswer": "Stack",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which sorting algorithm performs best in nearly sorted data?",
+    "options": [
+      "Quick Sort",
+      "Insertion Sort",
+      "Heap Sort",
+      "Selection Sort"
+    ],
+    "correctAnswer": "Insertion Sort",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is the main purpose of normalization in DBMS?",
+    "options": [
+      "Encrypt records",
+      "Eliminate redundancy and dependency",
+      "Improve UI",
+      "Increase redundancy"
+    ],
+    "correctAnswer": "Eliminate redundancy and dependency",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which ACID property ensures database consistency after a transaction?",
+    "options": [
+      "Consistency",
+      "Durability",
+      "Isolation",
+      "Atomicity"
+    ],
+    "correctAnswer": "Consistency",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which OS scheduling algorithm uses time slices?",
+    "options": [
+      "FCFS",
+      "Shortest Job First",
+      "Round Robin",
+      "Priority Scheduling"
+    ],
+    "correctAnswer": "Round Robin",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is a deadlock condition?",
+    "options": [
+      "CPU overload",
+      "Memory leak",
+      "Disk failure",
+      "Processes waiting indefinitely for each other\u2019s resources"
+    ],
+    "correctAnswer": "Processes waiting indefinitely for each other\u2019s resources",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which traversal method visits root node first?",
+    "options": [
+      "Postorder",
+      "Inorder",
+      "Preorder Traversal",
+      "Level Order"
+    ],
+    "correctAnswer": "Preorder Traversal",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "What does DNS primarily do?",
+    "options": [
+      "Encrypts communication",
+      "Stores webpages",
+      "Maps domain names to IP addresses",
+      "Transfers files"
+    ],
+    "correctAnswer": "Maps domain names to IP addresses",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which protocol is connection-oriented?",
+    "options": [
+      "ICMP",
+      "IP",
+      "TCP",
+      "UDP"
+    ],
+    "correctAnswer": "TCP",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which data structure follows LIFO?",
+    "options": [
+      "Stack",
+      "Graph",
+      "Queue",
+      "Tree"
+    ],
+    "correctAnswer": "Stack",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which SQL command removes a table?",
+    "options": [
+      "CLEAR",
+      "DROP",
+      "DELETE",
+      "REMOVE"
+    ],
+    "correctAnswer": "DROP",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which join returns all rows from left table and matched rows from right?",
+    "options": [
+      "CROSS JOIN",
+      "INNER JOIN",
+      "RIGHT JOIN",
+      "LEFT JOIN"
+    ],
+    "correctAnswer": "LEFT JOIN",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which concept hides implementation details?",
+    "options": [
+      "Abstraction",
+      "Polymorphism",
+      "Inheritance",
+      "Compilation"
+    ],
+    "correctAnswer": "Abstraction",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which OOP principle allows method overriding?",
+    "options": [
+      "Encapsulation",
+      "Polymorphism",
+      "Compilation",
+      "Aggregation"
+    ],
+    "correctAnswer": "Polymorphism",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which memory allocation occurs during runtime?",
+    "options": [
+      "ROM",
+      "Register",
+      "Heap",
+      "Cache"
+    ],
+    "correctAnswer": "Heap",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which HTTP status code represents 'Not Found'?",
+    "options": [
+      "200",
+      "500",
+      "404",
+      "301"
+    ],
+    "correctAnswer": "404",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which algorithm finds shortest path in graphs with non-negative weights?",
+    "options": [
+      "BFS",
+      "Prim\u2019s",
+      "DFS",
+      "Dijkstra\u2019s Algorithm"
+    ],
+    "correctAnswer": "Dijkstra\u2019s Algorithm",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which database key uniquely identifies each record?",
+    "options": [
+      "Candidate Key",
+      "Primary Key",
+      "Composite Key",
+      "Foreign Key"
+    ],
+    "correctAnswer": "Primary Key",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which OS concept allows multiple threads within a process?",
+    "options": [
+      "Multithreading",
+      "Buffering",
+      "Spooling",
+      "Paging"
+    ],
+    "correctAnswer": "Multithreading",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is encapsulation?",
+    "options": [
+      "Data duplication",
+      "Memory allocation",
+      "Binding data and methods into a single unit",
+      "Code execution"
+    ],
+    "correctAnswer": "Binding data and methods into a single unit",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which data structure is used in BFS traversal?",
+    "options": [
+      "Heap",
+      "Queue",
+      "Stack",
+      "Tree"
+    ],
+    "correctAnswer": "Queue",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which protocol is used to send emails?",
+    "options": [
+      "SMTP",
+      "HTTP",
+      "SNMP",
+      "FTP"
+    ],
+    "correctAnswer": "SMTP",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is hashing mainly used for?",
+    "options": [
+      "Fast searching and indexing",
+      "Memory cleanup",
+      "Sorting arrays",
+      "Encrypting passwords only"
+    ],
+    "correctAnswer": "Fast searching and indexing",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which type of testing checks integration between modules?",
+    "options": [
+      "Unit Testing",
+      "Regression Removal",
+      "Acceptance Testing",
+      "Integration Testing"
+    ],
+    "correctAnswer": "Integration Testing",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which layer of OSI handles end-to-end communication?",
+    "options": [
+      "Transport Layer",
+      "Network Layer",
+      "Physical Layer",
+      "Session Layer"
+    ],
+    "correctAnswer": "Transport Layer",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which structure stores hierarchical data?",
+    "options": [
+      "Queue",
+      "Array",
+      "Stack",
+      "Tree"
+    ],
+    "correctAnswer": "Tree",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which algorithm uses divide and conquer strategy?",
+    "options": [
+      "Insertion Sort",
+      "Bubble Sort",
+      "Linear Search",
+      "Merge Sort"
+    ],
+    "correctAnswer": "Merge Sort",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is virtualization?",
+    "options": [
+      "Creating virtual versions of hardware resources",
+      "Deleting data",
+      "Compiling programs",
+      "Encrypting files"
+    ],
+    "correctAnswer": "Creating virtual versions of hardware resources",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which NoSQL database is document-based?",
+    "options": [
+      "Oracle",
+      "MongoDB",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "correctAnswer": "MongoDB",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is REST API?",
+    "options": [
+      "Programming language",
+      "Database schema",
+      "Operating system",
+      "Architectural style for web services communication"
+    ],
+    "correctAnswer": "Architectural style for web services communication",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which Git command uploads commits to remote repository?",
+    "options": [
+      "git push",
+      "git clone",
+      "git init",
+      "git pull"
+    ],
+    "correctAnswer": "git push",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which cloud model provides software over internet?",
+    "options": [
+      "DaaS",
+      "PaaS",
+      "IaaS",
+      "SaaS"
+    ],
+    "correctAnswer": "SaaS",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which algorithm detects cycles in graphs?",
+    "options": [
+      "Selection Sort",
+      "DFS",
+      "Binary Search",
+      "Quick Sort"
+    ],
+    "correctAnswer": "DFS",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which memory is non-volatile?",
+    "options": [
+      "Cache",
+      "ROM",
+      "RAM",
+      "Register"
+    ],
+    "correctAnswer": "ROM",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is load balancing?",
+    "options": [
+      "Encrypting requests",
+      "Reducing CPU speed",
+      "Distributing workload across multiple servers",
+      "Blocking traffic"
+    ],
+    "correctAnswer": "Distributing workload across multiple servers",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which HTTP method is idempotent?",
+    "options": [
+      "PATCH",
+      "POST",
+      "CONNECT",
+      "PUT"
+    ],
+    "correctAnswer": "PUT",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is a microservice?",
+    "options": [
+      "Large monolithic app",
+      "Frontend framework",
+      "Database engine",
+      "Small independent service in distributed architecture"
+    ],
+    "correctAnswer": "Small independent service in distributed architecture",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which tool automates CI/CD pipelines?",
+    "options": [
+      "Excel",
+      "Jenkins",
+      "Notepad",
+      "Photoshop"
+    ],
+    "correctAnswer": "Jenkins",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which SQL clause filters grouped data?",
+    "options": [
+      "HAVING",
+      "DISTINCT",
+      "ORDER BY",
+      "WHERE"
+    ],
+    "correctAnswer": "HAVING",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is concurrency?",
+    "options": [
+      "Multiple processes executing simultaneously",
+      "Compilation",
+      "Sequential execution",
+      "Linking"
+    ],
+    "correctAnswer": "Multiple processes executing simultaneously",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which data structure is used for priority scheduling?",
+    "options": [
+      "Priority Queue",
+      "Linked List",
+      "Array",
+      "Stack"
+    ],
+    "correctAnswer": "Priority Queue",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which concept improves fault tolerance using redundancy?",
+    "options": [
+      "Normalization",
+      "Indexing",
+      "Compilation",
+      "Replication"
+    ],
+    "correctAnswer": "Replication",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which algorithm technique stores previously computed results?",
+    "options": [
+      "Linear Search",
+      "Dynamic Programming",
+      "Backtracking only",
+      "Greedy Method"
+    ],
+    "correctAnswer": "Dynamic Programming",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is containerization?",
+    "options": [
+      "Testing UI",
+      "Packaging application with dependencies for consistent deployment",
+      "Encrypting software",
+      "Database backup"
+    ],
+    "correctAnswer": "Packaging application with dependencies for consistent deployment",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which command creates a new Git repository?",
+    "options": [
+      "git new",
+      "git start",
+      "git create",
+      "git init"
+    ],
+    "correctAnswer": "git init",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which OS component manages memory allocation?",
+    "options": [
+      "Memory Manager",
+      "Loader",
+      "Shell",
+      "Compiler"
+    ],
+    "correctAnswer": "Memory Manager",
+    "difficulty": "medium",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is API rate limiting?",
+    "options": [
+      "Caching files",
+      "Increasing bandwidth",
+      "Restricting number of client requests",
+      "Encrypting data"
+    ],
+    "correctAnswer": "Restricting number of client requests",
+    "difficulty": "hard",
+    "topic": "CTS"
+  },
+  {
+    "question": "Which testing ensures system works as a whole?",
+    "options": [
+      "Smoke Testing",
+      "Static Testing",
+      "System Testing",
+      "Unit Testing"
+    ],
+    "correctAnswer": "System Testing",
+    "difficulty": "easy",
+    "topic": "CTS"
+  },
+  {
+    "question": "What is horizontal scaling?",
+    "options": [
+      "Reducing servers",
+      "Upgrading CPU",
+      "Adding more machines to handle load",
+      "Increasing RAM only"
+    ],
+    "correctAnswer": "Adding more machines to handle load",
+    "difficulty": "medium",
+    "topic": "CTS"
+  }
+]

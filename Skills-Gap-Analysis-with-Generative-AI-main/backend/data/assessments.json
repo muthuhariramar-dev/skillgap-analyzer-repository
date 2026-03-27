@@ -1,0 +1,480 @@
+[
+    {
+        "id": "028125e3-1f78-4f8d-91e2-1965f35dc108",
+        "userEmail": "d2733948-c2c9-4927-8dae-deb340c1ccc6",
+        "timestamp": "2026-03-20T13:00:52.361808",
+        "module": "qa-assessment",
+        "result": {
+            "scores": {
+                "proficiency": 80
+            },
+            "recommendations": {
+                "topicRecommendations": [
+                    "A1"
+                ]
+            }
+        }
+    },
+    {
+        "id": "7dfc8563-b6fd-4715-80c6-ad630128d7c2",
+        "userEmail": "e582b72e-e324-42b9-9495-97cce1e467a4",
+        "timestamp": "2026-03-20T13:00:52.361808",
+        "module": "qa-assessment",
+        "result": {
+            "scores": {
+                "proficiency": 40
+            },
+            "recommendations": {
+                "topicRecommendations": [
+                    "B1"
+                ]
+            }
+        }
+    },
+    {
+        "id": "9583683f-22c4-4d83-a5e1-f8a74968b9f8",
+        "userEmail": "6306a6ad-e98e-4d71-8120-92b2bdd269ba",
+        "timestamp": "2026-03-20T13:28:28.700901",
+        "module": "qa-assessment",
+        "result": {
+            "success": true,
+            "user": "6306a6ad-e98e-4d71-8120-92b2bdd269ba",
+            "timestamp": "2026-03-20T07:58:28.698318",
+            "scores": {
+                "mcq": {
+                    "score": 100.0,
+                    "correct": 1,
+                    "total": 1
+                },
+                "coding": {
+                    "score": 0.0,
+                    "attempted": 0,
+                    "total": 0
+                },
+                "behavior": {
+                    "score": 100,
+                    "violations": 0
+                },
+                "proficiency": 92.3
+            },
+            "topicAnalysis": {
+                "Algorithms": {
+                    "accuracy": 100.0,
+                    "source": "mcq"
+                }
+            },
+            "weakTopics": [],
+            "recommendations": {
+                "overall": "Excellent performance! Focus on mastering advanced topics and system design.",
+                "proficiencyLevel": "Expert",
+                "topicRecommendations": []
+            }
+        }
+    },
+    {
+        "id": "cd938e15-81e1-49c7-8300-d1cd4d33b17a",
+        "userEmail": "480d0350-0a75-567d-802d-b0fea6279770",
+        "timestamp": "2026-03-20T14:32:48.338551",
+        "module": "placement-risk",
+        "result": {
+            "success": true,
+            "user": "480d0350-0a75-567d-802d-b0fea6279770",
+            "timestamp": "2026-03-20T09:02:48.337543",
+            "scores": {
+                "mcq": {
+                    "score": 0.0,
+                    "correct": 0,
+                    "total": 13
+                },
+                "coding": {
+                    "score": 0.0,
+                    "attempted": 0,
+                    "total": 0
+                },
+                "behavior": {
+                    "score": 85,
+                    "violations": 1
+                },
+                "proficiency": 36.6
+            },
+            "topicAnalysis": {
+                "Data Structures & Algorithms": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                }
+            },
+            "weakTopics": [
+                {
+                    "topic": "Data Structures & Algorithms",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                }
+            ],
+            "recommendations": {
+                "overall": "Needs significant improvement. Start with basics and build up gradually.",
+                "proficiencyLevel": "Beginner",
+                "topicRecommendations": [
+                    {
+                        "topic": "Data Structures & Algorithms",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Data Structures & Algorithms"
+                        ],
+                        "practiceTopics": [
+                            "Practice more Data Structures & Algorithms problems"
+                        ],
+                        "learningPath": "Beginner Data Structures & Algorithms \u2192 Intermediate \u2192 Advanced",
+                        "difficulty": "Beginner"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "id": "9a606c22-7f9a-4a22-949c-49b0c3254381",
+        "userEmail": "480d0350-0a75-567d-802d-b0fea6279770",
+        "timestamp": "2026-03-20T14:38:36.002109",
+        "module": "qa-assessment",
+        "result": {
+            "success": true,
+            "user": "480d0350-0a75-567d-802d-b0fea6279770",
+            "timestamp": "2026-03-20T09:08:36.000145",
+            "scores": {
+                "mcq": {
+                    "score": 0.0,
+                    "correct": 0,
+                    "total": 10
+                },
+                "coding": {
+                    "score": 0.0,
+                    "attempted": 0,
+                    "total": 10
+                },
+                "behavior": {
+                    "score": 85,
+                    "violations": 1
+                },
+                "proficiency": 37.3
+            },
+            "topicAnalysis": {
+                "Design Patterns": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                "Data Structures": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                "Algorithms": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                "Networking": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                "Design Principles": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                "Databases": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                "Operating Systems": {
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                "Strings": {
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                "Math & Bit Manipulation": {
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                "Recursion / Backtracking": {
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                "Graphs": {
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                "Dynamic Programming": {
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                "Trees": {
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                "Array & Matrix": {
+                    "accuracy": 0.0,
+                    "source": "coding"
+                }
+            },
+            "weakTopics": [
+                {
+                    "topic": "Design Patterns",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                {
+                    "topic": "Data Structures",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                {
+                    "topic": "Algorithms",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                {
+                    "topic": "Networking",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                {
+                    "topic": "Design Principles",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                {
+                    "topic": "Databases",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                {
+                    "topic": "Operating Systems",
+                    "accuracy": 0.0,
+                    "source": "mcq"
+                },
+                {
+                    "topic": "Strings",
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                {
+                    "topic": "Math & Bit Manipulation",
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                {
+                    "topic": "Recursion / Backtracking",
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                {
+                    "topic": "Graphs",
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                {
+                    "topic": "Dynamic Programming",
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                {
+                    "topic": "Trees",
+                    "accuracy": 0.0,
+                    "source": "coding"
+                },
+                {
+                    "topic": "Array & Matrix",
+                    "accuracy": 0.0,
+                    "source": "coding"
+                }
+            ],
+            "recommendations": {
+                "overall": "Needs significant improvement. Start with basics and build up gradually.",
+                "proficiencyLevel": "Beginner",
+                "topicRecommendations": [
+                    {
+                        "topic": "Design Patterns",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Design Patterns"
+                        ],
+                        "practiceTopics": [
+                            "Implement Singleton",
+                            "Factory Method"
+                        ],
+                        "learningPath": "Creational \u2192 Structural \u2192 Behavioral",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Data Structures",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Data Structures"
+                        ],
+                        "practiceTopics": [
+                            "Linked List reversal",
+                            "BST construction"
+                        ],
+                        "learningPath": "Arrays \u2192 Linked Lists \u2192 Trees \u2192 Graphs",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Algorithms",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Algorithms"
+                        ],
+                        "practiceTopics": [
+                            "Binary Search problems",
+                            "Sorting algorithm drills"
+                        ],
+                        "learningPath": "Algorithms \u2192 Searching \u2192 Sorting \u2192 Graph Algorithms",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Networking",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Networking"
+                        ],
+                        "practiceTopics": [
+                            "TCP/IP exercises",
+                            "HTTP request analysis"
+                        ],
+                        "learningPath": "OSI Model \u2192 TCP/IP \u2192 HTTP \u2192 WebSockets",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Design Principles",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Design Principles"
+                        ],
+                        "practiceTopics": [
+                            "Refactor code using SOLID",
+                            "Apply DRY"
+                        ],
+                        "learningPath": "SOLID \u2192 Clean Code \u2192 Design Patterns",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Databases",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Databases"
+                        ],
+                        "practiceTopics": [
+                            "SQL JOIN exercises",
+                            "Index optimization"
+                        ],
+                        "learningPath": "SQL Basics \u2192 Joins \u2192 Indexing \u2192 NoSQL",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Operating Systems",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Operating Systems"
+                        ],
+                        "practiceTopics": [
+                            "Process scheduling simulations",
+                            "Deadlock avoidance"
+                        ],
+                        "learningPath": "Processes \u2192 Threads \u2192 Scheduling \u2192 Memory",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Strings",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Strings"
+                        ],
+                        "practiceTopics": [
+                            "Palindrome checks",
+                            "Anagram grouping"
+                        ],
+                        "learningPath": "Basics \u2192 Pattern Matching \u2192 Advanced String DP",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Math & Bit Manipulation",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Math & Bit Manipulation"
+                        ],
+                        "practiceTopics": [
+                            "Sieve of Eratosthenes",
+                            "Bit counting"
+                        ],
+                        "learningPath": "Number Theory \u2192 Bit Manipulation \u2192 Combinatorics",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Recursion / Backtracking",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Recursion / Backtracking"
+                        ],
+                        "practiceTopics": [
+                            "N-Queens",
+                            "Sudoku Solver"
+                        ],
+                        "learningPath": "Recursion \u2192 Backtracking \u2192 Branch and Bound",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Graphs",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Graphs"
+                        ],
+                        "practiceTopics": [
+                            "BFS/DFS drills",
+                            "Shortest path problems"
+                        ],
+                        "learningPath": "BFS/DFS \u2192 Dijkstra \u2192 Topological Sort \u2192 MST",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Dynamic Programming",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Dynamic Programming"
+                        ],
+                        "practiceTopics": [
+                            "Climbing Stairs",
+                            "Coin Change",
+                            "LIS"
+                        ],
+                        "learningPath": "Recursion \u2192 Memoization \u2192 Tabulation \u2192 Advanced DP",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Trees",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Trees"
+                        ],
+                        "practiceTopics": [
+                            "Tree traversals",
+                            "BST validation"
+                        ],
+                        "learningPath": "Binary Trees \u2192 BST \u2192 AVL \u2192 Segment Trees",
+                        "difficulty": "Beginner"
+                    },
+                    {
+                        "topic": "Array & Matrix",
+                        "accuracy": 0.0,
+                        "skillsToImprove": [
+                            "Array & Matrix"
+                        ],
+                        "practiceTopics": [
+                            "Two Sum variants",
+                            "Matrix rotation"
+                        ],
+                        "learningPath": "Basics \u2192 Two Pointers \u2192 Sliding Window \u2192 Matrix",
+                        "difficulty": "Beginner"
+                    }
+                ]
+            }
+        }
+    }
+]

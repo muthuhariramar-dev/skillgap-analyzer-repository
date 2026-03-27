@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What does DBMS stand for?",
+    "options": [
+      "Database Monitoring Service",
+      "Data Backup Management System",
+      "Database Management System",
+      "Digital Base Management Service"
+    ],
+    "correctAnswer": "Database Management System",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which language is primarily used to manage databases?",
+    "options": [
+      "Python",
+      "HTML",
+      "SQL",
+      "CSS"
+    ],
+    "correctAnswer": "SQL",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a primary key?",
+    "options": [
+      "A temporary key",
+      "A unique identifier for each record in a table",
+      "A foreign reference",
+      "A duplicate value"
+    ],
+    "correctAnswer": "A unique identifier for each record in a table",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a foreign key?",
+    "options": [
+      "A field that links one table to another",
+      "A backup key",
+      "A password field",
+      "A unique identifier"
+    ],
+    "correctAnswer": "A field that links one table to another",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which SQL command retrieves data?",
+    "options": [
+      "INSERT",
+      "SELECT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": "SELECT",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which SQL command adds new data?",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "DROP",
+      "ALTER"
+    ],
+    "correctAnswer": "INSERT",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which SQL clause filters records?",
+    "options": [
+      "JOIN",
+      "GROUP BY",
+      "ORDER BY",
+      "WHERE"
+    ],
+    "correctAnswer": "WHERE",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What does normalization do?",
+    "options": [
+      "Encrypts data",
+      "Reduces data redundancy",
+      "Deletes tables",
+      "Speeds internet"
+    ],
+    "correctAnswer": "Reduces data redundancy",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a table in a database?",
+    "options": [
+      "A file folder",
+      "A graphical chart",
+      "Collection of rows and columns",
+      "A program"
+    ],
+    "correctAnswer": "Collection of rows and columns",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a row also called?",
+    "options": [
+      "View",
+      "Tuple or Record",
+      "Schema",
+      "Column"
+    ],
+    "correctAnswer": "Tuple or Record",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a column also called?",
+    "options": [
+      "Attribute or Field",
+      "Row",
+      "Index",
+      "Key"
+    ],
+    "correctAnswer": "Attribute or Field",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a schema?",
+    "options": [
+      "User password",
+      "Database backup",
+      "Structure of a database",
+      "Data query"
+    ],
+    "correctAnswer": "Structure of a database",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which normal form removes partial dependency?",
+    "options": [
+      "3NF",
+      "BCNF",
+      "Second Normal Form (2NF)",
+      "1NF"
+    ],
+    "correctAnswer": "Second Normal Form (2NF)",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which join returns matching records from both tables?",
+    "options": [
+      "FULL JOIN",
+      "INNER JOIN",
+      "RIGHT JOIN",
+      "LEFT JOIN"
+    ],
+    "correctAnswer": "INNER JOIN",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which join returns all records from the left table?",
+    "options": [
+      "CROSS JOIN",
+      "SELF JOIN",
+      "LEFT JOIN",
+      "INNER JOIN"
+    ],
+    "correctAnswer": "LEFT JOIN",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is an index?",
+    "options": [
+      "Data duplication",
+      "Security rule",
+      "A structure that improves query performance",
+      "Backup copy"
+    ],
+    "correctAnswer": "A structure that improves query performance",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a view?",
+    "options": [
+      "Temporary file",
+      "Virtual table based on a query",
+      "Physical table",
+      "Backup table"
+    ],
+    "correctAnswer": "Virtual table based on a query",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which command deletes a table permanently?",
+    "options": [
+      "REMOVE",
+      "CLEAR",
+      "DELETE",
+      "DROP"
+    ],
+    "correctAnswer": "DROP",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which command removes all rows but keeps table structure?",
+    "options": [
+      "TRUNCATE",
+      "UPDATE",
+      "DROP",
+      "REMOVE"
+    ],
+    "correctAnswer": "TRUNCATE",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What does ACID stand for?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Control, Index, Data",
+      "Automatic, Centralized, Integrated, Distributed",
+      "Accuracy, Control, Integrity, Data"
+    ],
+    "correctAnswer": "Atomicity, Consistency, Isolation, Durability",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is atomicity?",
+    "options": [
+      "Transaction completes fully or not at all",
+      "Parallel processing",
+      "Indexing",
+      "Data duplication"
+    ],
+    "correctAnswer": "Transaction completes fully or not at all",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is consistency in DBMS?",
+    "options": [
+      "Database remains valid after transactions",
+      "Data compression",
+      "Faster queries",
+      "Backup creation"
+    ],
+    "correctAnswer": "Database remains valid after transactions",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is isolation?",
+    "options": [
+      "Open access",
+      "Data deletion",
+      "Transactions do not interfere with each other",
+      "Shared memory"
+    ],
+    "correctAnswer": "Transactions do not interfere with each other",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is durability?",
+    "options": [
+      "Cache removal",
+      "Temporary storage",
+      "Committed data persists after failure",
+      "Session memory"
+    ],
+    "correctAnswer": "Committed data persists after failure",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a transaction?",
+    "options": [
+      "A query result",
+      "A logical unit of database operations",
+      "A database backup",
+      "A table schema"
+    ],
+    "correctAnswer": "A logical unit of database operations",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which command saves a transaction permanently?",
+    "options": [
+      "COMMIT",
+      "UNDO",
+      "STOP",
+      "ROLLBACK"
+    ],
+    "correctAnswer": "COMMIT",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which command reverses a transaction?",
+    "options": [
+      "ROLLBACK",
+      "LOCK",
+      "SAVE",
+      "MERGE"
+    ],
+    "correctAnswer": "ROLLBACK",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a stored procedure?",
+    "options": [
+      "Backup script",
+      "Precompiled SQL code stored in database",
+      "Index file",
+      "Temporary query"
+    ],
+    "correctAnswer": "Precompiled SQL code stored in database",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a trigger?",
+    "options": [
+      "Index structure",
+      "Automatically executed procedure on events",
+      "Manual query",
+      "Data table"
+    ],
+    "correctAnswer": "Automatically executed procedure on events",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is denormalization?",
+    "options": [
+      "Deleting records",
+      "Adding redundancy to improve performance",
+      "Removing tables",
+      "Encrypting data"
+    ],
+    "correctAnswer": "Adding redundancy to improve performance",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which database model uses tables?",
+    "options": [
+      "Network model",
+      "Relational model",
+      "Object model",
+      "Hierarchical model"
+    ],
+    "correctAnswer": "Relational model",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a candidate key?",
+    "options": [
+      "Foreign column",
+      "Temporary key",
+      "A field that can uniquely identify records",
+      "Duplicate column"
+    ],
+    "correctAnswer": "A field that can uniquely identify records",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is composite key?",
+    "options": [
+      "Foreign key",
+      "Primary key made of multiple columns",
+      "Single column key",
+      "Auto key"
+    ],
+    "correctAnswer": "Primary key made of multiple columns",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is database concurrency?",
+    "options": [
+      "Backup process",
+      "Single-user access",
+      "Multiple users accessing data simultaneously",
+      "Data deletion"
+    ],
+    "correctAnswer": "Multiple users accessing data simultaneously",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is locking?",
+    "options": [
+      "Indexing data",
+      "Deleting rows",
+      "Restricting access to data during transaction",
+      "Sorting records"
+    ],
+    "correctAnswer": "Restricting access to data during transaction",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which SQL function counts rows?",
+    "options": [
+      "COUNT()",
+      "AVG()",
+      "SUM()",
+      "MAX()"
+    ],
+    "correctAnswer": "COUNT()",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which SQL clause groups rows?",
+    "options": [
+      "LIMIT",
+      "WHERE",
+      "GROUP BY",
+      "ORDER BY"
+    ],
+    "correctAnswer": "GROUP BY",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which clause sorts results?",
+    "options": [
+      "ORDER BY",
+      "GROUP BY",
+      "JOIN",
+      "WHERE"
+    ],
+    "correctAnswer": "ORDER BY",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a subquery?",
+    "options": [
+      "Multiple tables",
+      "Backup query",
+      "Query inside another query",
+      "Index query"
+    ],
+    "correctAnswer": "Query inside another query",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is NoSQL?",
+    "options": [
+      "Backup database",
+      "Non-relational database system",
+      "SQL optimizer",
+      "Spreadsheet tool"
+    ],
+    "correctAnswer": "Non-relational database system",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Example of NoSQL database?",
+    "options": [
+      "MongoDB",
+      "Oracle DB",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "correctAnswer": "MongoDB",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is data redundancy?",
+    "options": [
+      "Duplicate data stored unnecessarily",
+      "Encrypted data",
+      "Compressed data",
+      "Indexed data"
+    ],
+    "correctAnswer": "Duplicate data stored unnecessarily",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is referential integrity?",
+    "options": [
+      "Sorting records",
+      "Maintaining valid relationships between tables",
+      "Deleting duplicates",
+      "Encrypting keys"
+    ],
+    "correctAnswer": "Maintaining valid relationships between tables",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is a cursor?",
+    "options": [
+      "Pointer used to process query results row-by-row",
+      "Index structure",
+      "Backup file",
+      "Database schema"
+    ],
+    "correctAnswer": "Pointer used to process query results row-by-row",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is sharding?",
+    "options": [
+      "Query optimization",
+      "Data encryption",
+      "Splitting database into smaller parts",
+      "Index creation"
+    ],
+    "correctAnswer": "Splitting database into smaller parts",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is replication?",
+    "options": [
+      "Indexing",
+      "Deleting duplicates",
+      "Copying data across multiple servers",
+      "Schema design"
+    ],
+    "correctAnswer": "Copying data across multiple servers",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is OLTP?",
+    "options": [
+      "Object Level Transfer Protocol",
+      "Online Transaction Processing system",
+      "Online Learning Tool Platform",
+      "Offline Table Processing"
+    ],
+    "correctAnswer": "Online Transaction Processing system",
+    "difficulty": "medium",
+    "topic": "Database Management"
+  },
+  {
+    "question": "What is OLAP?",
+    "options": [
+      "Operational Logic Analysis Program",
+      "Object Linked Access Platform",
+      "Online Login Access Protocol",
+      "Online Analytical Processing"
+    ],
+    "correctAnswer": "Online Analytical Processing",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which constraint ensures unique values?",
+    "options": [
+      "UNIQUE",
+      "DEFAULT",
+      "NOT NULL",
+      "CHECK"
+    ],
+    "correctAnswer": "UNIQUE",
+    "difficulty": "hard",
+    "topic": "Database Management"
+  },
+  {
+    "question": "Which constraint prevents null values?",
+    "options": [
+      "NOT NULL",
+      "PRIMARY",
+      "FOREIGN",
+      "UNIQUE"
+    ],
+    "correctAnswer": "NOT NULL",
+    "difficulty": "easy",
+    "topic": "Database Management"
+  }
+]

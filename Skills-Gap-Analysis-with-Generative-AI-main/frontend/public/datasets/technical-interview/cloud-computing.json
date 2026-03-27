@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is Cloud Computing?",
+    "options": [
+      "Offline data storage",
+      "Delivery of computing services over the internet",
+      "Using only local computers",
+      "Manual server management"
+    ],
+    "correctAnswer": "Delivery of computing services over the internet",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which company provides AWS?",
+    "options": [
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "IBM"
+    ],
+    "correctAnswer": "Amazon",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What does IaaS stand for?",
+    "options": [
+      "Internet as a Service",
+      "Infrastructure as a Service",
+      "Interface as a Service",
+      "Integration as a Service"
+    ],
+    "correctAnswer": "Infrastructure as a Service",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What does PaaS stand for?",
+    "options": [
+      "Protocol as a Service",
+      "Process as a Service",
+      "Platform as a Service",
+      "Program as a Service"
+    ],
+    "correctAnswer": "Platform as a Service",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What does SaaS stand for?",
+    "options": [
+      "Software as a Service",
+      "Security as a Service",
+      "System as a Service",
+      "Storage as a Service"
+    ],
+    "correctAnswer": "Software as a Service",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which cloud model is accessible to the general public?",
+    "options": [
+      "Private Cloud",
+      "Hybrid Cloud",
+      "Public Cloud",
+      "Community Cloud"
+    ],
+    "correctAnswer": "Public Cloud",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which cloud model is dedicated to one organization?",
+    "options": [
+      "Open Cloud",
+      "Shared Cloud",
+      "Public Cloud",
+      "Private Cloud"
+    ],
+    "correctAnswer": "Private Cloud",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is Hybrid Cloud?",
+    "options": [
+      "Single local system",
+      "Offline storage",
+      "Only public servers",
+      "Combination of public and private clouds"
+    ],
+    "correctAnswer": "Combination of public and private clouds",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which service provides virtual machines?",
+    "options": [
+      "PaaS",
+      "IaaS",
+      "DBaaS",
+      "SaaS"
+    ],
+    "correctAnswer": "IaaS",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which service provides development platforms?",
+    "options": [
+      "IaaS",
+      "SaaS",
+      "Storage",
+      "PaaS"
+    ],
+    "correctAnswer": "PaaS",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Example of SaaS application?",
+    "options": [
+      "Virtual Machine",
+      "Physical Server",
+      "Google Docs",
+      "Docker Engine"
+    ],
+    "correctAnswer": "Google Docs",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is virtualization?",
+    "options": [
+      "Encrypting data",
+      "Creating virtual versions of hardware resources",
+      "Compressing files",
+      "Deleting hardware"
+    ],
+    "correctAnswer": "Creating virtual versions of hardware resources",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is elasticity in cloud computing?",
+    "options": [
+      "Manual upgrades",
+      "Fixed capacity",
+      "Automatic scaling of resources",
+      "Data backup"
+    ],
+    "correctAnswer": "Automatic scaling of resources",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is scalability?",
+    "options": [
+      "Stopping servers",
+      "Offline processing",
+      "Deleting applications",
+      "Ability to increase or decrease resources"
+    ],
+    "correctAnswer": "Ability to increase or decrease resources",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which storage type is Amazon S3?",
+    "options": [
+      "Object Storage",
+      "File Storage",
+      "Local Storage",
+      "Block Storage"
+    ],
+    "correctAnswer": "Object Storage",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is a data center?",
+    "options": [
+      "Programming language",
+      "Software program",
+      "Facility used to house computing infrastructure",
+      "Database query"
+    ],
+    "correctAnswer": "Facility used to house computing infrastructure",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is multi-tenancy?",
+    "options": [
+      "Single-user system",
+      "Local hosting",
+      "Offline storage",
+      "Multiple users sharing same resources securely"
+    ],
+    "correctAnswer": "Multiple users sharing same resources securely",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is serverless computing?",
+    "options": [
+      "Running code without managing servers",
+      "Manual deployment",
+      "Desktop computing",
+      "Owning physical servers"
+    ],
+    "correctAnswer": "Running code without managing servers",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Example of serverless service?",
+    "options": [
+      "AWS Lambda",
+      "VirtualBox",
+      "EC2",
+      "Docker Desktop"
+    ],
+    "correctAnswer": "AWS Lambda",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is cloud deployment?",
+    "options": [
+      "Local installation",
+      "Manual coding",
+      "Process of launching apps in cloud environment",
+      "Deleting servers"
+    ],
+    "correctAnswer": "Process of launching apps in cloud environment",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is load balancing?",
+    "options": [
+      "Stopping traffic",
+      "Encrypting data",
+      "Distributing traffic across multiple servers",
+      "Compressing files"
+    ],
+    "correctAnswer": "Distributing traffic across multiple servers",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is CDN?",
+    "options": [
+      "Code Development Network",
+      "Cloud Database Network",
+      "Central Data Node",
+      "Content Delivery Network"
+    ],
+    "correctAnswer": "Content Delivery Network",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Purpose of CDN?",
+    "options": [
+      "Deliver content faster to users",
+      "Run databases",
+      "Store backups only",
+      "Compile code"
+    ],
+    "correctAnswer": "Deliver content faster to users",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is cloud migration?",
+    "options": [
+      "Local storage upgrade",
+      "Manual processing",
+      "Deleting systems",
+      "Moving applications/data to cloud"
+    ],
+    "correctAnswer": "Moving applications/data to cloud",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is uptime?",
+    "options": [
+      "Percentage of time service is operational",
+      "Memory size",
+      "CPU count",
+      "Download speed"
+    ],
+    "correctAnswer": "Percentage of time service is operational",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is SLA?",
+    "options": [
+      "System Login Access",
+      "Service Level Agreement",
+      "Secure Layer Application",
+      "Software License Activation"
+    ],
+    "correctAnswer": "Service Level Agreement",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is auto-scaling?",
+    "options": [
+      "Automatically adjusting resources based on demand",
+      "Fixed storage",
+      "Stopping servers",
+      "Manual scaling"
+    ],
+    "correctAnswer": "Automatically adjusting resources based on demand",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which cloud provider offers Azure?",
+    "options": [
+      "Oracle",
+      "Microsoft",
+      "Amazon",
+      "Google"
+    ],
+    "correctAnswer": "Microsoft",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which cloud provider offers GCP?",
+    "options": [
+      "IBM",
+      "Amazon",
+      "Cisco",
+      "Google"
+    ],
+    "correctAnswer": "Google",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is block storage?",
+    "options": [
+      "Storage divided into blocks for fast access",
+      "Image storage",
+      "Temporary storage",
+      "Email storage"
+    ],
+    "correctAnswer": "Storage divided into blocks for fast access",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is file storage?",
+    "options": [
+      "Hierarchical storage using files and folders",
+      "Object tags",
+      "Binary storage",
+      "Database rows"
+    ],
+    "correctAnswer": "Hierarchical storage using files and folders",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is object storage?",
+    "options": [
+      "File folders",
+      "Stores data as objects with metadata",
+      "Cache memory",
+      "RAM storage"
+    ],
+    "correctAnswer": "Stores data as objects with metadata",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is a virtual machine (VM)?",
+    "options": [
+      "Software-based computer",
+      "Programming language",
+      "Database",
+      "Physical server"
+    ],
+    "correctAnswer": "Software-based computer",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is containerization?",
+    "options": [
+      "Hardware partitioning",
+      "Data compression",
+      "Encrypting files",
+      "Packaging app with dependencies"
+    ],
+    "correctAnswer": "Packaging app with dependencies",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "Which tool is used for containers?",
+    "options": [
+      "Photoshop",
+      "Excel",
+      "Docker",
+      "GitHub Pages"
+    ],
+    "correctAnswer": "Docker",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is Kubernetes used for?",
+    "options": [
+      "Frontend design",
+      "Code editing",
+      "Database management",
+      "Container orchestration"
+    ],
+    "correctAnswer": "Container orchestration",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is cloud security?",
+    "options": [
+      "Protecting cloud-based systems and data",
+      "Local backups",
+      "Designing UI",
+      "Writing code"
+    ],
+    "correctAnswer": "Protecting cloud-based systems and data",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is encryption?",
+    "options": [
+      "Compressing data",
+      "Deleting data",
+      "Sorting data",
+      "Converting data into secure format"
+    ],
+    "correctAnswer": "Converting data into secure format",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is identity management?",
+    "options": [
+      "File storage",
+      "Data backup",
+      "Hardware upgrade",
+      "Managing user access and permissions"
+    ],
+    "correctAnswer": "Managing user access and permissions",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is pay-as-you-go pricing?",
+    "options": [
+      "One-time purchase",
+      "Fixed yearly payment",
+      "Free unlimited usage",
+      "Pay only for resources used"
+    ],
+    "correctAnswer": "Pay only for resources used",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is edge computing?",
+    "options": [
+      "Centralized computing",
+      "Offline computing",
+      "Manual computing",
+      "Processing data closer to users"
+    ],
+    "correctAnswer": "Processing data closer to users",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is cloud monitoring?",
+    "options": [
+      "Writing programs",
+      "Editing videos",
+      "Designing layouts",
+      "Tracking performance and health of services"
+    ],
+    "correctAnswer": "Tracking performance and health of services",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is disaster recovery?",
+    "options": [
+      "Local testing",
+      "Stopping servers",
+      "Deleting backups",
+      "Restoring systems after failure"
+    ],
+    "correctAnswer": "Restoring systems after failure",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is backup in cloud?",
+    "options": [
+      "Active server",
+      "Live database",
+      "Copy of data stored for recovery",
+      "Temporary cache"
+    ],
+    "correctAnswer": "Copy of data stored for recovery",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is availability zone?",
+    "options": [
+      "Isolated location within a cloud region",
+      "Database table",
+      "Programming module",
+      "Security rule"
+    ],
+    "correctAnswer": "Isolated location within a cloud region",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is a cloud region?",
+    "options": [
+      "Software tool",
+      "Programming language",
+      "Geographic area with data centers",
+      "Single computer"
+    ],
+    "correctAnswer": "Geographic area with data centers",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is API in cloud services?",
+    "options": [
+      "Local folder",
+      "Hardware port",
+      "Database table",
+      "Interface for communication between applications"
+    ],
+    "correctAnswer": "Interface for communication between applications",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is resource provisioning?",
+    "options": [
+      "Allocating cloud resources",
+      "Deleting servers",
+      "Monitoring logs",
+      "Coding applications"
+    ],
+    "correctAnswer": "Allocating cloud resources",
+    "difficulty": "medium",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is cloud orchestration?",
+    "options": [
+      "File editing",
+      "Local hosting",
+      "Automated coordination of cloud resources",
+      "Manual deployment"
+    ],
+    "correctAnswer": "Automated coordination of cloud resources",
+    "difficulty": "hard",
+    "topic": "Cloud Computing"
+  },
+  {
+    "question": "What is vendor lock-in?",
+    "options": [
+      "Offline storage",
+      "Open-source usage",
+      "Local networking",
+      "Dependency on a single cloud provider"
+    ],
+    "correctAnswer": "Dependency on a single cloud provider",
+    "difficulty": "easy",
+    "topic": "Cloud Computing"
+  }
+]

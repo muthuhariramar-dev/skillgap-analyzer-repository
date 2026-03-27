@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is body language?",
+    "options": [
+      "Written communication",
+      "Non-verbal communication expressed through physical behavior",
+      "Spoken language only",
+      "Digital messaging"
+    ],
+    "correctAnswer": "Non-verbal communication expressed through physical behavior",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which of the following is an example of body language?",
+    "options": [
+      "Email writing",
+      "Facial expressions",
+      "Grammar usage",
+      "Vocabulary choice"
+    ],
+    "correctAnswer": "Facial expressions",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does maintaining eye contact usually indicate?",
+    "options": [
+      "Confidence and attentiveness",
+      "Confusion",
+      "Dishonesty always",
+      "Disinterest"
+    ],
+    "correctAnswer": "Confidence and attentiveness",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Crossed arms during a conversation may suggest?",
+    "options": [
+      "Defensiveness or discomfort",
+      "Excitement",
+      "Agreement",
+      "Confidence"
+    ],
+    "correctAnswer": "Defensiveness or discomfort",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why is posture important in communication?",
+    "options": [
+      "It replaces speech",
+      "It shows vocabulary",
+      "It reflects confidence and engagement",
+      "It controls tone"
+    ],
+    "correctAnswer": "It reflects confidence and engagement",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "A genuine smile typically communicates?",
+    "options": [
+      "Disinterest",
+      "Anger",
+      "Confusion",
+      "Friendliness and openness"
+    ],
+    "correctAnswer": "Friendliness and openness",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does leaning slightly forward show?",
+    "options": [
+      "Interest and engagement",
+      "Boredom",
+      "Avoidance",
+      "Disagreement"
+    ],
+    "correctAnswer": "Interest and engagement",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which gesture can signal nervousness?",
+    "options": [
+      "Fidgeting with hands",
+      "Consistent eye contact",
+      "Steady posture",
+      "Relaxed shoulders"
+    ],
+    "correctAnswer": "Fidgeting with hands",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What is the role of facial expressions?",
+    "options": [
+      "To correct grammar",
+      "To convey emotions without words",
+      "To control conversation length",
+      "To replace listening"
+    ],
+    "correctAnswer": "To convey emotions without words",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Avoiding eye contact may indicate?",
+    "options": [
+      "Lack of confidence or discomfort",
+      "Agreement always",
+      "Clarity",
+      "Leadership"
+    ],
+    "correctAnswer": "Lack of confidence or discomfort",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does nodding during conversation usually mean?",
+    "options": [
+      "Disinterest",
+      "Anger",
+      "Understanding or agreement",
+      "Confusion"
+    ],
+    "correctAnswer": "Understanding or agreement",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why should excessive hand movements be avoided?",
+    "options": [
+      "They improve clarity",
+      "They replace speaking",
+      "They shorten speech",
+      "They can distract the listener"
+    ],
+    "correctAnswer": "They can distract the listener",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does standing straight communicate?",
+    "options": [
+      "Aggression",
+      "Confidence and professionalism",
+      "Boredom",
+      "Confusion"
+    ],
+    "correctAnswer": "Confidence and professionalism",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Personal space in communication refers to?",
+    "options": [
+      "Comfortable physical distance between people",
+      "Speech volume",
+      "Writing style",
+      "Language choice"
+    ],
+    "correctAnswer": "Comfortable physical distance between people",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does mirroring body language often indicate?",
+    "options": [
+      "Confusion",
+      "Rapport and connection",
+      "Disinterest",
+      "Conflict"
+    ],
+    "correctAnswer": "Rapport and connection",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which body language behavior shows attentiveness?",
+    "options": [
+      "Yawning",
+      "Facing the speaker directly",
+      "Turning away",
+      "Looking at phone"
+    ],
+    "correctAnswer": "Facing the speaker directly",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What do clenched fists commonly suggest?",
+    "options": [
+      "Relaxation",
+      "Happiness",
+      "Agreement",
+      "Stress or anger"
+    ],
+    "correctAnswer": "Stress or anger",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why is facial awareness important?",
+    "options": [
+      "Expressions affect how messages are perceived",
+      "It replaces words",
+      "It controls grammar",
+      "It avoids listening"
+    ],
+    "correctAnswer": "Expressions affect how messages are perceived",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does frequent looking at a watch indicate?",
+    "options": [
+      "Interest",
+      "Agreement",
+      "Impatience or boredom",
+      "Confidence"
+    ],
+    "correctAnswer": "Impatience or boredom",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which gesture helps build trust?",
+    "options": [
+      "Open palm gestures",
+      "Turning away",
+      "Crossed arms",
+      "Pointing aggressively"
+    ],
+    "correctAnswer": "Open palm gestures",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What is the impact of slouching posture?",
+    "options": [
+      "Appears unconfident or uninterested",
+      "Shows authority",
+      "Improves clarity",
+      "Indicates leadership"
+    ],
+    "correctAnswer": "Appears unconfident or uninterested",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does a firm handshake usually communicate?",
+    "options": [
+      "Confusion",
+      "Aggression",
+      "Confidence and professionalism",
+      "Fear"
+    ],
+    "correctAnswer": "Confidence and professionalism",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why should body language match spoken words?",
+    "options": [
+      "To avoid gestures",
+      "To maintain credibility",
+      "To shorten conversations",
+      "To increase speech speed"
+    ],
+    "correctAnswer": "To maintain credibility",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Raised eyebrows may indicate?",
+    "options": [
+      "Boredom",
+      "Surprise or curiosity",
+      "Confidence only",
+      "Anger"
+    ],
+    "correctAnswer": "Surprise or curiosity",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does touching the face repeatedly suggest?",
+    "options": [
+      "Nervousness or uncertainty",
+      "Agreement",
+      "Confidence",
+      "Leadership"
+    ],
+    "correctAnswer": "Nervousness or uncertainty",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which body language cue signals openness?",
+    "options": [
+      "Turning away",
+      "Closed posture",
+      "Uncrossed arms and relaxed posture",
+      "Avoiding eye contact"
+    ],
+    "correctAnswer": "Uncrossed arms and relaxed posture",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why is observing others' body language useful?",
+    "options": [
+      "Helps understand emotions and reactions",
+      "Replaces listening",
+      "Ends conversations",
+      "Controls tone"
+    ],
+    "correctAnswer": "Helps understand emotions and reactions",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does stepping back during conversation imply?",
+    "options": [
+      "Excitement",
+      "Confidence",
+      "Agreement",
+      "Need for more personal space"
+    ],
+    "correctAnswer": "Need for more personal space",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What is a microexpression?",
+    "options": [
+      "A spoken phrase",
+      "A posture type",
+      "A brief, involuntary facial expression revealing emotion",
+      "A hand gesture"
+    ],
+    "correctAnswer": "A brief, involuntary facial expression revealing emotion",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which posture is best during interviews?",
+    "options": [
+      "Slouching",
+      "Crossed arms tightly",
+      "Leaning away",
+      "Upright and relaxed posture"
+    ],
+    "correctAnswer": "Upright and relaxed posture",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does consistent eye contact help establish?",
+    "options": [
+      "Discomfort",
+      "Confusion",
+      "Trust and engagement",
+      "Dominance only"
+    ],
+    "correctAnswer": "Trust and engagement",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why should gestures be natural?",
+    "options": [
+      "They increase length",
+      "They support communication without distraction",
+      "They avoid clarity",
+      "They replace speech"
+    ],
+    "correctAnswer": "They support communication without distraction",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does tilting the head slightly show?",
+    "options": [
+      "Interest and attentiveness",
+      "Boredom",
+      "Anger",
+      "Disagreement"
+    ],
+    "correctAnswer": "Interest and attentiveness",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which body language indicates confidence?",
+    "options": [
+      "Steady posture and controlled gestures",
+      "Hunched shoulders",
+      "Avoiding eye contact",
+      "Fidgeting"
+    ],
+    "correctAnswer": "Steady posture and controlled gestures",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does tapping fingers repeatedly suggest?",
+    "options": [
+      "Calmness",
+      "Agreement",
+      "Confidence",
+      "Impatience or anxiety"
+    ],
+    "correctAnswer": "Impatience or anxiety",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why is smiling important in communication?",
+    "options": [
+      "Ends conversation",
+      "Reduces clarity",
+      "Shows weakness",
+      "Creates a positive and approachable impression"
+    ],
+    "correctAnswer": "Creates a positive and approachable impression",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does turning your body away imply?",
+    "options": [
+      "Agreement",
+      "Confidence",
+      "Curiosity",
+      "Lack of interest or disengagement"
+    ],
+    "correctAnswer": "Lack of interest or disengagement",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "How does body orientation affect communication?",
+    "options": [
+      "It replaces speech",
+      "It controls vocabulary",
+      "It changes grammar",
+      "Facing someone shows attention"
+    ],
+    "correctAnswer": "Facing someone shows attention",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which non-verbal cue shows agreement?",
+    "options": [
+      "Nodding gently",
+      "Crossing arms",
+      "Looking away",
+      "Shrugging repeatedly"
+    ],
+    "correctAnswer": "Nodding gently",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does relaxed breathing indicate?",
+    "options": [
+      "Calmness and confidence",
+      "Disinterest",
+      "Anger",
+      "Fear"
+    ],
+    "correctAnswer": "Calmness and confidence",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why is cultural awareness important in body language?",
+    "options": [
+      "It shortens conversations",
+      "Gestures have different meanings across cultures",
+      "It replaces speech",
+      "It changes grammar"
+    ],
+    "correctAnswer": "Gestures have different meanings across cultures",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does maintaining appropriate distance show?",
+    "options": [
+      "Confusion",
+      "Disinterest",
+      "Respect and awareness",
+      "Aggression"
+    ],
+    "correctAnswer": "Respect and awareness",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which behavior improves professional presence?",
+    "options": [
+      "Exaggerated gestures",
+      "Restlessness",
+      "Controlled and confident movements",
+      "Avoiding posture awareness"
+    ],
+    "correctAnswer": "Controlled and confident movements",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does frequent nodding excessively indicate?",
+    "options": [
+      "Disinterest",
+      "Authority",
+      "Confidence",
+      "Overeagerness or nervousness"
+    ],
+    "correctAnswer": "Overeagerness or nervousness",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Why is body language important in presentations?",
+    "options": [
+      "It replaces slides",
+      "It avoids speaking",
+      "It controls timing",
+      "It reinforces spoken messages"
+    ],
+    "correctAnswer": "It reinforces spoken messages",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What is closed body language?",
+    "options": [
+      "Relaxed gestures",
+      "Friendly expressions",
+      "Open posture",
+      "Postures that signal defensiveness or discomfort"
+    ],
+    "correctAnswer": "Postures that signal defensiveness or discomfort",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "Which facial expression helps build rapport?",
+    "options": [
+      "Warm and natural smile",
+      "Frowning",
+      "Blank expression",
+      "Avoiding expression"
+    ],
+    "correctAnswer": "Warm and natural smile",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "What does strong posture help project?",
+    "options": [
+      "Authority and confidence",
+      "Fear",
+      "Confusion",
+      "Disinterest"
+    ],
+    "correctAnswer": "Authority and confidence",
+    "difficulty": "easy",
+    "topic": "Body Language"
+  },
+  {
+    "question": "How can body language be improved?",
+    "options": [
+      "Reduce communication",
+      "Ignore posture",
+      "Avoid interaction",
+      "Practice awareness and observe feedback"
+    ],
+    "correctAnswer": "Practice awareness and observe feedback",
+    "difficulty": "medium",
+    "topic": "Body Language"
+  },
+  {
+    "question": "How does Body Language impact efficiency in Communication Skills?",
+    "options": [
+      "By making it harder for teams to collaborate",
+      "It has no impact",
+      "By optimizing resource allocation and reducing waste",
+      "By increasing the cost of operations"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "hard",
+    "topic": "Body Language"
+  }
+]

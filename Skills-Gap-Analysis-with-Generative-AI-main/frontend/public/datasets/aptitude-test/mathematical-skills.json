@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is 15 + 27?",
+    "options": [
+      "42",
+      "40",
+      "45",
+      "41"
+    ],
+    "correctAnswer": "42",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 56 \u2212 19?",
+    "options": [
+      "37",
+      "39",
+      "35",
+      "38"
+    ],
+    "correctAnswer": "37",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 12 \u00d7 8?",
+    "options": [
+      "96",
+      "88",
+      "104",
+      "92"
+    ],
+    "correctAnswer": "96",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 144 \u00f7 12?",
+    "options": [
+      "10",
+      "16",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the square of 13?",
+    "options": [
+      "176",
+      "156",
+      "169",
+      "159"
+    ],
+    "correctAnswer": "169",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the cube of 4?",
+    "options": [
+      "16",
+      "64",
+      "32",
+      "48"
+    ],
+    "correctAnswer": "64",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "If x + 9 = 20, x equals?",
+    "options": [
+      "12",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 25% of 200?",
+    "options": [
+      "100",
+      "75",
+      "25",
+      "50"
+    ],
+    "correctAnswer": "50",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 10% of 450?",
+    "options": [
+      "50",
+      "55",
+      "40",
+      "45"
+    ],
+    "correctAnswer": "45",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the average of 10, 20, 30?",
+    "options": [
+      "25",
+      "20",
+      "15",
+      "30"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Find the LCM of 4 and 6.",
+    "options": [
+      "24",
+      "6",
+      "18",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Find the HCF of 18 and 24.",
+    "options": [
+      "12",
+      "9",
+      "6",
+      "3"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is \u221a81?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is \u221a144?",
+    "options": [
+      "13",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "If a pen costs 15, cost of 7 pens?",
+    "options": [
+      "110",
+      "95",
+      "105",
+      "120"
+    ],
+    "correctAnswer": "105",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 7\u00b2 + 3\u00b2?",
+    "options": [
+      "58",
+      "52",
+      "49",
+      "60"
+    ],
+    "correctAnswer": "58",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Solve: 5x = 45.",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 20% of 150?",
+    "options": [
+      "40",
+      "35",
+      "30",
+      "25"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 3/4 of 80?",
+    "options": [
+      "70",
+      "65",
+      "60",
+      "50"
+    ],
+    "correctAnswer": "60",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Convert 0.5 into percentage.",
+    "options": [
+      "50%",
+      "75%",
+      "5%",
+      "25%"
+    ],
+    "correctAnswer": "50%",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 9 \u00d7 9?",
+    "options": [
+      "81",
+      "72",
+      "90",
+      "99"
+    ],
+    "correctAnswer": "81",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 100 \u00f7 4?",
+    "options": [
+      "25",
+      "20",
+      "40",
+      "30"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the perimeter of a square with side 6?",
+    "options": [
+      "18",
+      "36",
+      "30",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Area of a rectangle with length 8 and width 5?",
+    "options": [
+      "40",
+      "45",
+      "30",
+      "13"
+    ],
+    "correctAnswer": "40",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 2\u00b3 \u00d7 2\u00b2?",
+    "options": [
+      "64",
+      "32",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "32",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "If 3x + 5 = 20, x equals?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 18% of 50?",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the next prime number after 7?",
+    "options": [
+      "13",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the sum of first five natural numbers?",
+    "options": [
+      "20",
+      "15",
+      "25",
+      "10"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 1/2 + 1/4?",
+    "options": [
+      "3/4",
+      "1/8",
+      "1/6",
+      "2/4"
+    ],
+    "correctAnswer": "3/4",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Convert 3/5 into decimal.",
+    "options": [
+      "0.5",
+      "0.8",
+      "0.3",
+      "0.6"
+    ],
+    "correctAnswer": "0.6",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 11 \u00d7 11?",
+    "options": [
+      "111",
+      "121",
+      "101",
+      "131"
+    ],
+    "correctAnswer": "121",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the value of \u03c0 (approx)?",
+    "options": [
+      "4.13",
+      "2.14",
+      "3.41",
+      "3.14"
+    ],
+    "correctAnswer": "3.14",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Area of a circle formula?",
+    "options": [
+      "\u03c0r\u00b2",
+      "2\u03c0r",
+      "r\u00b2",
+      "\u03c0d"
+    ],
+    "correctAnswer": "\u03c0r\u00b2",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "If speed = 60 km/hr for 2 hours, distance?",
+    "options": [
+      "100 km",
+      "90 km",
+      "120 km",
+      "140 km"
+    ],
+    "correctAnswer": "120 km",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 45 \u00f7 5?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 6 \u00d7 7?",
+    "options": [
+      "48",
+      "42",
+      "40",
+      "36"
+    ],
+    "correctAnswer": "42",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Solve: x/4 = 5.",
+    "options": [
+      "25",
+      "15",
+      "20",
+      "10"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 30% of 90?",
+    "options": [
+      "27",
+      "24",
+      "21",
+      "30"
+    ],
+    "correctAnswer": "27",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 2/3 of 60?",
+    "options": [
+      "30",
+      "40",
+      "45",
+      "50"
+    ],
+    "correctAnswer": "40",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Find the median of 2, 4, 6, 8, 10.",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the sum of angles in a triangle?",
+    "options": [
+      "180\u00b0",
+      "360\u00b0",
+      "270\u00b0",
+      "90\u00b0"
+    ],
+    "correctAnswer": "180\u00b0",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 5! (factorial)?",
+    "options": [
+      "60",
+      "150",
+      "120",
+      "100"
+    ],
+    "correctAnswer": "120",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "If CP = 80 and SP = 100, profit?",
+    "options": [
+      "40",
+      "30",
+      "10",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "hard",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "Simple interest on 1000 at 10% for 1 year?",
+    "options": [
+      "120",
+      "50",
+      "150",
+      "100"
+    ],
+    "correctAnswer": "100",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 64 \u00f7 8?",
+    "options": [
+      "9",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is the next multiple of 9 after 45?",
+    "options": [
+      "50",
+      "54",
+      "48",
+      "63"
+    ],
+    "correctAnswer": "54",
+    "difficulty": "easy",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 13 + 17?",
+    "options": [
+      "29",
+      "32",
+      "28",
+      "30"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "If radius is 7, diameter is?",
+    "options": [
+      "21",
+      "7",
+      "28",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  },
+  {
+    "question": "What is 1000 \u2212 475?",
+    "options": [
+      "545",
+      "525",
+      "515",
+      "535"
+    ],
+    "correctAnswer": "525",
+    "difficulty": "medium",
+    "topic": "Mathematical Skills"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What are interpersonal skills?",
+    "options": [
+      "Abilities used to communicate and interact effectively with others",
+      "Technical coding skills",
+      "Mathematical abilities",
+      "Hardware management skills"
+    ],
+    "correctAnswer": "Abilities used to communicate and interact effectively with others",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which skill helps build strong workplace relationships?",
+    "options": [
+      "Working alone",
+      "Avoiding discussions",
+      "Ignoring feedback",
+      "Effective communication"
+    ],
+    "correctAnswer": "Effective communication",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is empathy?",
+    "options": [
+      "Giving orders",
+      "Controlling others",
+      "Avoiding emotions",
+      "Understanding and sharing others' feelings"
+    ],
+    "correctAnswer": "Understanding and sharing others' feelings",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which behavior shows respect in communication?",
+    "options": [
+      "Listening without interrupting",
+      "Changing topics abruptly",
+      "Ignoring opinions",
+      "Talking over others"
+    ],
+    "correctAnswer": "Listening without interrupting",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why are interpersonal skills important at work?",
+    "options": [
+      "They eliminate communication",
+      "They improve teamwork and collaboration",
+      "They reduce responsibility",
+      "They replace technical skills"
+    ],
+    "correctAnswer": "They improve teamwork and collaboration",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is teamwork?",
+    "options": [
+      "Competing constantly",
+      "Working cooperatively toward a common goal",
+      "Working independently only",
+      "Avoiding collaboration"
+    ],
+    "correctAnswer": "Working cooperatively toward a common goal",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which skill helps resolve conflicts?",
+    "options": [
+      "Blaming others",
+      "Ignoring issues",
+      "Avoiding communication",
+      "Active listening"
+    ],
+    "correctAnswer": "Active listening",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What does emotional intelligence involve?",
+    "options": [
+      "Speaking loudly",
+      "Controlling conversations",
+      "Managing emotions and understanding others",
+      "Avoiding emotions"
+    ],
+    "correctAnswer": "Managing emotions and understanding others",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is constructive feedback?",
+    "options": [
+      "Personal attacks",
+      "Helpful suggestions aimed at improvement",
+      "Harsh criticism",
+      "Ignoring mistakes"
+    ],
+    "correctAnswer": "Helpful suggestions aimed at improvement",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which behavior builds trust?",
+    "options": [
+      "Making excuses",
+      "Honesty and consistency",
+      "Avoiding responsibility",
+      "Interrupting others"
+    ],
+    "correctAnswer": "Honesty and consistency",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is collaboration?",
+    "options": [
+      "Working alone",
+      "Delegating everything",
+      "Working together to achieve shared objectives",
+      "Avoiding discussions"
+    ],
+    "correctAnswer": "Working together to achieve shared objectives",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which skill improves workplace harmony?",
+    "options": [
+      "Dominating conversations",
+      "Respectful communication",
+      "Ignoring colleagues",
+      "Aggressive tone"
+    ],
+    "correctAnswer": "Respectful communication",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why is adaptability important?",
+    "options": [
+      "Prevents change",
+      "Reduces communication",
+      "Avoids teamwork",
+      "It helps adjust to different people and situations"
+    ],
+    "correctAnswer": "It helps adjust to different people and situations",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What does positive attitude contribute to?",
+    "options": [
+      "Better relationships and teamwork",
+      "Isolation",
+      "Conflict",
+      "Poor communication"
+    ],
+    "correctAnswer": "Better relationships and teamwork",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is assertive communication?",
+    "options": [
+      "Expressing ideas confidently and respectfully",
+      "Remaining silent",
+      "Avoiding opinions",
+      "Being aggressive"
+    ],
+    "correctAnswer": "Expressing ideas confidently and respectfully",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which action shows good interpersonal awareness?",
+    "options": [
+      "Interrupting frequently",
+      "Ignoring viewpoints",
+      "Talking continuously",
+      "Recognizing others' perspectives"
+    ],
+    "correctAnswer": "Recognizing others' perspectives",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What helps prevent misunderstandings?",
+    "options": [
+      "Avoidance",
+      "Assumptions",
+      "Clear and respectful communication",
+      "Interruptions"
+    ],
+    "correctAnswer": "Clear and respectful communication",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why is patience important in interactions?",
+    "options": [
+      "Avoids listening",
+      "Speeds conflict",
+      "Ends communication",
+      "It allows thoughtful responses"
+    ],
+    "correctAnswer": "It allows thoughtful responses",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is rapport?",
+    "options": [
+      "Distance",
+      "Formal authority",
+      "Competition",
+      "A positive relationship based on trust and understanding"
+    ],
+    "correctAnswer": "A positive relationship based on trust and understanding",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which skill improves negotiation?",
+    "options": [
+      "Dominating discussion",
+      "Understanding both sides\u2019 needs",
+      "Ignoring others",
+      "Avoiding compromise"
+    ],
+    "correctAnswer": "Understanding both sides\u2019 needs",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is non-verbal communication?",
+    "options": [
+      "Only written messages",
+      "Technical documents",
+      "Phone calls only",
+      "Communication through gestures and expressions"
+    ],
+    "correctAnswer": "Communication through gestures and expressions",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why should people avoid assumptions?",
+    "options": [
+      "They improve communication",
+      "They can lead to misunderstandings",
+      "They save time",
+      "They avoid discussion"
+    ],
+    "correctAnswer": "They can lead to misunderstandings",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which habit strengthens teamwork?",
+    "options": [
+      "Taking all credit",
+      "Avoiding collaboration",
+      "Ignoring teammates",
+      "Sharing credit for success"
+    ],
+    "correctAnswer": "Sharing credit for success",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What does respect in workplace mean?",
+    "options": [
+      "Ignoring diversity",
+      "Valuing others' opinions and contributions",
+      "Avoiding feedback",
+      "Agreeing always"
+    ],
+    "correctAnswer": "Valuing others' opinions and contributions",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is conflict resolution?",
+    "options": [
+      "Finding mutually acceptable solutions",
+      "Avoiding problems",
+      "Winning arguments",
+      "Blaming others"
+    ],
+    "correctAnswer": "Finding mutually acceptable solutions",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which interpersonal skill helps leadership?",
+    "options": [
+      "Silence",
+      "Effective communication and empathy",
+      "Isolation",
+      "Avoiding feedback"
+    ],
+    "correctAnswer": "Effective communication and empathy",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why is feedback exchange important?",
+    "options": [
+      "It supports growth and improvement",
+      "Reduces teamwork",
+      "Avoids communication",
+      "Creates conflict"
+    ],
+    "correctAnswer": "It supports growth and improvement",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is cultural awareness?",
+    "options": [
+      "Ignoring differences",
+      "Judging others",
+      "Understanding and respecting diverse backgrounds",
+      "Avoiding interaction"
+    ],
+    "correctAnswer": "Understanding and respecting diverse backgrounds",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which behavior improves collaboration?",
+    "options": [
+      "Rigid thinking",
+      "Interrupting others",
+      "Ignoring suggestions",
+      "Open-mindedness"
+    ],
+    "correctAnswer": "Open-mindedness",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is persuasion?",
+    "options": [
+      "Ignoring opinions",
+      "Forcing decisions",
+      "Arguing aggressively",
+      "Influencing others respectfully using reasoning"
+    ],
+    "correctAnswer": "Influencing others respectfully using reasoning",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why should professionals manage emotions?",
+    "options": [
+      "To suppress teamwork",
+      "To avoid communication",
+      "To maintain productive interactions",
+      "To dominate discussions"
+    ],
+    "correctAnswer": "To maintain productive interactions",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which action shows professionalism?",
+    "options": [
+      "Interrupting",
+      "Gossiping",
+      "Respectful and polite interaction",
+      "Ignoring deadlines"
+    ],
+    "correctAnswer": "Respectful and polite interaction",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What improves mutual understanding?",
+    "options": [
+      "Changing topic",
+      "Assuming meaning",
+      "Avoiding dialogue",
+      "Clarifying and asking questions"
+    ],
+    "correctAnswer": "Clarifying and asking questions",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is cooperation?",
+    "options": [
+      "Supporting others to achieve goals together",
+      "Working alone",
+      "Avoiding responsibility",
+      "Competing excessively"
+    ],
+    "correctAnswer": "Supporting others to achieve goals together",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which skill helps during disagreements?",
+    "options": [
+      "Raising voice",
+      "Avoiding discussion",
+      "Calm communication",
+      "Blaming"
+    ],
+    "correctAnswer": "Calm communication",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why is appreciation important?",
+    "options": [
+      "Creates conflict",
+      "Reduces productivity",
+      "It motivates and strengthens relationships",
+      "Encourages competition"
+    ],
+    "correctAnswer": "It motivates and strengthens relationships",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is social awareness?",
+    "options": [
+      "Controlling conversations",
+      "Avoiding teamwork",
+      "Understanding group dynamics and emotions",
+      "Ignoring people"
+    ],
+    "correctAnswer": "Understanding group dynamics and emotions",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which communication style builds respect?",
+    "options": [
+      "Passive-aggressive",
+      "Aggressive",
+      "Polite and assertive",
+      "Silent"
+    ],
+    "correctAnswer": "Polite and assertive",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What helps build collaboration quickly?",
+    "options": [
+      "Competition",
+      "Trust and transparency",
+      "Avoidance",
+      "Secrecy"
+    ],
+    "correctAnswer": "Trust and transparency",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why is listening essential in interpersonal skills?",
+    "options": [
+      "It avoids decisions",
+      "It slows work",
+      "It ensures understanding",
+      "It replaces speaking"
+    ],
+    "correctAnswer": "It ensures understanding",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What does compromise mean?",
+    "options": [
+      "Avoiding decisions",
+      "Ignoring issues",
+      "One side winning",
+      "Both sides adjusting for mutual benefit"
+    ],
+    "correctAnswer": "Both sides adjusting for mutual benefit",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which action supports inclusivity?",
+    "options": [
+      "Dominating discussions",
+      "Encouraging diverse opinions",
+      "Ignoring differences",
+      "Excluding others"
+    ],
+    "correctAnswer": "Encouraging diverse opinions",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is relationship management?",
+    "options": [
+      "Working alone",
+      "Ignoring communication",
+      "Maintaining positive professional connections",
+      "Avoiding people"
+    ],
+    "correctAnswer": "Maintaining positive professional connections",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which skill helps manage workplace stress?",
+    "options": [
+      "Isolation",
+      "Blame",
+      "Avoidance",
+      "Open communication and support"
+    ],
+    "correctAnswer": "Open communication and support",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why is humility valuable?",
+    "options": [
+      "Avoids leadership",
+      "Shows weakness",
+      "Reduces confidence",
+      "It encourages learning and collaboration"
+    ],
+    "correctAnswer": "It encourages learning and collaboration",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What strengthens interpersonal communication?",
+    "options": [
+      "Mutual respect and understanding",
+      "Assumptions",
+      "Judgment",
+      "Interruptions"
+    ],
+    "correctAnswer": "Mutual respect and understanding",
+    "difficulty": "hard",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Which behavior improves team morale?",
+    "options": [
+      "Encouraging teammates",
+      "Competing internally",
+      "Criticizing publicly",
+      "Ignoring efforts"
+    ],
+    "correctAnswer": "Encouraging teammates",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is emotional regulation?",
+    "options": [
+      "Avoiding people",
+      "Controlling emotional reactions appropriately",
+      "Reacting impulsively",
+      "Suppressing communication"
+    ],
+    "correctAnswer": "Controlling emotional reactions appropriately",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "Why should professionals acknowledge mistakes?",
+    "options": [
+      "It creates conflict",
+      "It builds trust and accountability",
+      "It avoids responsibility",
+      "It reduces credibility"
+    ],
+    "correctAnswer": "It builds trust and accountability",
+    "difficulty": "medium",
+    "topic": "Interpersonal Skills"
+  },
+  {
+    "question": "What is the foundation of strong interpersonal skills?",
+    "options": [
+      "Respectful and clear communication",
+      "Silence",
+      "Authority",
+      "Technical expertise only"
+    ],
+    "correctAnswer": "Respectful and clear communication",
+    "difficulty": "easy",
+    "topic": "Interpersonal Skills"
+  }
+]

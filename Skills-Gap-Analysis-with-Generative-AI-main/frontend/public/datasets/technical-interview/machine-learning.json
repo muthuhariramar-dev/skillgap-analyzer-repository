@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is Machine Learning?",
+    "options": [
+      "Manual programming only",
+      "Web development",
+      "Database storage",
+      "Teaching computers to learn patterns from data"
+    ],
+    "correctAnswer": "Teaching computers to learn patterns from data",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which type of learning uses labeled data?",
+    "options": [
+      "Self Learning",
+      "Supervised Learning",
+      "Reinforcement Learning",
+      "Unsupervised Learning"
+    ],
+    "correctAnswer": "Supervised Learning",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which algorithm is used for classification problems?",
+    "options": [
+      "K-Means",
+      "Logistic Regression",
+      "Apriori",
+      "PCA"
+    ],
+    "correctAnswer": "Logistic Regression",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is overfitting?",
+    "options": [
+      "Model learns training data too well and fails on new data",
+      "Model ignores data",
+      "Model learns slowly",
+      "Model trains faster"
+    ],
+    "correctAnswer": "Model learns training data too well and fails on new data",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is underfitting?",
+    "options": [
+      "Too accurate model",
+      "Perfect prediction",
+      "Model fails to capture underlying patterns",
+      "Excessive training"
+    ],
+    "correctAnswer": "Model fails to capture underlying patterns",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which algorithm is used for clustering?",
+    "options": [
+      "Naive Bayes",
+      "Decision Tree",
+      "K-Means",
+      "Linear Regression"
+    ],
+    "correctAnswer": "K-Means",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is a feature in ML?",
+    "options": [
+      "Output label",
+      "Algorithm type",
+      "An input variable used for prediction",
+      "Dataset size"
+    ],
+    "correctAnswer": "An input variable used for prediction",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is training data?",
+    "options": [
+      "Random data",
+      "Data used to train a model",
+      "Data used for testing only",
+      "Unused data"
+    ],
+    "correctAnswer": "Data used to train a model",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is test data?",
+    "options": [
+      "Random noise",
+      "Training dataset",
+      "Input features only",
+      "Data used to evaluate model performance"
+    ],
+    "correctAnswer": "Data used to evaluate model performance",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is a label?",
+    "options": [
+      "Algorithm",
+      "Input feature",
+      "Expected output value",
+      "Dataset format"
+    ],
+    "correctAnswer": "Expected output value",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which algorithm is used for regression?",
+    "options": [
+      "Apriori",
+      "K-Means",
+      "KNN Clustering",
+      "Linear Regression"
+    ],
+    "correctAnswer": "Linear Regression",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is accuracy?",
+    "options": [
+      "Data size",
+      "Memory usage",
+      "Training speed",
+      "Percentage of correct predictions"
+    ],
+    "correctAnswer": "Percentage of correct predictions",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is precision?",
+    "options": [
+      "Incorrect predictions",
+      "Total predictions",
+      "Training time",
+      "Correct positive predictions divided by predicted positives"
+    ],
+    "correctAnswer": "Correct positive predictions divided by predicted positives",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is recall?",
+    "options": [
+      "Incorrect positives",
+      "Dataset size",
+      "Total negatives",
+      "Correct positives divided by actual positives"
+    ],
+    "correctAnswer": "Correct positives divided by actual positives",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is a confusion matrix?",
+    "options": [
+      "Dataset structure",
+      "Graph visualization",
+      "Table evaluating classification performance",
+      "Training algorithm"
+    ],
+    "correctAnswer": "Table evaluating classification performance",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which learning type uses rewards and penalties?",
+    "options": [
+      "Unsupervised Learning",
+      "Reinforcement Learning",
+      "Batch Learning",
+      "Supervised Learning"
+    ],
+    "correctAnswer": "Reinforcement Learning",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is a neural network?",
+    "options": [
+      "Model inspired by human brain neurons",
+      "Database structure",
+      "Web protocol",
+      "Sorting algorithm"
+    ],
+    "correctAnswer": "Model inspired by human brain neurons",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is an epoch?",
+    "options": [
+      "One complete pass through training data",
+      "Algorithm type",
+      "Dataset split",
+      "Single prediction"
+    ],
+    "correctAnswer": "One complete pass through training data",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is gradient descent?",
+    "options": [
+      "Data cleaning",
+      "Optimization algorithm to minimize loss",
+      "Feature selection",
+      "Clustering method"
+    ],
+    "correctAnswer": "Optimization algorithm to minimize loss",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is loss function?",
+    "options": [
+      "Training dataset",
+      "Activation function",
+      "Measures prediction error",
+      "Learning rate"
+    ],
+    "correctAnswer": "Measures prediction error",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which activation function introduces non-linearity?",
+    "options": [
+      "Mean",
+      "ReLU",
+      "Variance",
+      "Normalization"
+    ],
+    "correctAnswer": "ReLU",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is bias in ML model?",
+    "options": [
+      "Error from incorrect assumptions",
+      "Feature scaling",
+      "Dataset size",
+      "Prediction speed"
+    ],
+    "correctAnswer": "Error from incorrect assumptions",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is variance?",
+    "options": [
+      "Training size",
+      "Model sensitivity to training data",
+      "Output value",
+      "Algorithm speed"
+    ],
+    "correctAnswer": "Model sensitivity to training data",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is bias-variance tradeoff?",
+    "options": [
+      "Balance between underfitting and overfitting",
+      "Data storage issue",
+      "Training speed problem",
+      "Hardware limitation"
+    ],
+    "correctAnswer": "Balance between underfitting and overfitting",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is feature scaling?",
+    "options": [
+      "Splitting dataset",
+      "Deleting features",
+      "Normalizing feature values",
+      "Creating labels"
+    ],
+    "correctAnswer": "Normalizing feature values",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which method reduces dimensionality?",
+    "options": [
+      "KNN",
+      "Decision Tree",
+      "PCA",
+      "Naive Bayes"
+    ],
+    "correctAnswer": "PCA",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is cross-validation?",
+    "options": [
+      "Visualization",
+      "Data cleaning",
+      "Feature removal",
+      "Technique to evaluate model reliability"
+    ],
+    "correctAnswer": "Technique to evaluate model reliability",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is classification?",
+    "options": [
+      "Predicting categorical output",
+      "Sorting data",
+      "Grouping data",
+      "Predicting numbers"
+    ],
+    "correctAnswer": "Predicting categorical output",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is regression?",
+    "options": [
+      "Data filtering",
+      "Clustering",
+      "Predicting continuous values",
+      "Classification only"
+    ],
+    "correctAnswer": "Predicting continuous values",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is clustering?",
+    "options": [
+      "Regression method",
+      "Sorting algorithm",
+      "Prediction task",
+      "Grouping similar data points"
+    ],
+    "correctAnswer": "Grouping similar data points",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which algorithm is distance-based?",
+    "options": [
+      "K-Nearest Neighbors",
+      "Linear Regression",
+      "Decision Tree",
+      "Naive Bayes"
+    ],
+    "correctAnswer": "K-Nearest Neighbors",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is hyperparameter?",
+    "options": [
+      "Model output",
+      "Training data",
+      "Parameter set before training",
+      "Prediction value"
+    ],
+    "correctAnswer": "Parameter set before training",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is regularization?",
+    "options": [
+      "Technique to reduce overfitting",
+      "Deleting labels",
+      "Increasing data",
+      "Changing dataset"
+    ],
+    "correctAnswer": "Technique to reduce overfitting",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is L1 regularization?",
+    "options": [
+      "Adds absolute value penalty",
+      "Normalization",
+      "Removes features",
+      "Adds squared penalty"
+    ],
+    "correctAnswer": "Adds absolute value penalty",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is L2 regularization?",
+    "options": [
+      "Scaling method",
+      "Feature removal",
+      "Adds squared penalty term",
+      "Absolute penalty"
+    ],
+    "correctAnswer": "Adds squared penalty term",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is ensemble learning?",
+    "options": [
+      "Feature selection",
+      "Data cleaning",
+      "Combining multiple models",
+      "Single model training"
+    ],
+    "correctAnswer": "Combining multiple models",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which ensemble method builds trees sequentially?",
+    "options": [
+      "KNN",
+      "Gradient Boosting",
+      "Random Forest",
+      "Naive Bayes"
+    ],
+    "correctAnswer": "Gradient Boosting",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "Which ensemble method uses random subsets?",
+    "options": [
+      "SVM",
+      "K-Means",
+      "Random Forest",
+      "Linear Regression"
+    ],
+    "correctAnswer": "Random Forest",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is support vector machine (SVM)?",
+    "options": [
+      "Algorithm for classification and regression",
+      "Clustering algorithm",
+      "Sorting algorithm",
+      "Database method"
+    ],
+    "correctAnswer": "Algorithm for classification and regression",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is kernel trick?",
+    "options": [
+      "Transforms data into higher dimensions",
+      "Normalization",
+      "Feature removal",
+      "Data cleaning"
+    ],
+    "correctAnswer": "Transforms data into higher dimensions",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is deep learning?",
+    "options": [
+      "ML using multi-layer neural networks",
+      "Rule-based AI",
+      "Database learning",
+      "Linear regression only"
+    ],
+    "correctAnswer": "ML using multi-layer neural networks",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is natural language processing (NLP)?",
+    "options": [
+      "Machine understanding of human language",
+      "Web hosting",
+      "Image processing",
+      "Database query"
+    ],
+    "correctAnswer": "Machine understanding of human language",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is computer vision?",
+    "options": [
+      "Database indexing",
+      "Machine interpretation of images",
+      "Sorting method",
+      "Speech recognition"
+    ],
+    "correctAnswer": "Machine interpretation of images",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is training-validation split?",
+    "options": [
+      "Scaling data",
+      "Clustering",
+      "Deleting data",
+      "Separating data for training and tuning"
+    ],
+    "correctAnswer": "Separating data for training and tuning",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is learning rate?",
+    "options": [
+      "Feature count",
+      "Dataset size",
+      "Prediction output",
+      "Step size during optimization"
+    ],
+    "correctAnswer": "Step size during optimization",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What happens if learning rate is too high?",
+    "options": [
+      "Model trains perfectly",
+      "Accuracy always increases",
+      "Model may not converge",
+      "No effect"
+    ],
+    "correctAnswer": "Model may not converge",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is batch size?",
+    "options": [
+      "Epoch count",
+      "Number of samples processed before update",
+      "Total dataset size",
+      "Feature number"
+    ],
+    "correctAnswer": "Number of samples processed before update",
+    "difficulty": "easy",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is model evaluation?",
+    "options": [
+      "Feature creation",
+      "Data cleaning",
+      "Training process",
+      "Assessing performance using metrics"
+    ],
+    "correctAnswer": "Assessing performance using metrics",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "What is inference?",
+    "options": [
+      "Hyperparameter tuning",
+      "Model training",
+      "Using trained model for prediction",
+      "Data preprocessing"
+    ],
+    "correctAnswer": "Using trained model for prediction",
+    "difficulty": "hard",
+    "topic": "Machine Learning"
+  },
+  {
+    "question": "How does Machine Learning impact efficiency in Technical Interview?",
+    "options": [
+      "By making it harder for teams to collaborate",
+      "By optimizing resource allocation and reducing waste",
+      "By increasing the cost of operations",
+      "It has no impact"
+    ],
+    "correctAnswer": "By optimizing resource allocation and reducing waste",
+    "difficulty": "medium",
+    "topic": "Machine Learning"
+  }
+]

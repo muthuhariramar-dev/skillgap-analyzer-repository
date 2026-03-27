@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the primary goal of verbal communication?",
+    "options": [
+      "To impress others",
+      "To speak loudly",
+      "To clearly convey information and ideas to others",
+      "To avoid listening"
+    ],
+    "correctAnswer": "To clearly convey information and ideas to others",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which of the following improves clarity while speaking?",
+    "options": [
+      "Avoiding pauses",
+      "Speaking very fast",
+      "Using simple and concise language",
+      "Using complex jargon"
+    ],
+    "correctAnswer": "Using simple and concise language",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does 'tone of voice' influence most?",
+    "options": [
+      "Vocabulary size",
+      "How the message is emotionally perceived",
+      "Grammar accuracy",
+      "Sentence length"
+    ],
+    "correctAnswer": "How the message is emotionally perceived",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which skill helps prevent misunderstandings during conversations?",
+    "options": [
+      "Interrupting frequently",
+      "Speaking continuously",
+      "Asking clarifying questions",
+      "Changing topics"
+    ],
+    "correctAnswer": "Asking clarifying questions",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is an example of effective verbal communication?",
+    "options": [
+      "Explaining ideas logically and clearly",
+      "Avoiding eye contact",
+      "Using slang excessively",
+      "Speaking without structure"
+    ],
+    "correctAnswer": "Explaining ideas logically and clearly",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why is active listening important in verbal communication?",
+    "options": [
+      "It avoids responses",
+      "It shortens conversations",
+      "It ensures mutual understanding",
+      "It makes conversations formal"
+    ],
+    "correctAnswer": "It ensures mutual understanding",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What should you avoid during professional conversations?",
+    "options": [
+      "Maintaining respect",
+      "Listening carefully",
+      "Interrupting others",
+      "Speaking clearly"
+    ],
+    "correctAnswer": "Interrupting others",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which communication style is most effective in workplaces?",
+    "options": [
+      "Aggressive communication",
+      "Silent communication",
+      "Assertive communication",
+      "Passive communication"
+    ],
+    "correctAnswer": "Assertive communication",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does paraphrasing help achieve?",
+    "options": [
+      "Changing topics",
+      "Ending a conversation",
+      "Avoiding discussion",
+      "Confirming understanding of a message"
+    ],
+    "correctAnswer": "Confirming understanding of a message",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why is pronunciation important?",
+    "options": [
+      "It helps listeners understand words correctly",
+      "It replaces grammar",
+      "It reduces vocabulary",
+      "It increases speaking speed"
+    ],
+    "correctAnswer": "It helps listeners understand words correctly",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is verbal feedback?",
+    "options": [
+      "Silence",
+      "A spoken response showing understanding or reaction",
+      "Body gestures only",
+      "Written notes"
+    ],
+    "correctAnswer": "A spoken response showing understanding or reaction",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which factor helps maintain audience attention?",
+    "options": [
+      "Using filler words",
+      "Speaking too quickly",
+      "Speaking with variation in tone and pace",
+      "Monotone speech"
+    ],
+    "correctAnswer": "Speaking with variation in tone and pace",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is a filler word?",
+    "options": [
+      "Formal phrases",
+      "Strong verbs",
+      "Unnecessary words like 'um' or 'uh'",
+      "Technical vocabulary"
+    ],
+    "correctAnswer": "Unnecessary words like 'um' or 'uh'",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "How can speakers improve confidence?",
+    "options": [
+      "Ignoring feedback",
+      "Reading silently",
+      "Avoiding preparation",
+      "Practicing regularly"
+    ],
+    "correctAnswer": "Practicing regularly",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which is an example of open-ended questioning?",
+    "options": [
+      "Did you finish?",
+      "What do you think about this idea?",
+      "Is this correct?",
+      "Are you ready?"
+    ],
+    "correctAnswer": "What do you think about this idea?",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is the benefit of pausing while speaking?",
+    "options": [
+      "Shows confusion",
+      "Ends conversations",
+      "Allows listeners time to process information",
+      "Reduces clarity"
+    ],
+    "correctAnswer": "Allows listeners time to process information",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does articulation mean?",
+    "options": [
+      "Clear pronunciation of words",
+      "Speaking faster",
+      "Using long sentences",
+      "Repeating words"
+    ],
+    "correctAnswer": "Clear pronunciation of words",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which approach helps in resolving conflicts verbally?",
+    "options": [
+      "Avoiding discussion",
+      "Blaming others",
+      "Raising voice",
+      "Using calm and respectful language"
+    ],
+    "correctAnswer": "Using calm and respectful language",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why should speakers adapt language to their audience?",
+    "options": [
+      "To avoid interaction",
+      "To lengthen speech",
+      "To ensure understanding",
+      "To sound smarter"
+    ],
+    "correctAnswer": "To ensure understanding",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is persuasive communication?",
+    "options": [
+      "Avoiding discussion",
+      "Talking continuously",
+      "Giving commands",
+      "Convincing others through logical and emotional appeal"
+    ],
+    "correctAnswer": "Convincing others through logical and emotional appeal",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which habit improves professional speaking?",
+    "options": [
+      "Avoiding structure",
+      "Using unclear examples",
+      "Organizing thoughts before speaking",
+      "Speaking randomly"
+    ],
+    "correctAnswer": "Organizing thoughts before speaking",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does empathy in communication involve?",
+    "options": [
+      "Ignoring emotions",
+      "Understanding others' feelings while responding",
+      "Changing subjects",
+      "Dominating conversation"
+    ],
+    "correctAnswer": "Understanding others' feelings while responding",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why is clarity important during instructions?",
+    "options": [
+      "It reduces errors and confusion",
+      "Makes speech longer",
+      "Adds complexity",
+      "Limits discussion"
+    ],
+    "correctAnswer": "It reduces errors and confusion",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which is a sign of good verbal communication?",
+    "options": [
+      "Interrupting constantly",
+      "Speaking off-topic",
+      "Ignoring questions",
+      "Listening and responding appropriately"
+    ],
+    "correctAnswer": "Listening and responding appropriately",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What role does vocabulary play?",
+    "options": [
+      "Replaces listening",
+      "Eliminates tone",
+      "Helps express ideas accurately",
+      "Shortens conversations"
+    ],
+    "correctAnswer": "Helps express ideas accurately",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "How can misunderstandings be minimized?",
+    "options": [
+      "Avoiding feedback",
+      "Using jargon",
+      "Summarizing key points",
+      "Talking faster"
+    ],
+    "correctAnswer": "Summarizing key points",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is constructive feedback?",
+    "options": [
+      "Helpful suggestions delivered respectfully",
+      "Public blaming",
+      "Criticism without solutions",
+      "Ignoring mistakes"
+    ],
+    "correctAnswer": "Helpful suggestions delivered respectfully",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which speaking pace is ideal?",
+    "options": [
+      "Irregular pace",
+      "Moderate and clear pace",
+      "Extremely fast",
+      "Extremely slow"
+    ],
+    "correctAnswer": "Moderate and clear pace",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does assertive speaking include?",
+    "options": [
+      "Speaking aggressively",
+      "Avoiding opinions",
+      "Expressing opinions respectfully and confidently",
+      "Dominating others"
+    ],
+    "correctAnswer": "Expressing opinions respectfully and confidently",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why is questioning important in conversations?",
+    "options": [
+      "Ends discussion",
+      "Creates confusion",
+      "Avoids listening",
+      "Encourages engagement and clarity"
+    ],
+    "correctAnswer": "Encourages engagement and clarity",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is the purpose of storytelling in communication?",
+    "options": [
+      "To make messages engaging and memorable",
+      "Confuse listeners",
+      "Avoid facts",
+      "Increase speech length"
+    ],
+    "correctAnswer": "To make messages engaging and memorable",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which factor improves credibility while speaking?",
+    "options": [
+      "Guessing answers",
+      "Providing accurate information",
+      "Speaking loudly",
+      "Avoiding evidence"
+    ],
+    "correctAnswer": "Providing accurate information",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "How should disagreements be handled verbally?",
+    "options": [
+      "Ignoring others",
+      "Arguing loudly",
+      "Respectfully discussing differences",
+      "Changing topic"
+    ],
+    "correctAnswer": "Respectfully discussing differences",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is conversational etiquette?",
+    "options": [
+      "Polite and respectful speaking behavior",
+      "Speaking continuously",
+      "Interrupting often",
+      "Ignoring listeners"
+    ],
+    "correctAnswer": "Polite and respectful speaking behavior",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does modulation refer to?",
+    "options": [
+      "Variation in pitch and tone",
+      "Message length",
+      "Vocabulary size",
+      "Sentence grammar"
+    ],
+    "correctAnswer": "Variation in pitch and tone",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why is confidence important in verbal communication?",
+    "options": [
+      "Avoids interaction",
+      "Ends conversations",
+      "It increases trust and engagement",
+      "Reduces clarity"
+    ],
+    "correctAnswer": "It increases trust and engagement",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which method helps explain complex ideas?",
+    "options": [
+      "Using only technical terms",
+      "Using examples and analogies",
+      "Avoiding structure",
+      "Speaking quickly"
+    ],
+    "correctAnswer": "Using examples and analogies",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is reflective listening?",
+    "options": [
+      "Giving lectures",
+      "Changing subject",
+      "Ignoring speaker",
+      "Repeating key ideas to show understanding"
+    ],
+    "correctAnswer": "Repeating key ideas to show understanding",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is the impact of respectful language?",
+    "options": [
+      "Creates confusion",
+      "Ends dialogue",
+      "Builds positive relationships",
+      "Reduces clarity"
+    ],
+    "correctAnswer": "Builds positive relationships",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why should speakers avoid slang in professional settings?",
+    "options": [
+      "It may reduce professionalism",
+      "It increases clarity",
+      "It shortens speech",
+      "It improves grammar"
+    ],
+    "correctAnswer": "It may reduce professionalism",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which skill helps during team discussions?",
+    "options": [
+      "Dominating conversation",
+      "Remaining silent",
+      "Interrupting others",
+      "Clear and concise expression of ideas"
+    ],
+    "correctAnswer": "Clear and concise expression of ideas",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does verbal persuasion rely on?",
+    "options": [
+      "Volume only",
+      "Speed only",
+      "Repetition only",
+      "Logic, emotion, and credibility"
+    ],
+    "correctAnswer": "Logic, emotion, and credibility",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is the benefit of summarizing conversations?",
+    "options": [
+      "Changes meaning",
+      "Ensures shared understanding",
+      "Ends communication early",
+      "Avoids listening"
+    ],
+    "correctAnswer": "Ensures shared understanding",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which communication barrier involves unclear language?",
+    "options": [
+      "Physical barrier",
+      "Environmental barrier",
+      "Semantic barrier",
+      "Technological barrier"
+    ],
+    "correctAnswer": "Semantic barrier",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What improves communication during meetings?",
+    "options": [
+      "Talking randomly",
+      "Avoiding preparation",
+      "Ignoring time",
+      "Speaking with structure and purpose"
+    ],
+    "correctAnswer": "Speaking with structure and purpose",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Why is audience feedback important?",
+    "options": [
+      "Ends discussion",
+      "Avoids interaction",
+      "Helps adjust communication style",
+      "Reduces engagement"
+    ],
+    "correctAnswer": "Helps adjust communication style",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What does clarity of message depend on?",
+    "options": [
+      "Speech length",
+      "Voice loudness",
+      "Number of listeners",
+      "Organization and word choice"
+    ],
+    "correctAnswer": "Organization and word choice",
+    "difficulty": "easy",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "Which behavior shows engagement?",
+    "options": [
+      "Ignoring questions",
+      "Looking away constantly",
+      "Interrupting",
+      "Responding thoughtfully"
+    ],
+    "correctAnswer": "Responding thoughtfully",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "What is professional verbal etiquette?",
+    "options": [
+      "Using filler words excessively",
+      "Speaking casually always",
+      "Respectful, clear, and purposeful speaking",
+      "Avoiding responses"
+    ],
+    "correctAnswer": "Respectful, clear, and purposeful speaking",
+    "difficulty": "hard",
+    "topic": "Verbal Communication"
+  },
+  {
+    "question": "How can verbal communication be improved over time?",
+    "options": [
+      "Speaking less",
+      "Ignoring mistakes",
+      "Practice and constructive feedback",
+      "Avoiding conversations"
+    ],
+    "correctAnswer": "Practice and constructive feedback",
+    "difficulty": "medium",
+    "topic": "Verbal Communication"
+  }
+]

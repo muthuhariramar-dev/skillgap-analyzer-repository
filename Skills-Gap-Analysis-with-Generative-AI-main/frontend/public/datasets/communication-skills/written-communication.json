@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the primary goal of written communication?",
+    "options": [
+      "To convey information clearly through written text",
+      "To write long sentences",
+      "To avoid structure",
+      "To use complex vocabulary"
+    ],
+    "correctAnswer": "To convey information clearly through written text",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which element improves readability in writing?",
+    "options": [
+      "Clear and concise sentences",
+      "Technical jargon",
+      "Repetition",
+      "Long paragraphs"
+    ],
+    "correctAnswer": "Clear and concise sentences",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is proper grammar important for?",
+    "options": [
+      "Ensuring clarity and professionalism",
+      "Increasing word count",
+      "Avoiding punctuation",
+      "Making text complex"
+    ],
+    "correctAnswer": "Ensuring clarity and professionalism",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which format is commonly used in professional emails?",
+    "options": [
+      "Random structure",
+      "Formal and structured format",
+      "No greeting",
+      "Informal chat style"
+    ],
+    "correctAnswer": "Formal and structured format",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is proofreading?",
+    "options": [
+      "Ignoring mistakes",
+      "Adding extra text",
+      "Writing quickly",
+      "Reviewing writing for errors before sending"
+    ],
+    "correctAnswer": "Reviewing writing for errors before sending",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which punctuation mark ends a statement?",
+    "options": [
+      "Question mark",
+      "Exclamation mark always",
+      "Period",
+      "Comma"
+    ],
+    "correctAnswer": "Period",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is the purpose of a subject line in an email?",
+    "options": [
+      "To greet the reader",
+      "To summarize the message topic",
+      "To add decoration",
+      "To replace the message"
+    ],
+    "correctAnswer": "To summarize the message topic",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which writing style is best for workplace communication?",
+    "options": [
+      "Casual slang",
+      "Overly emotional",
+      "Professional and concise",
+      "Very complex"
+    ],
+    "correctAnswer": "Professional and concise",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What does clarity in writing mean?",
+    "options": [
+      "Complex formatting",
+      "Advanced vocabulary",
+      "Easy-to-understand message",
+      "Long explanations"
+    ],
+    "correctAnswer": "Easy-to-understand message",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why should writers avoid ambiguity?",
+    "options": [
+      "To increase creativity",
+      "To make text longer",
+      "To sound formal",
+      "To prevent misunderstandings"
+    ],
+    "correctAnswer": "To prevent misunderstandings",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is an example of formal writing?",
+    "options": [
+      "Social media comment",
+      "Casual chat",
+      "Text message to a friend",
+      "Business report"
+    ],
+    "correctAnswer": "Business report",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What improves logical flow in writing?",
+    "options": [
+      "Skipping transitions",
+      "Organizing ideas into paragraphs",
+      "Repeating ideas",
+      "Random sentences"
+    ],
+    "correctAnswer": "Organizing ideas into paragraphs",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is a paragraph?",
+    "options": [
+      "One long sentence",
+      "Random words",
+      "A title",
+      "A group of sentences about one idea"
+    ],
+    "correctAnswer": "A group of sentences about one idea",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why are headings used in documents?",
+    "options": [
+      "To replace paragraphs",
+      "To organize content and improve navigation",
+      "To increase length",
+      "To confuse readers"
+    ],
+    "correctAnswer": "To organize content and improve navigation",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is tone in writing?",
+    "options": [
+      "The writer\u2019s attitude conveyed through words",
+      "Grammar rules",
+      "Page color",
+      "Font size"
+    ],
+    "correctAnswer": "The writer\u2019s attitude conveyed through words",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which tone is appropriate for professional communication?",
+    "options": [
+      "Sarcastic",
+      "Aggressive",
+      "Respectful and neutral",
+      "Overly casual"
+    ],
+    "correctAnswer": "Respectful and neutral",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is plagiarism?",
+    "options": [
+      "Using someone else's work without credit",
+      "Editing text",
+      "Summarizing properly",
+      "Writing original ideas"
+    ],
+    "correctAnswer": "Using someone else's work without credit",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What improves email professionalism?",
+    "options": [
+      "Skipping salutations",
+      "Using polite greetings and closings",
+      "Writing in caps",
+      "Using emojis excessively"
+    ],
+    "correctAnswer": "Using polite greetings and closings",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is an executive summary?",
+    "options": [
+      "A long explanation",
+      "A title page",
+      "A conclusion only",
+      "A brief overview of a document"
+    ],
+    "correctAnswer": "A brief overview of a document",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why is conciseness important?",
+    "options": [
+      "Adds complexity",
+      "It saves reader\u2019s time",
+      "Reduces clarity",
+      "Increases word count"
+    ],
+    "correctAnswer": "It saves reader\u2019s time",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What does editing involve?",
+    "options": [
+      "Improving structure, grammar, and clarity",
+      "Changing fonts",
+      "Deleting all text",
+      "Adding jargon"
+    ],
+    "correctAnswer": "Improving structure, grammar, and clarity",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which is an example of clear instruction?",
+    "options": [
+      "Submit the report by Friday at 5 PM",
+      "Submit soon",
+      "Handle accordingly",
+      "Do it later"
+    ],
+    "correctAnswer": "Submit the report by Friday at 5 PM",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is active voice?",
+    "options": [
+      "The subject performs the action",
+      "The action happens randomly",
+      "Passive structure only",
+      "Sentence without verb"
+    ],
+    "correctAnswer": "The subject performs the action",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why is audience awareness important?",
+    "options": [
+      "Increases complexity",
+      "Helps tailor writing style and language",
+      "Adds length",
+      "Avoids clarity"
+    ],
+    "correctAnswer": "Helps tailor writing style and language",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is the purpose of bullet points?",
+    "options": [
+      "To decorate text",
+      "To replace sentences",
+      "To present information clearly and briefly",
+      "To confuse readers"
+    ],
+    "correctAnswer": "To present information clearly and briefly",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which writing error reduces credibility?",
+    "options": [
+      "Simple vocabulary",
+      "Short sentences",
+      "Spelling mistakes",
+      "Paragraph breaks"
+    ],
+    "correctAnswer": "Spelling mistakes",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is a memo?",
+    "options": [
+      "A short internal business communication",
+      "A speech",
+      "A novel",
+      "A casual message"
+    ],
+    "correctAnswer": "A short internal business communication",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why should writers avoid run-on sentences?",
+    "options": [
+      "They add professionalism",
+      "They increase detail",
+      "They reduce clarity",
+      "They improve grammar"
+    ],
+    "correctAnswer": "They reduce clarity",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is coherence in writing?",
+    "options": [
+      "Long sentences",
+      "Complex words",
+      "Random structure",
+      "Logical connection between ideas"
+    ],
+    "correctAnswer": "Logical connection between ideas",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is a call to action?",
+    "options": [
+      "A statement telling readers what to do next",
+      "A background detail",
+      "A greeting",
+      "A title"
+    ],
+    "correctAnswer": "A statement telling readers what to do next",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What does formatting help achieve?",
+    "options": [
+      "Longer documents",
+      "More complexity",
+      "Less organization",
+      "Better readability"
+    ],
+    "correctAnswer": "Better readability",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which tool helps detect grammar errors?",
+    "options": [
+      "Calculator",
+      "Spell and grammar checker",
+      "Compiler",
+      "Media player"
+    ],
+    "correctAnswer": "Spell and grammar checker",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is persuasive writing?",
+    "options": [
+      "Writing aimed at convincing readers",
+      "Narrating events",
+      "Writing casually",
+      "Listing facts only"
+    ],
+    "correctAnswer": "Writing aimed at convincing readers",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why should writers avoid excessive jargon?",
+    "options": [
+      "It may confuse readers",
+      "It shortens writing",
+      "It improves tone",
+      "It increases clarity"
+    ],
+    "correctAnswer": "It may confuse readers",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is summarizing?",
+    "options": [
+      "Adding opinions",
+      "Copying text",
+      "Deleting meaning",
+      "Condensing main ideas into shorter form"
+    ],
+    "correctAnswer": "Condensing main ideas into shorter form",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is formal closing in emails?",
+    "options": [
+      "Bye",
+      "Later",
+      "Sincerely or Regards",
+      "See ya"
+    ],
+    "correctAnswer": "Sincerely or Regards",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why is consistency important in writing?",
+    "options": [
+      "Avoids structure",
+      "Adds complexity",
+      "Increases length",
+      "Maintains professionalism and clarity"
+    ],
+    "correctAnswer": "Maintains professionalism and clarity",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is descriptive writing?",
+    "options": [
+      "Only questions",
+      "Writing that creates clear mental images",
+      "Only commands",
+      "Only facts"
+    ],
+    "correctAnswer": "Writing that creates clear mental images",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What does revision focus on?",
+    "options": [
+      "Increasing length",
+      "Adding emojis",
+      "Changing font color",
+      "Improving content and organization"
+    ],
+    "correctAnswer": "Improving content and organization",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which is an example of professional wording?",
+    "options": [
+      "Please review the attached document",
+      "Look at this",
+      "See it now",
+      "Check this out ASAP!!!"
+    ],
+    "correctAnswer": "Please review the attached document",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is an outline?",
+    "options": [
+      "Conclusion",
+      "Final draft",
+      "Grammar rule",
+      "A structured plan for writing"
+    ],
+    "correctAnswer": "A structured plan for writing",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why is accuracy important?",
+    "options": [
+      "Adds complexity",
+      "Extends text",
+      "Ensures reliable information",
+      "Improves decoration"
+    ],
+    "correctAnswer": "Ensures reliable information",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is a transition word?",
+    "options": [
+      "A word connecting ideas smoothly",
+      "A heading",
+      "A punctuation mark",
+      "A title"
+    ],
+    "correctAnswer": "A word connecting ideas smoothly",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Which improves persuasive emails?",
+    "options": [
+      "Aggressive language",
+      "Long paragraphs",
+      "Vague requests",
+      "Clear reasoning and polite tone"
+    ],
+    "correctAnswer": "Clear reasoning and polite tone",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is professional documentation?",
+    "options": [
+      "Social media posts",
+      "Formal written records used in organizations",
+      "Casual messages",
+      "Personal notes"
+    ],
+    "correctAnswer": "Formal written records used in organizations",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "Why should instructions be specific?",
+    "options": [
+      "To sound formal",
+      "To reduce clarity",
+      "To increase length",
+      "To avoid confusion"
+    ],
+    "correctAnswer": "To avoid confusion",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is proofreading best done for?",
+    "options": [
+      "Detecting spelling and punctuation errors",
+      "Adding new ideas",
+      "Writing introduction",
+      "Changing topic"
+    ],
+    "correctAnswer": "Detecting spelling and punctuation errors",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What makes writing engaging?",
+    "options": [
+      "Long sentences",
+      "Clear structure and relevant examples",
+      "Complex jargon",
+      "Repeated phrases"
+    ],
+    "correctAnswer": "Clear structure and relevant examples",
+    "difficulty": "hard",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "What is the benefit of short paragraphs?",
+    "options": [
+      "Less clarity",
+      "More confusion",
+      "Reduced professionalism",
+      "Improved readability"
+    ],
+    "correctAnswer": "Improved readability",
+    "difficulty": "medium",
+    "topic": "Written Communication"
+  },
+  {
+    "question": "How can written communication improve over time?",
+    "options": [
+      "Writing less",
+      "Avoiding editing",
+      "Practice, feedback, and revision",
+      "Ignoring feedback"
+    ],
+    "correctAnswer": "Practice, feedback, and revision",
+    "difficulty": "easy",
+    "topic": "Written Communication"
+  }
+]

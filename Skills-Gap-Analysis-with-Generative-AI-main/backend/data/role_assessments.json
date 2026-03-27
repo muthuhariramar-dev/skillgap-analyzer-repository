@@ -1,0 +1,30 @@
+[
+    {
+        "id": "e37d01c1-356d-4afa-b028-fa9206d96564",
+        "userEmail": "d2733948-c2c9-4927-8dae-deb340c1ccc6",
+        "timestamp": "2026-03-20T13:00:52.364807",
+        "module": "role-analysis",
+        "result": {
+            "overallScore": 90
+        }
+    },
+    {
+        "id": "77544e4a-b16c-4489-b46a-951825ff66cf",
+        "userEmail": "e582b72e-e324-42b9-9495-97cce1e467a4",
+        "timestamp": "2026-03-20T13:00:52.364807",
+        "module": "role-analysis",
+        "result": {
+            "overallScore": 30
+        }
+    },
+    {
+        "id": "mock-role-id-123",
+        "userEmail": "6306a6ad-e98e-4d71-8120-92b2bdd269ba",
+        "timestamp": "2026-03-20T13:30:00.000000",
+        "module": "role-analysis",
+        "result": {
+            "overallScore": 85,
+            "readiness": "Excellent"
+        }
+    }
+]

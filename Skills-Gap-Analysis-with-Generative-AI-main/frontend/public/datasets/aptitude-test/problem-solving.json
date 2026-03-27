@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the first step in solving any problem?",
+    "options": [
+      "Guessing the answer",
+      "Writing code immediately",
+      "Understanding the problem clearly",
+      "Skipping analysis"
+    ],
+    "correctAnswer": "Understanding the problem clearly",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Breaking a large problem into smaller parts is called?",
+    "options": [
+      "Simulation",
+      "Iteration",
+      "Decomposition",
+      "Compilation"
+    ],
+    "correctAnswer": "Decomposition",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which approach tries all possible solutions systematically?",
+    "options": [
+      "Random guessing",
+      "Heuristic method",
+      "Greedy method",
+      "Brute force method"
+    ],
+    "correctAnswer": "Brute force method",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If 6 workers complete a task in 8 days, how many days will 12 workers take?",
+    "options": [
+      "4 days",
+      "8 days",
+      "2 days",
+      "6 days"
+    ],
+    "correctAnswer": "4 days",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which skill helps evaluate multiple solutions logically?",
+    "options": [
+      "Copying",
+      "Critical thinking",
+      "Memorization",
+      "Observation only"
+    ],
+    "correctAnswer": "Critical thinking",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Finding patterns in data mainly helps in?",
+    "options": [
+      "Avoiding calculations",
+      "Predicting solutions",
+      "Ignoring logic",
+      "Reducing accuracy"
+    ],
+    "correctAnswer": "Predicting solutions",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Trial and error method is useful when?",
+    "options": [
+      "Exact solution method is unknown",
+      "Only theory is needed",
+      "Problem is already solved",
+      "No solution exists"
+    ],
+    "correctAnswer": "Exact solution method is unknown",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If the cost price is 200 and selling price is 250, profit is?",
+    "options": [
+      "100",
+      "25",
+      "50",
+      "75"
+    ],
+    "correctAnswer": "50",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "What is the main goal of problem solving?",
+    "options": [
+      "Finding an effective solution",
+      "Memorizing answers",
+      "Increasing complexity",
+      "Avoiding decisions"
+    ],
+    "correctAnswer": "Finding an effective solution",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Logical reasoning mainly improves?",
+    "options": [
+      "Typing speed",
+      "Decision-making ability",
+      "Memory storage",
+      "Drawing skills"
+    ],
+    "correctAnswer": "Decision-making ability",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If a number is doubled and becomes 40, the original number is?",
+    "options": [
+      "20",
+      "10",
+      "25",
+      "30"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which method solves problems step-by-step logically?",
+    "options": [
+      "Random approach",
+      "Emotional approach",
+      "Algorithmic approach",
+      "Visual guessing"
+    ],
+    "correctAnswer": "Algorithmic approach",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If 3 machines produce 90 items in 1 hour, 1 machine produces?",
+    "options": [
+      "30 items",
+      "60 items",
+      "15 items",
+      "45 items"
+    ],
+    "correctAnswer": "30 items",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "A good solution should primarily be?",
+    "options": [
+      "Lengthy",
+      "Difficult to understand",
+      "Efficient and accurate",
+      "Complex"
+    ],
+    "correctAnswer": "Efficient and accurate",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Identifying constraints in a problem helps to?",
+    "options": [
+      "Avoid solving",
+      "Limit possible solutions",
+      "Increase confusion",
+      "Remove logic"
+    ],
+    "correctAnswer": "Limit possible solutions",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which thinking focuses on one best solution?",
+    "options": [
+      "Creative thinking",
+      "Convergent thinking",
+      "Random thinking",
+      "Divergent thinking"
+    ],
+    "correctAnswer": "Convergent thinking",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If a train travels 120 km in 2 hours, its speed is?",
+    "options": [
+      "60 km/hr",
+      "70 km/hr",
+      "80 km/hr",
+      "50 km/hr"
+    ],
+    "correctAnswer": "60 km/hr",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Problem solving requires analyzing?",
+    "options": [
+      "Only outcomes",
+      "Available information",
+      "Only assumptions",
+      "Only guesses"
+    ],
+    "correctAnswer": "Available information",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which diagram helps visualize problem flow?",
+    "options": [
+      "Flowchart",
+      "Histogram",
+      "Bar graph",
+      "Pie chart"
+    ],
+    "correctAnswer": "Flowchart",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If 25% of a number is 50, the number is?",
+    "options": [
+      "300",
+      "200",
+      "150",
+      "250"
+    ],
+    "correctAnswer": "200",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Optimization means?",
+    "options": [
+      "Finding any solution",
+      "Repeating solutions",
+      "Avoiding solutions",
+      "Finding the best possible solution"
+    ],
+    "correctAnswer": "Finding the best possible solution",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If 5 pens cost 100, cost of 1 pen?",
+    "options": [
+      "10",
+      "25",
+      "30",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which skill helps identify errors in solutions?",
+    "options": [
+      "Analytical thinking",
+      "Imagination",
+      "Guessing",
+      "Memorization"
+    ],
+    "correctAnswer": "Analytical thinking",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "When solving problems, assumptions should be?",
+    "options": [
+      "Always accepted",
+      "Verified logically",
+      "Random",
+      "Ignored"
+    ],
+    "correctAnswer": "Verified logically",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If 8 workers finish work in 6 days, total work equals?",
+    "options": [
+      "48 worker-days",
+      "36",
+      "30",
+      "24"
+    ],
+    "correctAnswer": "48 worker-days",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Decision trees are used for?",
+    "options": [
+      "Writing code",
+      "Evaluating possible outcomes",
+      "Data storage",
+      "Drawing diagrams"
+    ],
+    "correctAnswer": "Evaluating possible outcomes",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "A problem with many variables requires?",
+    "options": [
+      "Avoidance",
+      "Systematic analysis",
+      "Guesswork",
+      "Random selection"
+    ],
+    "correctAnswer": "Systematic analysis",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If a number increased by 10 becomes 25, original number?",
+    "options": [
+      "10",
+      "18",
+      "20",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Root cause analysis helps to?",
+    "options": [
+      "Identify the main issue",
+      "Hide errors",
+      "Delay solutions",
+      "Increase complexity"
+    ],
+    "correctAnswer": "Identify the main issue",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which approach improves solution efficiency?",
+    "options": [
+      "Ignoring constraints",
+      "Optimization techniques",
+      "Skipping steps",
+      "Trial guessing"
+    ],
+    "correctAnswer": "Optimization techniques",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If distance is 150 km and speed is 50 km/hr, time taken?",
+    "options": [
+      "4 hours",
+      "2 hours",
+      "3 hours",
+      "5 hours"
+    ],
+    "correctAnswer": "3 hours",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Problem solving in teams benefits from?",
+    "options": [
+      "Collaboration",
+      "Competition only",
+      "Silence",
+      "Isolation"
+    ],
+    "correctAnswer": "Collaboration",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Algorithms help in?",
+    "options": [
+      "Random actions",
+      "Reducing clarity",
+      "Structured problem solving",
+      "Avoiding logic"
+    ],
+    "correctAnswer": "Structured problem solving",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If 40% of students are girls in class of 200, girls are?",
+    "options": [
+      "120",
+      "80",
+      "100",
+      "60"
+    ],
+    "correctAnswer": "80",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Brainstorming mainly helps?",
+    "options": [
+      "Generating multiple ideas",
+      "Finalizing immediately",
+      "Avoiding thinking",
+      "Reducing options"
+    ],
+    "correctAnswer": "Generating multiple ideas",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "A constraint is?",
+    "options": [
+      "An outcome",
+      "A guess",
+      "A limitation or condition",
+      "A solution"
+    ],
+    "correctAnswer": "A limitation or condition",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Checking solution correctness is called?",
+    "options": [
+      "Prediction",
+      "Verification",
+      "Execution",
+      "Compilation"
+    ],
+    "correctAnswer": "Verification",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If sum of two numbers is 30 and one is 12, other is?",
+    "options": [
+      "20",
+      "10",
+      "15",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Problem solving improves through?",
+    "options": [
+      "Luck",
+      "Memorization alone",
+      "Practice and experience",
+      "Avoidance"
+    ],
+    "correctAnswer": "Practice and experience",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Flowcharts mainly represent?",
+    "options": [
+      "Process steps visually",
+      "Equations",
+      "Tables",
+      "Numbers"
+    ],
+    "correctAnswer": "Process steps visually",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If an item costs 80 after 20% discount, original price?",
+    "options": [
+      "90",
+      "110",
+      "120",
+      "100"
+    ],
+    "correctAnswer": "100",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Which skill identifies patterns quickly?",
+    "options": [
+      "Drawing",
+      "Analytical reasoning",
+      "Typing",
+      "Memorizing"
+    ],
+    "correctAnswer": "Analytical reasoning",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "A well-defined problem has?",
+    "options": [
+      "Clear goals and constraints",
+      "No objective",
+      "Unlimited answers",
+      "Random inputs"
+    ],
+    "correctAnswer": "Clear goals and constraints",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Debugging is?",
+    "options": [
+      "Finding and fixing errors",
+      "Creating bugs",
+      "Designing UI",
+      "Writing documentation"
+    ],
+    "correctAnswer": "Finding and fixing errors",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If average of 10 numbers is 50, total sum?",
+    "options": [
+      "550",
+      "500",
+      "450",
+      "400"
+    ],
+    "correctAnswer": "500",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Logical puzzles mainly test?",
+    "options": [
+      "Language fluency",
+      "Reasoning ability",
+      "Physical strength",
+      "Memory only"
+    ],
+    "correctAnswer": "Reasoning ability",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Choosing best solution among many requires?",
+    "options": [
+      "Repeating",
+      "Guessing",
+      "Evaluation",
+      "Skipping"
+    ],
+    "correctAnswer": "Evaluation",
+    "difficulty": "hard",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "If 3x = 27, x equals?",
+    "options": [
+      "9",
+      "3",
+      "6",
+      "12"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Problem solving cycle ends with?",
+    "options": [
+      "Ignoring output",
+      "Evaluating results",
+      "Stopping analysis",
+      "Restarting randomly"
+    ],
+    "correctAnswer": "Evaluating results",
+    "difficulty": "medium",
+    "topic": "Problem Solving"
+  },
+  {
+    "question": "Continuous improvement in solutions is called?",
+    "options": [
+      "Deletion",
+      "Observation",
+      "Iteration",
+      "Compilation"
+    ],
+    "correctAnswer": "Iteration",
+    "difficulty": "easy",
+    "topic": "Problem Solving"
+  }
+]

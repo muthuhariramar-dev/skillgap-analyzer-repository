@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the first step before negotiating salary?",
+    "options": [
+      "Compare coworkers",
+      "Research market salary ranges",
+      "Avoid preparation",
+      "Demand higher pay immediately"
+    ],
+    "correctAnswer": "Research market salary ranges",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "When should salary negotiation usually happen?",
+    "options": [
+      "At the start of interview",
+      "After receiving a job offer",
+      "Before applying",
+      "After joining"
+    ],
+    "correctAnswer": "After receiving a job offer",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why is salary research important?",
+    "options": [
+      "Guarantees promotion",
+      "Avoids negotiation",
+      "Helps justify expectations with data",
+      "Increases workload"
+    ],
+    "correctAnswer": "Helps justify expectations with data",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is a salary range?",
+    "options": [
+      "Company profit",
+      "Minimum and maximum acceptable compensation",
+      "Exact fixed salary",
+      "Bonus structure"
+    ],
+    "correctAnswer": "Minimum and maximum acceptable compensation",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Best way to state salary expectations?",
+    "options": [
+      "Provide a reasonable range",
+      "Refuse discussion",
+      "Demand maximum salary",
+      "Give random number"
+    ],
+    "correctAnswer": "Provide a reasonable range",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What should you avoid during salary negotiation?",
+    "options": [
+      "Being professional",
+      "Asking questions",
+      "Listening carefully",
+      "Being aggressive or emotional"
+    ],
+    "correctAnswer": "Being aggressive or emotional",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is total compensation?",
+    "options": [
+      "Work hours",
+      "Salary plus benefits and bonuses",
+      "Tax deduction",
+      "Base salary only"
+    ],
+    "correctAnswer": "Salary plus benefits and bonuses",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why should you remain professional during negotiation?",
+    "options": [
+      "Reduces salary",
+      "Ends negotiation faster",
+      "Avoids paperwork",
+      "Maintains positive employer relationship"
+    ],
+    "correctAnswer": "Maintains positive employer relationship",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "If an employer cannot increase salary, you may negotiate?",
+    "options": [
+      "Company ownership",
+      "Benefits or perks",
+      "Manager position",
+      "Office location change"
+    ],
+    "correctAnswer": "Benefits or perks",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is a signing bonus?",
+    "options": [
+      "Stock deduction",
+      "Travel allowance",
+      "One-time payment upon joining",
+      "Monthly salary increase"
+    ],
+    "correctAnswer": "One-time payment upon joining",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What does negotiating benefits include?",
+    "options": [
+      "Office redesign",
+      "Hiring team members",
+      "Vacation, flexibility, bonuses",
+      "Changing company policy"
+    ],
+    "correctAnswer": "Vacation, flexibility, bonuses",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why should you avoid accepting the first offer immediately?",
+    "options": [
+      "You may negotiate better terms",
+      "Salary cannot change",
+      "Offer is always final",
+      "Negotiation is rude"
+    ],
+    "correctAnswer": "You may negotiate better terms",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What tone should be used in negotiation?",
+    "options": [
+      "Silent",
+      "Respectful and collaborative",
+      "Demanding",
+      "Argumentative"
+    ],
+    "correctAnswer": "Respectful and collaborative",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is leverage in salary negotiation?",
+    "options": [
+      "Skills and value you bring",
+      "Office location",
+      "Company size",
+      "Interview duration"
+    ],
+    "correctAnswer": "Skills and value you bring",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why mention achievements during negotiation?",
+    "options": [
+      "Impress coworkers",
+      "Demonstrate value contribution",
+      "Avoid discussion",
+      "Extend conversation"
+    ],
+    "correctAnswer": "Demonstrate value contribution",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is a counteroffer?",
+    "options": [
+      "Alternative proposal after initial offer",
+      "Contract termination",
+      "Job rejection",
+      "Promotion request"
+    ],
+    "correctAnswer": "Alternative proposal after initial offer",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "When negotiating remotely, you should?",
+    "options": [
+      "Avoid discussion",
+      "Delay responses",
+      "Communicate clearly and confidently",
+      "Send short replies"
+    ],
+    "correctAnswer": "Communicate clearly and confidently",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why is flexibility important in negotiation?",
+    "options": [
+      "Reduces salary",
+      "Avoids decision",
+      "Ends offer",
+      "Helps reach mutual agreement"
+    ],
+    "correctAnswer": "Helps reach mutual agreement",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What should you do if salary offered is below expectation?",
+    "options": [
+      "Accept unwillingly",
+      "Reject emotionally",
+      "Ignore offer",
+      "Politely negotiate with justification"
+    ],
+    "correctAnswer": "Politely negotiate with justification",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What does BATNA mean in negotiation?",
+    "options": [
+      "Basic Annual Total Net Amount",
+      "Best Alternative To a Negotiated Agreement",
+      "Business Allocation Tool",
+      "Bonus Agreement Term"
+    ],
+    "correctAnswer": "Best Alternative To a Negotiated Agreement",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why ask about performance reviews?",
+    "options": [
+      "Avoid negotiation",
+      "Reduce workload",
+      "Change department",
+      "Understand future salary growth"
+    ],
+    "correctAnswer": "Understand future salary growth",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What negotiation mistake should be avoided?",
+    "options": [
+      "Asking questions",
+      "Discussing personal financial problems",
+      "Being polite",
+      "Using data"
+    ],
+    "correctAnswer": "Discussing personal financial problems",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is equity compensation?",
+    "options": [
+      "Travel reimbursement",
+      "Ownership shares in company",
+      "Monthly bonus",
+      "Health insurance"
+    ],
+    "correctAnswer": "Ownership shares in company",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why should negotiation be data-driven?",
+    "options": [
+      "Supports fair compensation discussion",
+      "Guarantees acceptance",
+      "Avoids communication",
+      "Reduces salary"
+    ],
+    "correctAnswer": "Supports fair compensation discussion",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is a compensation package?",
+    "options": [
+      "Salary only",
+      "Bonus only",
+      "Work schedule",
+      "Combination of salary and benefits"
+    ],
+    "correctAnswer": "Combination of salary and benefits",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "When discussing salary, confidence shows?",
+    "options": [
+      "Impatience",
+      "Arrogance",
+      "Self-worth and professionalism",
+      "Aggression"
+    ],
+    "correctAnswer": "Self-worth and professionalism",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What should you do after negotiation agreement?",
+    "options": [
+      "Ignore documentation",
+      "Confirm details in writing",
+      "Delay joining",
+      "Assume verbally"
+    ],
+    "correctAnswer": "Confirm details in writing",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why is timing important in negotiation?",
+    "options": [
+      "Reduces salary",
+      "Avoids communication",
+      "Ends interview",
+      "Increases success chances"
+    ],
+    "correctAnswer": "Increases success chances",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is a fair negotiation goal?",
+    "options": [
+      "Immediate decision",
+      "Maximum personal gain only",
+      "Win-win outcome",
+      "Employer loss"
+    ],
+    "correctAnswer": "Win-win outcome",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "If employer asks expected salary early?",
+    "options": [
+      "Refuse answer",
+      "End interview",
+      "Provide flexible researched range",
+      "Give unrealistic amount"
+    ],
+    "correctAnswer": "Provide flexible researched range",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is non-monetary compensation?",
+    "options": [
+      "Job title only",
+      "Taxes",
+      "Office furniture",
+      "Benefits beyond salary"
+    ],
+    "correctAnswer": "Benefits beyond salary",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why maintain calm during negotiation?",
+    "options": [
+      "Increases pressure",
+      "Avoids questions",
+      "Encourages constructive discussion",
+      "Ends negotiation"
+    ],
+    "correctAnswer": "Encourages constructive discussion",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "How should you respond to low initial offer?",
+    "options": [
+      "Reject rudely",
+      "Express appreciation then negotiate",
+      "Complain",
+      "Accept silently"
+    ],
+    "correctAnswer": "Express appreciation then negotiate",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What role does communication play in negotiation?",
+    "options": [
+      "Clarifies expectations",
+      "Limits discussion",
+      "Reduces salary",
+      "Avoids agreement"
+    ],
+    "correctAnswer": "Clarifies expectations",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is negotiation preparation?",
+    "options": [
+      "Guessing salary",
+      "Waiting for offer",
+      "Avoiding research",
+      "Planning arguments and salary data"
+    ],
+    "correctAnswer": "Planning arguments and salary data",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why should you listen carefully during negotiation?",
+    "options": [
+      "End meeting",
+      "Reduce discussion",
+      "Understand employer constraints",
+      "Avoid response"
+    ],
+    "correctAnswer": "Understand employer constraints",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is salary benchmarking?",
+    "options": [
+      "Employee evaluation",
+      "Comparing pay across similar roles",
+      "Company ranking",
+      "Performance review"
+    ],
+    "correctAnswer": "Comparing pay across similar roles",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is a retention bonus?",
+    "options": [
+      "Training cost",
+      "Incentive to stay with company",
+      "Travel allowance",
+      "Joining bonus"
+    ],
+    "correctAnswer": "Incentive to stay with company",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why avoid ultimatums in negotiation?",
+    "options": [
+      "Speeds decision",
+      "Can damage relationship",
+      "Increases salary",
+      "Guarantees promotion"
+    ],
+    "correctAnswer": "Can damage relationship",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What shows negotiation professionalism?",
+    "options": [
+      "Aggressive demands",
+      "Respectful dialogue",
+      "Interruptions",
+      "Silence"
+    ],
+    "correctAnswer": "Respectful dialogue",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is long-term compensation consideration?",
+    "options": [
+      "Interview timing",
+      "Growth opportunities and raises",
+      "First paycheck only",
+      "Office location"
+    ],
+    "correctAnswer": "Growth opportunities and raises",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why clarify job responsibilities before negotiating?",
+    "options": [
+      "Ensures fair compensation evaluation",
+      "Reduce workload",
+      "Speed hiring",
+      "Avoid negotiation"
+    ],
+    "correctAnswer": "Ensures fair compensation evaluation",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is negotiation confidence based on?",
+    "options": [
+      "Luck",
+      "Emotion",
+      "Pressure",
+      "Skills, experience, and preparation"
+    ],
+    "correctAnswer": "Skills, experience, and preparation",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What should you avoid comparing during negotiation?",
+    "options": [
+      "Market data",
+      "Experience",
+      "Other candidates",
+      "Role responsibilities"
+    ],
+    "correctAnswer": "Other candidates",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is compensation transparency?",
+    "options": [
+      "Secret policies",
+      "Clear explanation of pay structure",
+      "Random salary",
+      "Hidden bonuses"
+    ],
+    "correctAnswer": "Clear explanation of pay structure",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why is patience important in negotiation?",
+    "options": [
+      "Ends discussion",
+      "Reduces salary",
+      "Delays hiring",
+      "Allows thoughtful decisions"
+    ],
+    "correctAnswer": "Allows thoughtful decisions",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is flexible negotiation?",
+    "options": [
+      "Giving up immediately",
+      "Avoiding compromise",
+      "Demanding only salary",
+      "Adjusting expectations collaboratively"
+    ],
+    "correctAnswer": "Adjusting expectations collaboratively",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What should you express after agreement?",
+    "options": [
+      "Gratitude and enthusiasm",
+      "Doubt",
+      "Complaint",
+      "Indifference"
+    ],
+    "correctAnswer": "Gratitude and enthusiasm",
+    "difficulty": "hard",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "Why negotiate respectfully?",
+    "options": [
+      "Speeds process",
+      "Avoids paperwork",
+      "Builds long-term professional relationship",
+      "Guarantees promotion"
+    ],
+    "correctAnswer": "Builds long-term professional relationship",
+    "difficulty": "medium",
+    "topic": "Salary Negotiation"
+  },
+  {
+    "question": "What is the ultimate aim of salary negotiation?",
+    "options": [
+      "Winning argument",
+      "Mutual satisfaction and fair compensation",
+      "Ending discussion quickly",
+      "Maximizing pressure"
+    ],
+    "correctAnswer": "Mutual satisfaction and fair compensation",
+    "difficulty": "easy",
+    "topic": "Salary Negotiation"
+  }
+]

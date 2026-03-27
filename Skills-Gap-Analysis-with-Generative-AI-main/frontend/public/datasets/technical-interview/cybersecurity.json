@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is cybersecurity?",
+    "options": [
+      "Designing websites",
+      "Developing mobile apps",
+      "Protection of systems, networks, and data from digital attacks",
+      "Managing databases"
+    ],
+    "correctAnswer": "Protection of systems, networks, and data from digital attacks",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is malware?",
+    "options": [
+      "Malicious software designed to harm systems",
+      "Backup software",
+      "System update",
+      "Antivirus program"
+    ],
+    "correctAnswer": "Malicious software designed to harm systems",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "Which attack tricks users into revealing sensitive information?",
+    "options": [
+      "Phishing",
+      "Encryption",
+      "Virtualization",
+      "Compression"
+    ],
+    "correctAnswer": "Phishing",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is a firewall?",
+    "options": [
+      "Programming language",
+      "Data storage tool",
+      "Security system that monitors and controls network traffic",
+      "Web browser"
+    ],
+    "correctAnswer": "Security system that monitors and controls network traffic",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What does antivirus software do?",
+    "options": [
+      "Manages servers",
+      "Detects and removes malicious programs",
+      "Creates backups",
+      "Increases internet speed"
+    ],
+    "correctAnswer": "Detects and removes malicious programs",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is encryption?",
+    "options": [
+      "Converting data into unreadable format for protection",
+      "Compressing folders",
+      "Deleting data",
+      "Copying files"
+    ],
+    "correctAnswer": "Converting data into unreadable format for protection",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is a strong password?",
+    "options": [
+      "123456",
+      "user123",
+      "A complex mix of characters, numbers, and symbols",
+      "password"
+    ],
+    "correctAnswer": "A complex mix of characters, numbers, and symbols",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is two-factor authentication (2FA)?",
+    "options": [
+      "Single password login",
+      "Automatic login",
+      "Using two verification methods to log in",
+      "Guest access"
+    ],
+    "correctAnswer": "Using two verification methods to log in",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is ransomware?",
+    "options": [
+      "Backup software",
+      "Malware that locks data and demands payment",
+      "Monitoring system",
+      "Firewall tool"
+    ],
+    "correctAnswer": "Malware that locks data and demands payment",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is a DDoS attack?",
+    "options": [
+      "Overloading servers with massive traffic",
+      "Updating software",
+      "Scanning files",
+      "Encrypting data"
+    ],
+    "correctAnswer": "Overloading servers with massive traffic",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is social engineering?",
+    "options": [
+      "Database indexing",
+      "Network routing",
+      "Manipulating people to gain confidential information",
+      "Cloud scaling"
+    ],
+    "correctAnswer": "Manipulating people to gain confidential information",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is a VPN?",
+    "options": [
+      "Web framework",
+      "Secure encrypted connection over the internet",
+      "Virus scanner",
+      "Programming tool"
+    ],
+    "correctAnswer": "Secure encrypted connection over the internet",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is spyware?",
+    "options": [
+      "Backup service",
+      "Firewall patch",
+      "Antivirus update",
+      "Software that secretly monitors user activity"
+    ],
+    "correctAnswer": "Software that secretly monitors user activity",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is authentication?",
+    "options": [
+      "Deleting users",
+      "Verifying user identity",
+      "Encrypting storage",
+      "Monitoring traffic"
+    ],
+    "correctAnswer": "Verifying user identity",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is authorization?",
+    "options": [
+      "System reboot",
+      "Password creation",
+      "Granting access permissions after authentication",
+      "Data backup"
+    ],
+    "correctAnswer": "Granting access permissions after authentication",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is a data breach?",
+    "options": [
+      "Unauthorized access to sensitive data",
+      "File compression",
+      "Software installation",
+      "Database optimization"
+    ],
+    "correctAnswer": "Unauthorized access to sensitive data",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is penetration testing?",
+    "options": [
+      "UI testing",
+      "Code compilation",
+      "Simulated attack to find vulnerabilities",
+      "Software deployment"
+    ],
+    "correctAnswer": "Simulated attack to find vulnerabilities",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is a vulnerability?",
+    "options": [
+      "Network cable",
+      "Backup file",
+      "Security update",
+      "Weakness that can be exploited"
+    ],
+    "correctAnswer": "Weakness that can be exploited",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is patching?",
+    "options": [
+      "Updating software to fix security issues",
+      "Formatting disk",
+      "Changing passwords",
+      "Deleting programs"
+    ],
+    "correctAnswer": "Updating software to fix security issues",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is brute force attack?",
+    "options": [
+      "Scanning ports",
+      "Blocking IPs",
+      "Encrypting traffic",
+      "Trying many password combinations automatically"
+    ],
+    "correctAnswer": "Trying many password combinations automatically",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is hashing?",
+    "options": [
+      "Decrypting files",
+      "Converting data into fixed-length value",
+      "Copying data",
+      "Compressing images"
+    ],
+    "correctAnswer": "Converting data into fixed-length value",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is HTTPS?",
+    "options": [
+      "Local network protocol",
+      "Secure version of HTTP using encryption",
+      "File transfer protocol",
+      "Email service"
+    ],
+    "correctAnswer": "Secure version of HTTP using encryption",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What does SSL/TLS provide?",
+    "options": [
+      "Secure encrypted communication",
+      "UI rendering",
+      "Faster downloads",
+      "Database storage"
+    ],
+    "correctAnswer": "Secure encrypted communication",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is identity theft?",
+    "options": [
+      "Data backup",
+      "Stealing personal information for fraud",
+      "Cloud storage",
+      "System update"
+    ],
+    "correctAnswer": "Stealing personal information for fraud",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is botnet?",
+    "options": [
+      "Secure server cluster",
+      "Cloud database",
+      "Network of infected devices controlled remotely",
+      "Firewall group"
+    ],
+    "correctAnswer": "Network of infected devices controlled remotely",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is endpoint security?",
+    "options": [
+      "Server cooling",
+      "Database optimization",
+      "Protecting user devices like laptops and phones",
+      "App design"
+    ],
+    "correctAnswer": "Protecting user devices like laptops and phones",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is zero-day vulnerability?",
+    "options": [
+      "Security flaw unknown to developers",
+      "Backup failure",
+      "Old software",
+      "Fixed bug"
+    ],
+    "correctAnswer": "Security flaw unknown to developers",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is intrusion detection system (IDS)?",
+    "options": [
+      "Web server",
+      "System that detects suspicious activities",
+      "Compiler",
+      "File storage system"
+    ],
+    "correctAnswer": "System that detects suspicious activities",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is intrusion prevention system (IPS)?",
+    "options": [
+      "System that blocks detected threats",
+      "Load balancer",
+      "Backup software",
+      "Code editor"
+    ],
+    "correctAnswer": "System that blocks detected threats",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is phishing email?",
+    "options": [
+      "Official notification",
+      "System alert",
+      "Fake email designed to steal information",
+      "Newsletter"
+    ],
+    "correctAnswer": "Fake email designed to steal information",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is access control?",
+    "options": [
+      "File deletion",
+      "Restricting system access to authorized users",
+      "Server upgrade",
+      "Data compression"
+    ],
+    "correctAnswer": "Restricting system access to authorized users",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is multi-factor authentication?",
+    "options": [
+      "Guest login",
+      "Using multiple verification factors",
+      "Auto login",
+      "Single login method"
+    ],
+    "correctAnswer": "Using multiple verification factors",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is security audit?",
+    "options": [
+      "Evaluation of system security measures",
+      "UI testing",
+      "Software installation",
+      "Database backup"
+    ],
+    "correctAnswer": "Evaluation of system security measures",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is digital signature?",
+    "options": [
+      "Backup process",
+      "File compression",
+      "Password reset",
+      "Cryptographic method verifying authenticity"
+    ],
+    "correctAnswer": "Cryptographic method verifying authenticity",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is network sniffing?",
+    "options": [
+      "Intercepting network traffic data",
+      "Updating firewall",
+      "Encrypting messages",
+      "Blocking ports"
+    ],
+    "correctAnswer": "Intercepting network traffic data",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is Trojan horse malware?",
+    "options": [
+      "Backup file",
+      "Malware disguised as legitimate software",
+      "System patch",
+      "Antivirus update"
+    ],
+    "correctAnswer": "Malware disguised as legitimate software",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is rootkit?",
+    "options": [
+      "Malware that hides deep in operating system",
+      "Firewall tool",
+      "Monitoring software",
+      "Security patch"
+    ],
+    "correctAnswer": "Malware that hides deep in operating system",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is privilege escalation?",
+    "options": [
+      "User logout",
+      "Password encryption",
+      "Gaining higher access rights illegally",
+      "Data backup"
+    ],
+    "correctAnswer": "Gaining higher access rights illegally",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is cybersecurity policy?",
+    "options": [
+      "Programming rules",
+      "UI standards",
+      "Guidelines for protecting systems and data",
+      "Database schema"
+    ],
+    "correctAnswer": "Guidelines for protecting systems and data",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is incident response?",
+    "options": [
+      "File editing",
+      "System shutdown",
+      "Server installation",
+      "Process of handling security breaches"
+    ],
+    "correctAnswer": "Process of handling security breaches",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is backup security?",
+    "options": [
+      "Removing encryption",
+      "Deleting backups",
+      "Protecting stored backup data",
+      "Ignoring logs"
+    ],
+    "correctAnswer": "Protecting stored backup data",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is secure coding?",
+    "options": [
+      "Fast coding",
+      "Minimal coding",
+      "Random coding",
+      "Writing code to prevent vulnerabilities"
+    ],
+    "correctAnswer": "Writing code to prevent vulnerabilities",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is phishing website?",
+    "options": [
+      "Official portal",
+      "Cloud dashboard",
+      "Fake website designed to steal credentials",
+      "Search engine"
+    ],
+    "correctAnswer": "Fake website designed to steal credentials",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is data integrity?",
+    "options": [
+      "Network routing",
+      "Ensuring data is accurate and unchanged",
+      "File compression",
+      "Data deletion"
+    ],
+    "correctAnswer": "Ensuring data is accurate and unchanged",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is confidentiality?",
+    "options": [
+      "Public sharing",
+      "Keeping data accessible only to authorized users",
+      "Open access",
+      "File duplication"
+    ],
+    "correctAnswer": "Keeping data accessible only to authorized users",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is availability in security?",
+    "options": [
+      "Stopping services",
+      "Deleting servers",
+      "Ensuring systems remain accessible",
+      "Blocking users"
+    ],
+    "correctAnswer": "Ensuring systems remain accessible",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is risk assessment?",
+    "options": [
+      "Coding applications",
+      "Identifying and evaluating security risks",
+      "Deploying servers",
+      "Testing UI"
+    ],
+    "correctAnswer": "Identifying and evaluating security risks",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is security awareness training?",
+    "options": [
+      "Database tuning",
+      "Network routing",
+      "Software installation",
+      "Educating users about cyber threats"
+    ],
+    "correctAnswer": "Educating users about cyber threats",
+    "difficulty": "easy",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is phishing simulation?",
+    "options": [
+      "Backup test",
+      "Server reboot",
+      "Testing users with fake phishing attempts",
+      "Real attack"
+    ],
+    "correctAnswer": "Testing users with fake phishing attempts",
+    "difficulty": "medium",
+    "topic": "Cybersecurity"
+  },
+  {
+    "question": "What is cyber attack?",
+    "options": [
+      "Software update",
+      "Attempt to damage or gain unauthorized access to systems",
+      "Data backup",
+      "System monitoring"
+    ],
+    "correctAnswer": "Attempt to damage or gain unauthorized access to systems",
+    "difficulty": "hard",
+    "topic": "Cybersecurity"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the primary purpose of an HR interview?",
+    "options": [
+      "To evaluate personality and cultural fit",
+      "To test coding skills",
+      "To assign job roles immediately",
+      "To conduct technical training"
+    ],
+    "correctAnswer": "To evaluate personality and cultural fit",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you answer 'Tell me about yourself'?",
+    "options": [
+      "Talk only about personal life",
+      "Stay silent",
+      "Recite your resume word-for-word",
+      "Give a brief professional summary"
+    ],
+    "correctAnswer": "Give a brief professional summary",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "When asked about strengths, you should?",
+    "options": [
+      "Say you have none",
+      "Highlight relevant professional strengths",
+      "Exaggerate unrealistically",
+      "Avoid answering"
+    ],
+    "correctAnswer": "Highlight relevant professional strengths",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you discuss weaknesses?",
+    "options": [
+      "Claim perfection",
+      "Refuse to answer",
+      "Blame others",
+      "Mention a real weakness with improvement steps"
+    ],
+    "correctAnswer": "Mention a real weakness with improvement steps",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why do employers ask 'Why should we hire you?'?",
+    "options": [
+      "To test memory",
+      "To understand your value to the company",
+      "To reject candidates",
+      "To check salary expectations"
+    ],
+    "correctAnswer": "To understand your value to the company",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Best way to explain employment gaps?",
+    "options": [
+      "Give false information",
+      "Avoid explanation",
+      "Blame companies",
+      "Be honest and positive"
+    ],
+    "correctAnswer": "Be honest and positive",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What does professionalism mean?",
+    "options": [
+      "Working extra hours only",
+      "Maintaining respectful and responsible behavior",
+      "Working alone always",
+      "Avoiding communication"
+    ],
+    "correctAnswer": "Maintaining respectful and responsible behavior",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "When discussing past conflicts at work, you should?",
+    "options": [
+      "Criticize coworkers",
+      "Focus on resolution and learning",
+      "Avoid answering",
+      "Show anger"
+    ],
+    "correctAnswer": "Focus on resolution and learning",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why do interviewers ask about career goals?",
+    "options": [
+      "To see long-term alignment",
+      "To compare hobbies",
+      "To judge salary needs",
+      "To test memory"
+    ],
+    "correctAnswer": "To see long-term alignment",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you answer salary expectation questions?",
+    "options": [
+      "Refuse discussion",
+      "Say any amount randomly",
+      "Demand maximum pay",
+      "Give realistic market-based range"
+    ],
+    "correctAnswer": "Give realistic market-based range",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is a good way to show enthusiasm?",
+    "options": [
+      "Research and talk about the company",
+      "Ignore questions",
+      "Interrupt interviewer",
+      "Talk loudly"
+    ],
+    "correctAnswer": "Research and talk about the company",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you handle a question you don't know?",
+    "options": [
+      "Stay silent",
+      "Guess randomly",
+      "Admit honestly and explain learning approach",
+      "Change topic"
+    ],
+    "correctAnswer": "Admit honestly and explain learning approach",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What do HR interviewers mainly assess?",
+    "options": [
+      "Attitude and communication skills",
+      "Math formulas",
+      "Typing speed",
+      "Programming syntax"
+    ],
+    "correctAnswer": "Attitude and communication skills",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you dress for an HR interview?",
+    "options": [
+      "Sportswear",
+      "Casually",
+      "Professionally and neatly",
+      "Flashy outfits"
+    ],
+    "correctAnswer": "Professionally and neatly",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is teamwork?",
+    "options": [
+      "Working alone",
+      "Competing internally",
+      "Avoiding responsibility",
+      "Collaborating effectively with others"
+    ],
+    "correctAnswer": "Collaborating effectively with others",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "When asked about leadership, you should?",
+    "options": [
+      "Give definitions only",
+      "Provide real examples",
+      "Avoid answering",
+      "Talk theoretically"
+    ],
+    "correctAnswer": "Provide real examples",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you respond to criticism questions?",
+    "options": [
+      "Ignore feedback",
+      "Reject criticism",
+      "Show openness to feedback",
+      "Blame manager"
+    ],
+    "correctAnswer": "Show openness to feedback",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why is honesty important in interviews?",
+    "options": [
+      "Increases salary",
+      "Avoids questions",
+      "Speeds interview",
+      "Builds trust with employer"
+    ],
+    "correctAnswer": "Builds trust with employer",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you describe achievements?",
+    "options": [
+      "Speak vaguely",
+      "Avoid details",
+      "Compare negatively",
+      "Use measurable results"
+    ],
+    "correctAnswer": "Use measurable results",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is a good closing question to ask HR?",
+    "options": [
+      "Ask about growth opportunities",
+      "Ask personal questions",
+      "Ask interviewer salary",
+      "Ask nothing"
+    ],
+    "correctAnswer": "Ask about growth opportunities",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What does adaptability mean?",
+    "options": [
+      "Ability to adjust to change",
+      "Working slower",
+      "Ignoring feedback",
+      "Avoiding change"
+    ],
+    "correctAnswer": "Ability to adjust to change",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you explain leaving previous job?",
+    "options": [
+      "Stay professional and positive",
+      "Complain emotionally",
+      "Avoid explanation",
+      "Criticize employer"
+    ],
+    "correctAnswer": "Stay professional and positive",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What quality do employers value most?",
+    "options": [
+      "Arrogance",
+      "Overconfidence",
+      "Silence",
+      "Positive attitude"
+    ],
+    "correctAnswer": "Positive attitude",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is work ethic?",
+    "options": [
+      "Doing minimal work",
+      "Commitment and responsibility toward work",
+      "Avoiding deadlines",
+      "Working only when supervised"
+    ],
+    "correctAnswer": "Commitment and responsibility toward work",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you prepare for HR interviews?",
+    "options": [
+      "Memorize unrelated facts",
+      "Skip preparation",
+      "Guess answers",
+      "Research company and role"
+    ],
+    "correctAnswer": "Research company and role",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is conflict management?",
+    "options": [
+      "Avoiding coworkers",
+      "Resolving disagreements constructively",
+      "Arguing aggressively",
+      "Ignoring issues"
+    ],
+    "correctAnswer": "Resolving disagreements constructively",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What does accountability mean?",
+    "options": [
+      "Blaming others",
+      "Ignoring mistakes",
+      "Taking responsibility for actions",
+      "Avoiding tasks"
+    ],
+    "correctAnswer": "Taking responsibility for actions",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why do employers ask behavioral questions?",
+    "options": [
+      "To understand past behavior",
+      "To reduce interview time",
+      "To confuse candidates",
+      "To test math"
+    ],
+    "correctAnswer": "To understand past behavior",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you answer situational questions?",
+    "options": [
+      "Avoid detail",
+      "Change topic",
+      "Give one-word answers",
+      "Use real-life examples"
+    ],
+    "correctAnswer": "Use real-life examples",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is a professional goal?",
+    "options": [
+      "Career-related achievement objective",
+      "Vacation plan",
+      "Personal hobby",
+      "Daily routine"
+    ],
+    "correctAnswer": "Career-related achievement objective",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you react if interrupted?",
+    "options": [
+      "Stay calm and listen",
+      "Speak louder",
+      "Argue",
+      "Stop responding"
+    ],
+    "correctAnswer": "Stay calm and listen",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is emotional intelligence?",
+    "options": [
+      "Speaking less",
+      "Ignoring emotions",
+      "Avoiding people",
+      "Understanding and managing emotions"
+    ],
+    "correctAnswer": "Understanding and managing emotions",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What does punctuality show?",
+    "options": [
+      "Respect and discipline",
+      "Leadership",
+      "Confidence only",
+      "Creativity"
+    ],
+    "correctAnswer": "Respect and discipline",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you talk about failures?",
+    "options": [
+      "Explain lessons learned",
+      "Blame team",
+      "Avoid answering",
+      "Hide failures"
+    ],
+    "correctAnswer": "Explain lessons learned",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is company culture?",
+    "options": [
+      "Office building",
+      "Shared values and work environment",
+      "Company profits",
+      "Job titles"
+    ],
+    "correctAnswer": "Shared values and work environment",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why is communication important at work?",
+    "options": [
+      "Avoids meetings",
+      "Ensures collaboration and clarity",
+      "Improves salary",
+      "Reduces workload"
+    ],
+    "correctAnswer": "Ensures collaboration and clarity",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What should you do before answering a tough question?",
+    "options": [
+      "Pause and think",
+      "Answer immediately without thinking",
+      "Change topic",
+      "Ignore question"
+    ],
+    "correctAnswer": "Pause and think",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is motivation?",
+    "options": [
+      "Fear",
+      "Competition only",
+      "Inner drive to achieve goals",
+      "External pressure"
+    ],
+    "correctAnswer": "Inner drive to achieve goals",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What does flexibility mean in workplace?",
+    "options": [
+      "Willingness to adapt roles or tasks",
+      "Ignoring rules",
+      "Working fewer hours",
+      "Avoiding change"
+    ],
+    "correctAnswer": "Willingness to adapt roles or tasks",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why are interpersonal skills important?",
+    "options": [
+      "Increase workload",
+      "Reduce teamwork",
+      "Avoid interaction",
+      "Improve workplace relationships"
+    ],
+    "correctAnswer": "Improve workplace relationships",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you respond to 'Where do you see yourself in 5 years?'",
+    "options": [
+      "Show growth aligned with company",
+      "Focus only on salary",
+      "Say unsure",
+      "Avoid answer"
+    ],
+    "correctAnswer": "Show growth aligned with company",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What does professionalism include?",
+    "options": [
+      "Strict silence",
+      "Working alone",
+      "Avoiding feedback",
+      "Respect, responsibility, and integrity"
+    ],
+    "correctAnswer": "Respect, responsibility, and integrity",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you handle stress questions?",
+    "options": [
+      "Say you panic",
+      "Avoid answering",
+      "Blame workload",
+      "Explain healthy coping strategies"
+    ],
+    "correctAnswer": "Explain healthy coping strategies",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why do HR ask about hobbies?",
+    "options": [
+      "Check salary",
+      "Understand personality traits",
+      "Test technical skills",
+      "Reject candidates"
+    ],
+    "correctAnswer": "Understand personality traits",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What is self-awareness?",
+    "options": [
+      "Memorizing answers",
+      "Comparing others",
+      "Understanding your strengths and weaknesses",
+      "Ignoring feedback"
+    ],
+    "correctAnswer": "Understanding your strengths and weaknesses",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What makes a strong team player?",
+    "options": [
+      "Cooperation and communication",
+      "Working alone",
+      "Avoiding responsibility",
+      "Dominating others"
+    ],
+    "correctAnswer": "Cooperation and communication",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "How should you end an interview?",
+    "options": [
+      "Leave silently",
+      "Ask for decision immediately",
+      "Thank interviewer professionally",
+      "Criticize process"
+    ],
+    "correctAnswer": "Thank interviewer professionally",
+    "difficulty": "easy",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What does initiative mean?",
+    "options": [
+      "Delegating everything",
+      "Waiting for instructions",
+      "Avoiding tasks",
+      "Taking action without being told"
+    ],
+    "correctAnswer": "Taking action without being told",
+    "difficulty": "hard",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "Why is confidence important?",
+    "options": [
+      "Guarantees success",
+      "Replaces preparation",
+      "Shows belief in abilities",
+      "Avoids questions"
+    ],
+    "correctAnswer": "Shows belief in abilities",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  },
+  {
+    "question": "What should you avoid during HR interviews?",
+    "options": [
+      "Asking questions",
+      "Smiling",
+      "Negative comments about past employers",
+      "Listening"
+    ],
+    "correctAnswer": "Negative comments about past employers",
+    "difficulty": "medium",
+    "topic": "HR Interview"
+  }
+]

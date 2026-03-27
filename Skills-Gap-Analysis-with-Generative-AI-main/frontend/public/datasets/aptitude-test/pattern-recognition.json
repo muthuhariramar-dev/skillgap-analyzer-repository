@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What comes next in the sequence: 2, 4, 6, 8, ?",
+    "options": [
+      "11",
+      "9",
+      "12",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the pattern: A, C, E, G, ?",
+    "options": [
+      "I",
+      "K",
+      "J",
+      "H"
+    ],
+    "correctAnswer": "I",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What is the next number: 3, 9, 27, ?",
+    "options": [
+      "81",
+      "72",
+      "54",
+      "90"
+    ],
+    "correctAnswer": "81",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the missing number: 5, 10, 20, 40, ?",
+    "options": [
+      "70",
+      "100",
+      "60",
+      "80"
+    ],
+    "correctAnswer": "80",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Which number completes the pattern: 1, 1, 2, 3, 5, ?",
+    "options": [
+      "6",
+      "9",
+      "8",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: Z, X, V, T, ?",
+    "options": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "correctAnswer": "R",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the next number: 7, 14, 21, 28, ?",
+    "options": [
+      "35",
+      "30",
+      "36",
+      "32"
+    ],
+    "correctAnswer": "35",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the pattern: 1, 4, 9, 16, ?",
+    "options": [
+      "24",
+      "20",
+      "25",
+      "36"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: B, E, H, K, ?",
+    "options": [
+      "O",
+      "P",
+      "M",
+      "N"
+    ],
+    "correctAnswer": "N",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the missing term: 100, 90, 80, 70, ?",
+    "options": [
+      "65",
+      "55",
+      "75",
+      "60"
+    ],
+    "correctAnswer": "60",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 2, 6, 12, 20, ?",
+    "options": [
+      "28",
+      "32",
+      "30",
+      "26"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: A1, B2, C3, D4, ?",
+    "options": [
+      "E4",
+      "F5",
+      "E5",
+      "D5"
+    ],
+    "correctAnswer": "E5",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the next number: 4, 8, 16, 32, ?",
+    "options": [
+      "64",
+      "60",
+      "72",
+      "48"
+    ],
+    "correctAnswer": "64",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the pattern result: 11, 13, 17, 19, ?",
+    "options": [
+      "21",
+      "25",
+      "23",
+      "27"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: 5, 15, 45, ?",
+    "options": [
+      "90",
+      "150",
+      "135",
+      "120"
+    ],
+    "correctAnswer": "135",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next in sequence: J, F, B, ?",
+    "options": [
+      "W",
+      "X",
+      "Z",
+      "Y"
+    ],
+    "correctAnswer": "X",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the missing number: 6, 13, 20, 27, ?",
+    "options": [
+      "34",
+      "35",
+      "33",
+      "36"
+    ],
+    "correctAnswer": "34",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: 1, 3, 6, 10, ?",
+    "options": [
+      "16",
+      "15",
+      "14",
+      "18"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the next term: AA, BB, CC, ?",
+    "options": [
+      "DC",
+      "DD",
+      "EE",
+      "CD"
+    ],
+    "correctAnswer": "DD",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 81, 27, 9, 3, ?",
+    "options": [
+      "6",
+      "1",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the pattern: 2, 5, 10, 17, ?",
+    "options": [
+      "25",
+      "27",
+      "24",
+      "26"
+    ],
+    "correctAnswer": "26",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: Monday, Wednesday, Friday, ?",
+    "options": [
+      "Saturday",
+      "Sunday",
+      "Thursday",
+      "Tuesday"
+    ],
+    "correctAnswer": "Sunday",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 0, 1, 4, 9, 16, ?",
+    "options": [
+      "25",
+      "20",
+      "30",
+      "36"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the pattern: C, F, I, L, ?",
+    "options": [
+      "P",
+      "N",
+      "O",
+      "Q"
+    ],
+    "correctAnswer": "O",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the missing term: 3, 12, 48, ?",
+    "options": [
+      "192",
+      "256",
+      "144",
+      "96"
+    ],
+    "correctAnswer": "192",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: 1, 8, 27, 64, ?",
+    "options": [
+      "125",
+      "100",
+      "144",
+      "216"
+    ],
+    "correctAnswer": "125",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next letter: D, G, J, M, ?",
+    "options": [
+      "Q",
+      "P",
+      "O",
+      "R"
+    ],
+    "correctAnswer": "P",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the pattern: 14, 28, 56, 112, ?",
+    "options": [
+      "240",
+      "200",
+      "224",
+      "256"
+    ],
+    "correctAnswer": "224",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: 9, 18, 36, ?",
+    "options": [
+      "81",
+      "72",
+      "60",
+      "54"
+    ],
+    "correctAnswer": "72",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify next term: AB, BC, CD, ?",
+    "options": [
+      "CE",
+      "EF",
+      "DE",
+      "DF"
+    ],
+    "correctAnswer": "DE",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 121, 144, 169, ?",
+    "options": [
+      "200",
+      "196",
+      "180",
+      "210"
+    ],
+    "correctAnswer": "196",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the pattern: 3, 5, 9, 17, ?",
+    "options": [
+      "31",
+      "25",
+      "33",
+      "30"
+    ],
+    "correctAnswer": "33",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: X, V, T, R, ?",
+    "options": [
+      "Q",
+      "O",
+      "N",
+      "P"
+    ],
+    "correctAnswer": "P",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 2, 3, 5, 8, 13, ?",
+    "options": [
+      "24",
+      "18",
+      "21",
+      "20"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the pattern: 50, 45, 40, 35, ?",
+    "options": [
+      "30",
+      "28",
+      "25",
+      "32"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: A, D, G, J, ?",
+    "options": [
+      "O",
+      "L",
+      "N",
+      "M"
+    ],
+    "correctAnswer": "M",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 1, 2, 4, 7, 11, ?",
+    "options": [
+      "15",
+      "18",
+      "14",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the missing term: 8, 24, 72, ?",
+    "options": [
+      "240",
+      "144",
+      "180",
+      "216"
+    ],
+    "correctAnswer": "216",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: K, O, S, W, ?",
+    "options": [
+      "A",
+      "B",
+      "Y",
+      "Z"
+    ],
+    "correctAnswer": "A",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 6, 11, 21, 36, ?",
+    "options": [
+      "51",
+      "48",
+      "60",
+      "56"
+    ],
+    "correctAnswer": "56",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the pattern: 1, 4, 13, 40, ?",
+    "options": [
+      "110",
+      "100",
+      "121",
+      "130"
+    ],
+    "correctAnswer": "121",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: Q, T, W, Z, ?",
+    "options": [
+      "B",
+      "C",
+      "A",
+      "D"
+    ],
+    "correctAnswer": "C",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 2, 10, 30, 68, ?",
+    "options": [
+      "140",
+      "120",
+      "150",
+      "130"
+    ],
+    "correctAnswer": "130",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the pattern: 5, 6, 8, 11, 15, ?",
+    "options": [
+      "21",
+      "20",
+      "19",
+      "18"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: E, J, O, T, ?",
+    "options": [
+      "Y",
+      "Z",
+      "X",
+      "W"
+    ],
+    "correctAnswer": "Y",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 4, 9, 19, 39, ?",
+    "options": [
+      "70",
+      "81",
+      "79",
+      "85"
+    ],
+    "correctAnswer": "79",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Identify the pattern: 7, 21, 63, ?",
+    "options": [
+      "252",
+      "210",
+      "147",
+      "189"
+    ],
+    "correctAnswer": "189",
+    "difficulty": "easy",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "What comes next: L, I, F, C, ?",
+    "options": [
+      "A",
+      "X",
+      "Z",
+      "Y"
+    ],
+    "correctAnswer": "Z",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Next number: 10, 20, 40, 80, ?",
+    "options": [
+      "180",
+      "160",
+      "140",
+      "200"
+    ],
+    "correctAnswer": "160",
+    "difficulty": "medium",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "question": "Find the missing term: 2, 12, 36, 80, ?",
+    "options": [
+      "150",
+      "160",
+      "140",
+      "120"
+    ],
+    "correctAnswer": "150",
+    "difficulty": "hard",
+    "topic": "Pattern Recognition"
+  }
+]

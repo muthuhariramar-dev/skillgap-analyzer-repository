@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Home Tool Markup Language",
+      "Hyper Transfer Markup Language",
+      "HighText Machine Language",
+      "HyperText Markup Language"
+    ],
+    "correctAnswer": "HyperText Markup Language",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which language is used to style web pages?",
+    "options": [
+      "Python",
+      "HTML",
+      "CSS",
+      "SQL"
+    ],
+    "correctAnswer": "CSS",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which language adds interactivity to websites?",
+    "options": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "C++"
+    ],
+    "correctAnswer": "JavaScript",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What does CSS stand for?",
+    "options": [
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Syntax",
+      "Cascading Style Sheets"
+    ],
+    "correctAnswer": "Cascading Style Sheets",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which HTML tag is used for hyperlinks?",
+    "options": [
+      "<href>",
+      "<hyper>",
+      "<link>",
+      "<a>"
+    ],
+    "correctAnswer": "<a>",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is the purpose of JavaScript?",
+    "options": [
+      "To structure content",
+      "To create dynamic and interactive web pages",
+      "To manage servers",
+      "To store databases"
+    ],
+    "correctAnswer": "To create dynamic and interactive web pages",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which HTTP method is used to retrieve data?",
+    "options": [
+      "POST",
+      "DELETE",
+      "GET",
+      "PUT"
+    ],
+    "correctAnswer": "GET",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which HTTP status code means 'Not Found'?",
+    "options": [
+      "404",
+      "200",
+      "301",
+      "500"
+    ],
+    "correctAnswer": "404",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What does DOM stand for?",
+    "options": [
+      "Document Order Method",
+      "Document Object Model",
+      "Digital Ordinance Model",
+      "Data Object Model"
+    ],
+    "correctAnswer": "Document Object Model",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which CSS property changes text color?",
+    "options": [
+      "text-align",
+      "font-style",
+      "background",
+      "color"
+    ],
+    "correctAnswer": "color",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is responsive web design?",
+    "options": [
+      "Design adapting to different screen sizes",
+      "Desktop-only design",
+      "Print-only design",
+      "Fixed layout design"
+    ],
+    "correctAnswer": "Design adapting to different screen sizes",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which HTML tag is used to insert an image?",
+    "options": [
+      "<image>",
+      "<img>",
+      "<pic>",
+      "<src>"
+    ],
+    "correctAnswer": "<img>",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What does API stand for?",
+    "options": [
+      "Application Process Integration",
+      "Automated Programming Interface",
+      "Advanced Program Interaction",
+      "Application Programming Interface"
+    ],
+    "correctAnswer": "Application Programming Interface",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which JavaScript keyword declares a variable?",
+    "options": [
+      "varname",
+      "int",
+      "let",
+      "define"
+    ],
+    "correctAnswer": "let",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is a frontend framework?",
+    "options": [
+      "Database engine",
+      "Compiler",
+      "Tool for building user interfaces",
+      "Server OS"
+    ],
+    "correctAnswer": "Tool for building user interfaces",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which framework is commonly used for frontend development?",
+    "options": [
+      "MySQL",
+      "React",
+      "Docker",
+      "Linux"
+    ],
+    "correctAnswer": "React",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is backend development?",
+    "options": [
+      "Designing layouts",
+      "Server-side logic and database handling",
+      "Creating animations",
+      "Styling pages"
+    ],
+    "correctAnswer": "Server-side logic and database handling",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which language is commonly used for backend?",
+    "options": [
+      "Photoshop",
+      "CSS",
+      "HTML",
+      "Node.js"
+    ],
+    "correctAnswer": "Node.js",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is JSON used for?",
+    "options": [
+      "Image editing",
+      "Styling pages",
+      "Data exchange between client and server",
+      "Compiling code"
+    ],
+    "correctAnswer": "Data exchange between client and server",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which CSS property controls element spacing outside borders?",
+    "options": [
+      "padding",
+      "margin",
+      "spacing",
+      "border"
+    ],
+    "correctAnswer": "margin",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which CSS property controls space inside borders?",
+    "options": [
+      "outline",
+      "margin",
+      "padding",
+      "gap"
+    ],
+    "correctAnswer": "padding",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is Git used for?",
+    "options": [
+      "Version control",
+      "UI design",
+      "Web hosting",
+      "Database storage"
+    ],
+    "correctAnswer": "Version control",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is a cookie in web development?",
+    "options": [
+      "Image file",
+      "CSS property",
+      "Small data stored in browser",
+      "Server program"
+    ],
+    "correctAnswer": "Small data stored in browser",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is session management?",
+    "options": [
+      "Encrypting images",
+      "Tracking user activity across requests",
+      "Compiling code",
+      "Styling UI"
+    ],
+    "correctAnswer": "Tracking user activity across requests",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which HTML tag creates a form?",
+    "options": [
+      "<form>",
+      "<input>",
+      "<section>",
+      "<table>"
+    ],
+    "correctAnswer": "<form>",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is AJAX?",
+    "options": [
+      "HTML layout",
+      "Technique for asynchronous data loading",
+      "CSS animation",
+      "Database query"
+    ],
+    "correctAnswer": "Technique for asynchronous data loading",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which HTTP method sends data to server?",
+    "options": [
+      "FETCH",
+      "POST",
+      "READ",
+      "GET"
+    ],
+    "correctAnswer": "POST",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is SEO?",
+    "options": [
+      "Editing images",
+      "Securing servers",
+      "Database indexing",
+      "Optimizing websites for search engines"
+    ],
+    "correctAnswer": "Optimizing websites for search engines",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What does CDN stand for?",
+    "options": [
+      "Code Deployment Network",
+      "Central Data Node",
+      "Content Delivery Network",
+      "Content Design Node"
+    ],
+    "correctAnswer": "Content Delivery Network",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is cross-browser compatibility?",
+    "options": [
+      "Same OS support",
+      "Website works across different browsers",
+      "Single browser optimization",
+      "Mobile-only support"
+    ],
+    "correctAnswer": "Website works across different browsers",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which HTML element defines navigation links?",
+    "options": [
+      "<header>",
+      "<menu>",
+      "<nav>",
+      "<links>"
+    ],
+    "correctAnswer": "<nav>",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is Flexbox used for?",
+    "options": [
+      "Image editing",
+      "Database storage",
+      "JavaScript execution",
+      "Layout alignment and spacing"
+    ],
+    "correctAnswer": "Layout alignment and spacing",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is Grid in CSS?",
+    "options": [
+      "Animation tool",
+      "Font property",
+      "Two-dimensional layout system",
+      "Server framework"
+    ],
+    "correctAnswer": "Two-dimensional layout system",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which protocol secures web communication?",
+    "options": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "HTTPS"
+    ],
+    "correctAnswer": "HTTPS",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is a REST API?",
+    "options": [
+      "Frontend library",
+      "Database schema",
+      "API following REST architectural principles",
+      "Random server tool"
+    ],
+    "correctAnswer": "API following REST architectural principles",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which status code means success?",
+    "options": [
+      "200",
+      "500",
+      "301",
+      "404"
+    ],
+    "correctAnswer": "200",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is a SPA (Single Page Application)?",
+    "options": [
+      "Server-only app",
+      "Static website",
+      "Database tool",
+      "App loading content dynamically without page reload"
+    ],
+    "correctAnswer": "App loading content dynamically without page reload",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is Node.js?",
+    "options": [
+      "Browser engine",
+      "CSS framework",
+      "Database",
+      "JavaScript runtime for server-side development"
+    ],
+    "correctAnswer": "JavaScript runtime for server-side development",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which tag defines a table row?",
+    "options": [
+      "<table-row>",
+      "<td>",
+      "<th>",
+      "<tr>"
+    ],
+    "correctAnswer": "<tr>",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which tag defines table data?",
+    "options": [
+      "<data>",
+      "<th>",
+      "<tr>",
+      "<td>"
+    ],
+    "correctAnswer": "<td>",
+    "difficulty": "medium",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is middleware?",
+    "options": [
+      "UI component",
+      "CSS library",
+      "Software handling requests between client and server",
+      "Database type"
+    ],
+    "correctAnswer": "Software handling requests between client and server",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which tool manages frontend packages?",
+    "options": [
+      "npm",
+      "MySQL",
+      "Photoshop",
+      "Apache"
+    ],
+    "correctAnswer": "npm",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is local storage?",
+    "options": [
+      "Database engine",
+      "Cloud hosting",
+      "Browser storage for persistent data",
+      "Server memory"
+    ],
+    "correctAnswer": "Browser storage for persistent data",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which JavaScript function runs after page loads?",
+    "options": [
+      "onserver",
+      "DOMContentLoaded event",
+      "onstyle",
+      "oncss"
+    ],
+    "correctAnswer": "DOMContentLoaded event",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is MVC architecture?",
+    "options": [
+      "Memory Value Control",
+      "Multi Visual Component",
+      "Main View Code",
+      "Model-View-Controller design pattern"
+    ],
+    "correctAnswer": "Model-View-Controller design pattern",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which CSS property controls element position?",
+    "options": [
+      "position",
+      "display",
+      "float",
+      "align"
+    ],
+    "correctAnswer": "position",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is web accessibility?",
+    "options": [
+      "SEO ranking",
+      "Design usable by people with disabilities",
+      "Fast loading",
+      "Mobile-only design"
+    ],
+    "correctAnswer": "Design usable by people with disabilities",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "Which tag is used for headings?",
+    "options": [
+      "<p>",
+      "<head>",
+      "<title>",
+      "<h1> to <h6>"
+    ],
+    "correctAnswer": "<h1> to <h6>",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is lazy loading?",
+    "options": [
+      "Deleting data",
+      "Loading resources only when needed",
+      "Caching HTML",
+      "Loading everything at once"
+    ],
+    "correctAnswer": "Loading resources only when needed",
+    "difficulty": "easy",
+    "topic": "Web Development"
+  },
+  {
+    "question": "What is CORS?",
+    "options": [
+      "CSS layout rule",
+      "JavaScript framework",
+      "Database access rule",
+      "Security mechanism controlling cross-origin requests"
+    ],
+    "correctAnswer": "Security mechanism controlling cross-origin requests",
+    "difficulty": "hard",
+    "topic": "Web Development"
+  }
+]

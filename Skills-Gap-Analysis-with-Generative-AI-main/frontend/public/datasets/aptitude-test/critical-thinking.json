@@ -1,0 +1,602 @@
+[
+  {
+    "question": "A manager notices productivity dropped after a policy change. What is the BEST first step?",
+    "options": [
+      "Gather data to identify the actual cause",
+      "Blame employees",
+      "Ignore the issue",
+      "Immediately reverse the policy"
+    ],
+    "correctAnswer": "Gather data to identify the actual cause",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which action demonstrates critical thinking?",
+    "options": [
+      "Evaluating evidence before forming a conclusion",
+      "Following assumptions blindly",
+      "Making quick guesses",
+      "Accepting opinions without question"
+    ],
+    "correctAnswer": "Evaluating evidence before forming a conclusion",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "When analyzing an argument, what should you check first?",
+    "options": [
+      "The writing style",
+      "The validity of the evidence",
+      "The speaker\u2019s popularity",
+      "The length of the argument"
+    ],
+    "correctAnswer": "The validity of the evidence",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is confirmation bias?",
+    "options": [
+      "Favoring information that supports existing beliefs",
+      "Changing beliefs frequently",
+      "Using only scientific data",
+      "Ignoring all opinions"
+    ],
+    "correctAnswer": "Favoring information that supports existing beliefs",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "If two sources conflict, what should you do?",
+    "options": [
+      "Pick the simpler explanation",
+      "Choose the first source",
+      "Ignore both",
+      "Compare credibility and supporting evidence"
+    ],
+    "correctAnswer": "Compare credibility and supporting evidence",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is the purpose of asking 'Why?' repeatedly?",
+    "options": [
+      "To identify root causes",
+      "To criticize others",
+      "To avoid responsibility",
+      "To delay decisions"
+    ],
+    "correctAnswer": "To identify root causes",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which is an example of logical reasoning?",
+    "options": [
+      "Following emotions only",
+      "Drawing conclusions based on verified facts",
+      "Copying others\u2019 opinions",
+      "Guessing outcomes randomly"
+    ],
+    "correctAnswer": "Drawing conclusions based on verified facts",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "A strong argument must include:",
+    "options": [
+      "Long explanations",
+      "Clear evidence and logical reasoning",
+      "Personal opinions only",
+      "Complex vocabulary"
+    ],
+    "correctAnswer": "Clear evidence and logical reasoning",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What does it mean to evaluate assumptions?",
+    "options": [
+      "Checking if underlying beliefs are valid",
+      "Repeating arguments",
+      "Accepting statements immediately",
+      "Ignoring background context"
+    ],
+    "correctAnswer": "Checking if underlying beliefs are valid",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which question promotes critical thinking?",
+    "options": [
+      "What evidence supports this claim?",
+      "Is this popular?",
+      "Does everyone agree?",
+      "Who said this first?"
+    ],
+    "correctAnswer": "What evidence supports this claim?",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is a logical fallacy?",
+    "options": [
+      "A data collection method",
+      "A strong argument",
+      "An error in reasoning",
+      "A scientific theory"
+    ],
+    "correctAnswer": "An error in reasoning",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "When solving complex problems, you should:",
+    "options": [
+      "Delay indefinitely",
+      "Guess quickly",
+      "Break them into smaller parts",
+      "Avoid analysis"
+    ],
+    "correctAnswer": "Break them into smaller parts",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which skill helps detect misinformation?",
+    "options": [
+      "Memorization",
+      "Source verification",
+      "Speed reading",
+      "Ignoring details"
+    ],
+    "correctAnswer": "Source verification",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is objective thinking?",
+    "options": [
+      "Avoiding decisions",
+      "Agreeing with friends",
+      "Following emotions",
+      "Considering facts without personal bias"
+    ],
+    "correctAnswer": "Considering facts without personal bias",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What should you do before making a major decision?",
+    "options": [
+      "Act immediately",
+      "Avoid responsibility",
+      "Analyze multiple alternatives",
+      "Follow intuition only"
+    ],
+    "correctAnswer": "Analyze multiple alternatives",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which behavior shows open-mindedness?",
+    "options": [
+      "Defending beliefs blindly",
+      "Considering opposing viewpoints",
+      "Rejecting disagreement",
+      "Ignoring feedback"
+    ],
+    "correctAnswer": "Considering opposing viewpoints",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is inductive reasoning?",
+    "options": [
+      "Forming general conclusions from specific observations",
+      "Ignoring patterns",
+      "Rejecting evidence",
+      "Using emotions"
+    ],
+    "correctAnswer": "Forming general conclusions from specific observations",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is deductive reasoning?",
+    "options": [
+      "Guessing randomly",
+      "Avoiding logic",
+      "Applying general rules to specific cases",
+      "Using opinions only"
+    ],
+    "correctAnswer": "Applying general rules to specific cases",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Why is evidence important?",
+    "options": [
+      "It makes arguments longer",
+      "It impresses people",
+      "It avoids discussion",
+      "It supports claims objectively"
+    ],
+    "correctAnswer": "It supports claims objectively",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "A conclusion should be:",
+    "options": [
+      "Supported by analysis and facts",
+      "Emotion-driven",
+      "Randomly chosen",
+      "Based on assumptions only"
+    ],
+    "correctAnswer": "Supported by analysis and facts",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What does analyzing context mean?",
+    "options": [
+      "Understanding surrounding circumstances",
+      "Making quick judgments",
+      "Ignoring background details",
+      "Focusing only on outcomes"
+    ],
+    "correctAnswer": "Understanding surrounding circumstances",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which action reduces bias?",
+    "options": [
+      "Seeking diverse perspectives",
+      "Avoiding disagreement",
+      "Ignoring criticism",
+      "Trusting instincts only"
+    ],
+    "correctAnswer": "Seeking diverse perspectives",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is a reliable source?",
+    "options": [
+      "Rumors",
+      "Anonymous opinions",
+      "Unverified blogs",
+      "One backed by evidence and credibility"
+    ],
+    "correctAnswer": "One backed by evidence and credibility",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Critical thinkers usually:",
+    "options": [
+      "Make assumptions",
+      "Ask clarifying questions",
+      "Avoid discussions",
+      "Accept everything"
+    ],
+    "correctAnswer": "Ask clarifying questions",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is the main goal of critical thinking?",
+    "options": [
+      "Winning arguments",
+      "Impressing others",
+      "Making well-reasoned decisions",
+      "Avoiding responsibility"
+    ],
+    "correctAnswer": "Making well-reasoned decisions",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "If data contradicts your belief, you should:",
+    "options": [
+      "Ignore the data",
+      "Reevaluate your belief",
+      "Defend belief strongly",
+      "Change topic"
+    ],
+    "correctAnswer": "Reevaluate your belief",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which step comes first in problem evaluation?",
+    "options": [
+      "Assigning blame",
+      "Implementing changes",
+      "Choosing a solution",
+      "Clearly defining the problem"
+    ],
+    "correctAnswer": "Clearly defining the problem",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What does analyzing cause and effect involve?",
+    "options": [
+      "Avoiding data",
+      "Guessing outcomes",
+      "Ignoring patterns",
+      "Understanding relationships between actions and outcomes"
+    ],
+    "correctAnswer": "Understanding relationships between actions and outcomes",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "A weak argument usually lacks:",
+    "options": [
+      "Length",
+      "Confidence",
+      "Supporting evidence",
+      "Complex wording"
+    ],
+    "correctAnswer": "Supporting evidence",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Why compare multiple solutions?",
+    "options": [
+      "To identify the most effective option",
+      "To confuse teams",
+      "To waste time",
+      "To delay action"
+    ],
+    "correctAnswer": "To identify the most effective option",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is reflective thinking?",
+    "options": [
+      "Repeating mistakes",
+      "Reviewing decisions to improve future outcomes",
+      "Avoiding feedback",
+      "Ignoring past actions"
+    ],
+    "correctAnswer": "Reviewing decisions to improve future outcomes",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which question checks reasoning quality?",
+    "options": [
+      "Is it short?",
+      "Is it popular?",
+      "Is it easy?",
+      "Does the conclusion logically follow?"
+    ],
+    "correctAnswer": "Does the conclusion logically follow?",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is bias in decision-making?",
+    "options": [
+      "Scientific reasoning",
+      "Fact-based judgment",
+      "Logical analysis",
+      "Preference that affects objectivity"
+    ],
+    "correctAnswer": "Preference that affects objectivity",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which method improves understanding?",
+    "options": [
+      "Avoiding complexity",
+      "Ignoring details",
+      "Examining evidence from multiple angles",
+      "Accepting one viewpoint"
+    ],
+    "correctAnswer": "Examining evidence from multiple angles",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is a hypothesis?",
+    "options": [
+      "A testable explanation",
+      "A random guess",
+      "A proven law",
+      "A final conclusion"
+    ],
+    "correctAnswer": "A testable explanation",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which thinker questions assumptions?",
+    "options": [
+      "A critical thinker",
+      "A follower",
+      "A memorizer",
+      "A passive learner"
+    ],
+    "correctAnswer": "A critical thinker",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Why analyze consequences?",
+    "options": [
+      "To predict outcomes of decisions",
+      "To delay work",
+      "To criticize others",
+      "To avoid decisions"
+    ],
+    "correctAnswer": "To predict outcomes of decisions",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What helps avoid emotional reasoning?",
+    "options": [
+      "Fact-based evaluation",
+      "Impulse decisions",
+      "Personal opinions",
+      "Peer pressure"
+    ],
+    "correctAnswer": "Fact-based evaluation",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "A balanced decision considers:",
+    "options": [
+      "Only benefits",
+      "Only risks",
+      "Only opinions",
+      "Pros and cons"
+    ],
+    "correctAnswer": "Pros and cons",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is reasoning by analogy?",
+    "options": [
+      "Comparing similarities to explain ideas",
+      "Rejecting logic",
+      "Using emotion only",
+      "Ignoring comparisons"
+    ],
+    "correctAnswer": "Comparing similarities to explain ideas",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which practice strengthens critical thinking?",
+    "options": [
+      "Following trends",
+      "Challenging assumptions",
+      "Avoiding questions",
+      "Memorizing answers"
+    ],
+    "correctAnswer": "Challenging assumptions",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Why question statistics?",
+    "options": [
+      "They may be misleading without context",
+      "Numbers are always wrong",
+      "Statistics are useless",
+      "Data is irrelevant"
+    ],
+    "correctAnswer": "They may be misleading without context",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which indicates strong analysis?",
+    "options": [
+      "Evidence-based conclusions",
+      "Quick judgments",
+      "Opinion-based claims",
+      "Group agreement"
+    ],
+    "correctAnswer": "Evidence-based conclusions",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What does synthesizing information mean?",
+    "options": [
+      "Memorizing details",
+      "Combining ideas to form understanding",
+      "Ignoring data",
+      "Repeating facts"
+    ],
+    "correctAnswer": "Combining ideas to form understanding",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is a counterargument?",
+    "options": [
+      "A summary",
+      "An opposing viewpoint to an argument",
+      "A conclusion",
+      "Supporting evidence"
+    ],
+    "correctAnswer": "An opposing viewpoint to an argument",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Critical thinking requires:",
+    "options": [
+      "Agreement",
+      "Curiosity and skepticism",
+      "Speed only",
+      "Blind trust"
+    ],
+    "correctAnswer": "Curiosity and skepticism",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "What is reasoning error detection?",
+    "options": [
+      "Accepting all claims",
+      "Identifying flaws in arguments",
+      "Ignoring logic",
+      "Avoiding debate"
+    ],
+    "correctAnswer": "Identifying flaws in arguments",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Which step ensures better decisions?",
+    "options": [
+      "Reviewing outcomes and learning",
+      "Ignoring results",
+      "Avoiding reflection",
+      "Repeating mistakes"
+    ],
+    "correctAnswer": "Reviewing outcomes and learning",
+    "difficulty": "medium",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "Why is questioning important?",
+    "options": [
+      "It wastes time",
+      "It avoids action",
+      "It creates conflict",
+      "It deepens understanding and reveals truth"
+    ],
+    "correctAnswer": "It deepens understanding and reveals truth",
+    "difficulty": "hard",
+    "topic": "Critical Thinking"
+  },
+  {
+    "question": "A critical thinker ultimately aims to:",
+    "options": [
+      "Avoid responsibility",
+      "Agree with everyone",
+      "Reach logical and justified conclusions",
+      "Win debates"
+    ],
+    "correctAnswer": "Reach logical and justified conclusions",
+    "difficulty": "easy",
+    "topic": "Critical Thinking"
+  }
+]

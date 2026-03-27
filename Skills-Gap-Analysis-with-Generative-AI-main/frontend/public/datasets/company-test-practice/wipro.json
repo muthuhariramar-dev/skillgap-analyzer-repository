@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the amortized time complexity of inserting an element into a dynamic array?",
+    "options": [
+      "O(log n)",
+      "O(n log n)",
+      "O(1)",
+      "O(n)"
+    ],
+    "correctAnswer": "O(1)",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which data structure is best suited for implementing an LRU cache efficiently?",
+    "options": [
+      "Stack",
+      "Binary Tree",
+      "Queue only",
+      "Hash Map with Doubly Linked List"
+    ],
+    "correctAnswer": "Hash Map with Doubly Linked List",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What happens during context switching in an operating system?",
+    "options": [
+      "Program compilation starts",
+      "CPU shuts down",
+      "CPU state of one process is saved and another is loaded",
+      "Memory is deleted"
+    ],
+    "correctAnswer": "CPU state of one process is saved and another is loaded",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which scheduling algorithm may cause starvation?",
+    "options": [
+      "Round Robin",
+      "FCFS",
+      "Priority Scheduling",
+      "Shortest Job First without priority"
+    ],
+    "correctAnswer": "Priority Scheduling",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is the worst-case time complexity of Quick Sort?",
+    "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "correctAnswer": "O(n^2)",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which normalization form removes transitive dependency?",
+    "options": [
+      "2NF",
+      "Third Normal Form (3NF)",
+      "1NF",
+      "BCNF only"
+    ],
+    "correctAnswer": "Third Normal Form (3NF)",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is a race condition?",
+    "options": [
+      "Memory leak",
+      "Compiler error",
+      "Database lock",
+      "When multiple threads access shared data causing unpredictable results"
+    ],
+    "correctAnswer": "When multiple threads access shared data causing unpredictable results",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which OS mechanism prevents deadlock?",
+    "options": [
+      "Resource ordering",
+      "Infinite looping",
+      "Priority inversion",
+      "Context switching"
+    ],
+    "correctAnswer": "Resource ordering",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What does CAP theorem state?",
+    "options": [
+      "Servers must replicate data",
+      "Caching improves performance",
+      "Cloud must be distributed",
+      "Consistency, Availability, and Partition tolerance cannot all be guaranteed simultaneously"
+    ],
+    "correctAnswer": "Consistency, Availability, and Partition tolerance cannot all be guaranteed simultaneously",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which HTTP method is idempotent?",
+    "options": [
+      "PUT",
+      "POST",
+      "CONNECT",
+      "PATCH"
+    ],
+    "correctAnswer": "PUT",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is the purpose of a semaphore?",
+    "options": [
+      "Managing UI threads",
+      "Encrypting data",
+      "Controlling access to shared resources",
+      "Allocating disk memory"
+    ],
+    "correctAnswer": "Controlling access to shared resources",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which algorithm is used in TCP congestion control?",
+    "options": [
+      "Additive Increase Multiplicative Decrease",
+      "Greedy Scheduling",
+      "Depth First Search",
+      "Binary Search"
+    ],
+    "correctAnswer": "Additive Increase Multiplicative Decrease",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is a memory leak?",
+    "options": [
+      "Allocated memory not released after use",
+      "Slow network",
+      "Disk fragmentation",
+      "Low CPU usage"
+    ],
+    "correctAnswer": "Allocated memory not released after use",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which tree guarantees balanced height using rotations and coloring?",
+    "options": [
+      "B-Tree",
+      "Red-Black Tree",
+      "Trie",
+      "Binary Heap"
+    ],
+    "correctAnswer": "Red-Black Tree",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is lazy loading?",
+    "options": [
+      "Loading resources only when needed",
+      "Parallel execution",
+      "Deleting unused data",
+      "Loading everything at startup"
+    ],
+    "correctAnswer": "Loading resources only when needed",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which isolation level prevents dirty reads?",
+    "options": [
+      "Snapshot Disabled",
+      "Read Committed",
+      "No Lock",
+      "Read Uncommitted"
+    ],
+    "correctAnswer": "Read Committed",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is the purpose of indexing in databases?",
+    "options": [
+      "Encrypting rows",
+      "Speeding up data retrieval",
+      "Removing duplicates automatically",
+      "Reducing table size"
+    ],
+    "correctAnswer": "Speeding up data retrieval",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which design pattern ensures only one object instance exists?",
+    "options": [
+      "Observer",
+      "Decorator",
+      "Factory",
+      "Singleton"
+    ],
+    "correctAnswer": "Singleton",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which protocol is used for secure remote login?",
+    "options": [
+      "FTP",
+      "HTTP",
+      "SMTP",
+      "SSH"
+    ],
+    "correctAnswer": "SSH",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is time complexity of BFS traversal?",
+    "options": [
+      "O(V + E)",
+      "O(V log V)",
+      "O(E^2)",
+      "O(log V)"
+    ],
+    "correctAnswer": "O(V + E)",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which layer of OSI handles encryption?",
+    "options": [
+      "Session Layer",
+      "Transport Layer",
+      "Presentation Layer",
+      "Network Layer"
+    ],
+    "correctAnswer": "Presentation Layer",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is normalization primarily used for?",
+    "options": [
+      "Reducing redundancy",
+      "Improving UI",
+      "Increasing redundancy",
+      "Faster hardware access"
+    ],
+    "correctAnswer": "Reducing redundancy",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which data structure supports efficient prefix searching?",
+    "options": [
+      "Trie",
+      "Queue",
+      "Heap",
+      "Stack"
+    ],
+    "correctAnswer": "Trie",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is sharding in databases?",
+    "options": [
+      "Index compression",
+      "Encrypting storage",
+      "Backing up data",
+      "Splitting database across multiple machines"
+    ],
+    "correctAnswer": "Splitting database across multiple machines",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which algorithm detects cycles in a graph?",
+    "options": [
+      "Merge Sort",
+      "Heap Sort",
+      "Binary Search",
+      "DFS"
+    ],
+    "correctAnswer": "DFS",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is eventual consistency?",
+    "options": [
+      "Immediate synchronization",
+      "Data becomes consistent over time in distributed systems",
+      "Single server storage",
+      "No replication"
+    ],
+    "correctAnswer": "Data becomes consistent over time in distributed systems",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is virtual memory?",
+    "options": [
+      "GPU memory",
+      "Register storage",
+      "Cache memory",
+      "Using disk space as extension of RAM"
+    ],
+    "correctAnswer": "Using disk space as extension of RAM",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which garbage collection approach marks reachable objects?",
+    "options": [
+      "Mark and Sweep",
+      "FIFO cleanup",
+      "Binary Cleanup",
+      "Stack Allocation"
+    ],
+    "correctAnswer": "Mark and Sweep",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which protocol operates at Transport Layer?",
+    "options": [
+      "IP",
+      "HTTP",
+      "TCP",
+      "ARP"
+    ],
+    "correctAnswer": "TCP",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is a deadlock?",
+    "options": [
+      "Memory overflow",
+      "High CPU usage",
+      "Processes waiting indefinitely for resources",
+      "Network delay"
+    ],
+    "correctAnswer": "Processes waiting indefinitely for resources",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which hashing technique resolves collisions using linked lists?",
+    "options": [
+      "Linear Compilation",
+      "Direct Addressing",
+      "Separate Chaining",
+      "Binary Folding"
+    ],
+    "correctAnswer": "Separate Chaining",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What does CDN improve?",
+    "options": [
+      "Database indexing",
+      "Content delivery latency",
+      "CPU scheduling",
+      "Compiler optimization"
+    ],
+    "correctAnswer": "Content delivery latency",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which SQL join returns only matching rows?",
+    "options": [
+      "FULL JOIN",
+      "RIGHT JOIN",
+      "LEFT JOIN",
+      "INNER JOIN"
+    ],
+    "correctAnswer": "INNER JOIN",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is Big-O notation used for?",
+    "options": [
+      "Database normalization",
+      "Describing algorithm efficiency",
+      "Network routing",
+      "Memory allocation"
+    ],
+    "correctAnswer": "Describing algorithm efficiency",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which architecture separates frontend, backend, and database layers?",
+    "options": [
+      "Peer-to-peer",
+      "Monolithic architecture",
+      "Three-tier architecture",
+      "Single-layer"
+    ],
+    "correctAnswer": "Three-tier architecture",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which algorithm finds shortest path in weighted graphs?",
+    "options": [
+      "Dijkstra\u2019s Algorithm",
+      "Prim\u2019s",
+      "KMP",
+      "DFS"
+    ],
+    "correctAnswer": "Dijkstra\u2019s Algorithm",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is horizontal scaling?",
+    "options": [
+      "Adding more machines",
+      "Adding RAM only",
+      "Increasing CPU power",
+      "Optimizing code"
+    ],
+    "correctAnswer": "Adding more machines",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which concurrency issue occurs when thread execution order affects outcome?",
+    "options": [
+      "Dead code",
+      "Race condition",
+      "Lazy evaluation",
+      "Memory mapping"
+    ],
+    "correctAnswer": "Race condition",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is REST?",
+    "options": [
+      "Architectural style for web services",
+      "Programming language",
+      "Operating system",
+      "Database engine"
+    ],
+    "correctAnswer": "Architectural style for web services",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which HTTP status code means unauthorized?",
+    "options": [
+      "404",
+      "401",
+      "200",
+      "500"
+    ],
+    "correctAnswer": "401",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is containerization?",
+    "options": [
+      "Compiling programs",
+      "Encrypting software",
+      "Packaging applications with dependencies",
+      "Testing APIs"
+    ],
+    "correctAnswer": "Packaging applications with dependencies",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which algorithm is used for pattern matching?",
+    "options": [
+      "Quick Sort",
+      "Prim\u2019s",
+      "Bellman-Ford",
+      "KMP Algorithm"
+    ],
+    "correctAnswer": "KMP Algorithm",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is optimistic locking?",
+    "options": [
+      "Blocks all users",
+      "Disables transactions",
+      "Assumes conflicts are rare and checks before commit",
+      "Locks entire table"
+    ],
+    "correctAnswer": "Assumes conflicts are rare and checks before commit",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which NoSQL database type stores data as key-value pairs?",
+    "options": [
+      "PostgreSQL",
+      "Redis",
+      "SQLite",
+      "Oracle"
+    ],
+    "correctAnswer": "Redis",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is load balancing?",
+    "options": [
+      "Blocking traffic",
+      "Encrypting communication",
+      "Distributing requests across servers",
+      "Database replication"
+    ],
+    "correctAnswer": "Distributing requests across servers",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which principle reduces system coupling?",
+    "options": [
+      "Tight Binding",
+      "Static Linking",
+      "Hard Dependency",
+      "Loose Coupling"
+    ],
+    "correctAnswer": "Loose Coupling",
+    "difficulty": "hard",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is a webhook?",
+    "options": [
+      "Database trigger",
+      "Operating system interrupt",
+      "Event-driven HTTP callback",
+      "Compiler plugin"
+    ],
+    "correctAnswer": "Event-driven HTTP callback",
+    "difficulty": "medium",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which caching strategy removes least recently used items?",
+    "options": [
+      "Random Removal",
+      "LRU",
+      "FIFO Always",
+      "Stack Removal"
+    ],
+    "correctAnswer": "LRU",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "What is blue-green deployment?",
+    "options": [
+      "Offline testing",
+      "Switching between two identical production environments",
+      "Single release deployment",
+      "Manual upgrade"
+    ],
+    "correctAnswer": "Switching between two identical production environments",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  },
+  {
+    "question": "Which algorithm technique solves overlapping subproblems efficiently?",
+    "options": [
+      "Backtracking only",
+      "Linear search",
+      "Dynamic Programming",
+      "Greedy only"
+    ],
+    "correctAnswer": "Dynamic Programming",
+    "difficulty": "easy",
+    "topic": "Wipro"
+  }
+]

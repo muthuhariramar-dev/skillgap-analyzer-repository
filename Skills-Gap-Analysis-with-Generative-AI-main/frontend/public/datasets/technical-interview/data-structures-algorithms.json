@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the time complexity of binary search?",
+    "options": [
+      "O(1)",
+      "O(n log n)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "correctAnswer": "O(log n)",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure uses FIFO order?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": "Queue",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure uses LIFO order?",
+    "options": [
+      "Heap",
+      "Queue",
+      "Stack",
+      "Array"
+    ],
+    "correctAnswer": "Stack",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is the worst-case time complexity of Quick Sort?",
+    "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "correctAnswer": "O(n^2)",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which sorting algorithm is stable?",
+    "options": [
+      "Quick Sort",
+      "Selection Sort",
+      "Merge Sort",
+      "Heap Sort"
+    ],
+    "correctAnswer": "Merge Sort",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What data structure is best for implementing recursion?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Array",
+      "Graph"
+    ],
+    "correctAnswer": "Stack",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is the average time complexity of Hash Table search?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "correctAnswer": "O(1)",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which traversal visits root, left, then right?",
+    "options": [
+      "Inorder Traversal",
+      "Postorder Traversal",
+      "Preorder Traversal",
+      "Level Order"
+    ],
+    "correctAnswer": "Preorder Traversal",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which traversal gives sorted output in a BST?",
+    "options": [
+      "Preorder",
+      "Postorder",
+      "Inorder Traversal",
+      "Level Order"
+    ],
+    "correctAnswer": "Inorder Traversal",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is a heap?",
+    "options": [
+      "A complete binary tree satisfying heap property",
+      "A sorted array",
+      "A linked list",
+      "A graph"
+    ],
+    "correctAnswer": "A complete binary tree satisfying heap property",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm is used to find shortest path in weighted graphs?",
+    "options": [
+      "BFS",
+      "Dijkstra\u2019s Algorithm",
+      "DFS",
+      "Binary Search"
+    ],
+    "correctAnswer": "Dijkstra\u2019s Algorithm",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure is used in BFS?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Tree",
+      "Heap"
+    ],
+    "correctAnswer": "Queue",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure is used in DFS?",
+    "options": [
+      "Hash Map",
+      "Array",
+      "Queue",
+      "Stack"
+    ],
+    "correctAnswer": "Stack",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is the time complexity of accessing an array element?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(n log n)",
+      "O(log n)"
+    ],
+    "correctAnswer": "O(1)",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which structure allows dynamic memory allocation?",
+    "options": [
+      "Linked List",
+      "Array",
+      "Stack",
+      "Heap Sort"
+    ],
+    "correctAnswer": "Linked List",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is collision in hashing?",
+    "options": [
+      "Key deletion",
+      "Traversal issue",
+      "Two keys mapping to same index",
+      "Sorting error"
+    ],
+    "correctAnswer": "Two keys mapping to same index",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm detects cycles in graphs?",
+    "options": [
+      "DFS",
+      "Linear Search",
+      "Binary Search",
+      "Merge Sort"
+    ],
+    "correctAnswer": "DFS",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is the height of a balanced binary tree?",
+    "options": [
+      "O(n^2)",
+      "O(n)",
+      "O(1)",
+      "O(log n)"
+    ],
+    "correctAnswer": "O(log n)",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which sorting algorithm repeatedly selects minimum element?",
+    "options": [
+      "Selection Sort",
+      "Quick Sort",
+      "Merge Sort",
+      "Heap Sort"
+    ],
+    "correctAnswer": "Selection Sort",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is the time complexity of Merge Sort?",
+    "options": [
+      "O(n log n)",
+      "O(n^2)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "correctAnswer": "O(n log n)",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure supports priority operations efficiently?",
+    "options": [
+      "Linked List",
+      "Array",
+      "Heap",
+      "Stack"
+    ],
+    "correctAnswer": "Heap",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is a graph?",
+    "options": [
+      "Sorted array",
+      "Collection of vertices connected by edges",
+      "Hierarchical list",
+      "Linear structure"
+    ],
+    "correctAnswer": "Collection of vertices connected by edges",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm uses divide and conquer?",
+    "options": [
+      "Linear Search",
+      "Insertion Sort",
+      "Bubble Sort",
+      "Merge Sort"
+    ],
+    "correctAnswer": "Merge Sort",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is dynamic programming?",
+    "options": [
+      "Random guessing",
+      "Greedy selection only",
+      "Brute force search",
+      "Solving problems using overlapping subproblems"
+    ],
+    "correctAnswer": "Solving problems using overlapping subproblems",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm is best for minimum spanning tree?",
+    "options": [
+      "Binary Search",
+      "DFS",
+      "Kruskal\u2019s Algorithm",
+      "Bubble Sort"
+    ],
+    "correctAnswer": "Kruskal\u2019s Algorithm",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is adjacency matrix used for?",
+    "options": [
+      "Sorting",
+      "Hashing",
+      "Tree traversal",
+      "Graph representation"
+    ],
+    "correctAnswer": "Graph representation",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which structure allows fast insertion and deletion?",
+    "options": [
+      "Array",
+      "Stack",
+      "Linked List",
+      "Queue"
+    ],
+    "correctAnswer": "Linked List",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is recursion?",
+    "options": [
+      "Sorting process",
+      "Loop execution",
+      "Memory allocation",
+      "Function calling itself"
+    ],
+    "correctAnswer": "Function calling itself",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm works by comparing adjacent elements?",
+    "options": [
+      "Bubble Sort",
+      "Heap Sort",
+      "Merge Sort",
+      "Quick Sort"
+    ],
+    "correctAnswer": "Bubble Sort",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is amortized analysis?",
+    "options": [
+      "Random analysis",
+      "Average performance over operations",
+      "Worst case only",
+      "Best case only"
+    ],
+    "correctAnswer": "Average performance over operations",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which traversal uses queue internally?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Level Order Traversal",
+      "Postorder"
+    ],
+    "correctAnswer": "Level Order Traversal",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is the purpose of hashing?",
+    "options": [
+      "Traversal",
+      "Memory deletion",
+      "Fast data retrieval",
+      "Sorting"
+    ],
+    "correctAnswer": "Fast data retrieval",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure stores key-value pairs?",
+    "options": [
+      "Tree",
+      "Queue",
+      "Stack",
+      "Hash Map"
+    ],
+    "correctAnswer": "Hash Map",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is greedy algorithm?",
+    "options": [
+      "Random approach",
+      "Making locally optimal choices",
+      "Divide only",
+      "Backtracking only"
+    ],
+    "correctAnswer": "Making locally optimal choices",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm finds strongly connected components?",
+    "options": [
+      "Insertion Sort",
+      "Kosaraju\u2019s Algorithm",
+      "Binary Search",
+      "Bubble Sort"
+    ],
+    "correctAnswer": "Kosaraju\u2019s Algorithm",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is backtracking?",
+    "options": [
+      "Hashing technique",
+      "Traversal type",
+      "Sorting method",
+      "Trying solutions and undoing invalid ones"
+    ],
+    "correctAnswer": "Trying solutions and undoing invalid ones",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure represents hierarchical data?",
+    "options": [
+      "Array",
+      "Stack",
+      "Tree",
+      "Queue"
+    ],
+    "correctAnswer": "Tree",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is a binary tree?",
+    "options": [
+      "Linear list",
+      "Graph with cycles",
+      "Tree where each node has at most two children",
+      "Heap only"
+    ],
+    "correctAnswer": "Tree where each node has at most two children",
+    "difficulty": "easy",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which search algorithm works on sorted arrays?",
+    "options": [
+      "DFS",
+      "Linear Search",
+      "BFS",
+      "Binary Search"
+    ],
+    "correctAnswer": "Binary Search",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is time complexity of linear search?",
+    "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "correctAnswer": "O(n)",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is space complexity?",
+    "options": [
+      "CPU usage",
+      "Memory used by algorithm",
+      "Execution time",
+      "Input size"
+    ],
+    "correctAnswer": "Memory used by algorithm",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which structure supports undo operations?",
+    "options": [
+      "Heap",
+      "Stack",
+      "Graph",
+      "Queue"
+    ],
+    "correctAnswer": "Stack",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is topological sorting used for?",
+    "options": [
+      "Searching lists",
+      "Hashing",
+      "Ordering tasks in DAG",
+      "Sorting arrays"
+    ],
+    "correctAnswer": "Ordering tasks in DAG",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm detects shortest path in unweighted graph?",
+    "options": [
+      "BFS",
+      "DFS",
+      "Dijkstra",
+      "Merge Sort"
+    ],
+    "correctAnswer": "BFS",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is a balanced tree?",
+    "options": [
+      "Tree with equal nodes",
+      "Tree with minimal height difference",
+      "Sorted array",
+      "Graph"
+    ],
+    "correctAnswer": "Tree with minimal height difference",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which algorithm partitions array around pivot?",
+    "options": [
+      "Merge Sort",
+      "Insertion Sort",
+      "Bubble Sort",
+      "Quick Sort"
+    ],
+    "correctAnswer": "Quick Sort",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is memoization?",
+    "options": [
+      "Deleting memory",
+      "Caching results of subproblems",
+      "Sorting technique",
+      "Traversal method"
+    ],
+    "correctAnswer": "Caching results of subproblems",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which data structure allows circular traversal?",
+    "options": [
+      "Circular Linked List",
+      "Stack",
+      "Tree",
+      "Array"
+    ],
+    "correctAnswer": "Circular Linked List",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "What is Big-O notation?",
+    "options": [
+      "Data structure",
+      "Sorting method",
+      "Measure of algorithm efficiency",
+      "Programming language"
+    ],
+    "correctAnswer": "Measure of algorithm efficiency",
+    "difficulty": "medium",
+    "topic": "Data Structures & Algorithms"
+  },
+  {
+    "question": "Which structure is ideal for scheduling tasks?",
+    "options": [
+      "Stack",
+      "Linked List",
+      "Array",
+      "Priority Queue"
+    ],
+    "correctAnswer": "Priority Queue",
+    "difficulty": "hard",
+    "topic": "Data Structures & Algorithms"
+  }
+]

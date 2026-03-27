@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is DevOps?",
+    "options": [
+      "A programming language",
+      "A UI framework",
+      "A database system",
+      "A practice combining development and operations to improve software delivery"
+    ],
+    "correctAnswer": "A practice combining development and operations to improve software delivery",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Continuous Integration (CI)?",
+    "options": [
+      "Automatically integrating and testing code changes frequently",
+      "Manual deployment",
+      "Offline coding",
+      "Yearly software release"
+    ],
+    "correctAnswer": "Automatically integrating and testing code changes frequently",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Continuous Delivery?",
+    "options": [
+      "Automatically preparing code changes for release",
+      "Manual testing only",
+      "Stopping deployments",
+      "Code compression"
+    ],
+    "correctAnswer": "Automatically preparing code changes for release",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Continuous Deployment?",
+    "options": [
+      "Manual updates",
+      "Automatically releasing verified code to production",
+      "Local execution only",
+      "UI testing"
+    ],
+    "correctAnswer": "Automatically releasing verified code to production",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What problem does Docker solve?",
+    "options": [
+      "UI rendering",
+      "Environment consistency across systems",
+      "Database indexing",
+      "Network routing"
+    ],
+    "correctAnswer": "Environment consistency across systems",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is a container?",
+    "options": [
+      "Lightweight package with application and dependencies",
+      "Virtual machine OS",
+      "Network cable",
+      "Database schema"
+    ],
+    "correctAnswer": "Lightweight package with application and dependencies",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "Which file defines Docker build instructions?",
+    "options": [
+      "docker.json",
+      "build.yaml",
+      "Dockerfile",
+      "config.txt"
+    ],
+    "correctAnswer": "Dockerfile",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Kubernetes?",
+    "options": [
+      "Programming language",
+      "Cloud storage",
+      "Database tool",
+      "System for automating deployment and scaling of containers"
+    ],
+    "correctAnswer": "System for automating deployment and scaling of containers",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Infrastructure as Code (IaC)?",
+    "options": [
+      "Manual server setup",
+      "Hardware repair",
+      "UI design",
+      "Managing infrastructure using configuration files"
+    ],
+    "correctAnswer": "Managing infrastructure using configuration files",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "Which tool is used for Infrastructure as Code?",
+    "options": [
+      "Excel",
+      "Terraform",
+      "Photoshop",
+      "Figma"
+    ],
+    "correctAnswer": "Terraform",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is version control?",
+    "options": [
+      "Tracking and managing changes to code",
+      "UI editing",
+      "Database backup",
+      "Server monitoring"
+    ],
+    "correctAnswer": "Tracking and managing changes to code",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "Which tool is widely used for version control?",
+    "options": [
+      "Ansible",
+      "Docker",
+      "Jenkins",
+      "Git"
+    ],
+    "correctAnswer": "Git",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What does 'git clone' do?",
+    "options": [
+      "Uploads code",
+      "Copies repository to local system",
+      "Runs application",
+      "Deletes repository"
+    ],
+    "correctAnswer": "Copies repository to local system",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is a CI/CD pipeline?",
+    "options": [
+      "Manual process",
+      "Database workflow",
+      "UI layout",
+      "Automated workflow from coding to deployment"
+    ],
+    "correctAnswer": "Automated workflow from coding to deployment",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Jenkins?",
+    "options": [
+      "Operating system",
+      "Cloud storage",
+      "Automation server for CI/CD pipelines",
+      "Code editor"
+    ],
+    "correctAnswer": "Automation server for CI/CD pipelines",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Ansible used for?",
+    "options": [
+      "Programming language",
+      "Configuration management and automation",
+      "Container runtime",
+      "Database tool"
+    ],
+    "correctAnswer": "Configuration management and automation",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is monitoring in DevOps?",
+    "options": [
+      "Designing UI",
+      "Writing code",
+      "Tracking application performance and health",
+      "Creating databases"
+    ],
+    "correctAnswer": "Tracking application performance and health",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "Which tool is used for monitoring?",
+    "options": [
+      "Photoshop",
+      "MySQL",
+      "GitHub",
+      "Prometheus"
+    ],
+    "correctAnswer": "Prometheus",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is logging?",
+    "options": [
+      "Data encryption",
+      "UI animation",
+      "Recording system events for analysis",
+      "Deleting files"
+    ],
+    "correctAnswer": "Recording system events for analysis",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is scalability?",
+    "options": [
+      "Deleting data",
+      "Reducing servers",
+      "Ability to handle increased workload",
+      "Stopping services"
+    ],
+    "correctAnswer": "Ability to handle increased workload",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is load balancing?",
+    "options": [
+      "Blocking traffic",
+      "Distributing traffic across multiple servers",
+      "Encrypting files",
+      "Stopping apps"
+    ],
+    "correctAnswer": "Distributing traffic across multiple servers",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is microservices architecture?",
+    "options": [
+      "Desktop-only software",
+      "Application divided into small independent services",
+      "Single large system",
+      "Offline computing"
+    ],
+    "correctAnswer": "Application divided into small independent services",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is container orchestration?",
+    "options": [
+      "Manual deployment",
+      "Managing multiple containers automatically",
+      "Database migration",
+      "Code editing"
+    ],
+    "correctAnswer": "Managing multiple containers automatically",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is rollback in deployment?",
+    "options": [
+      "Updating hardware",
+      "Deleting software",
+      "Reverting to previous stable version",
+      "Stopping testing"
+    ],
+    "correctAnswer": "Reverting to previous stable version",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is blue-green deployment?",
+    "options": [
+      "Single deployment",
+      "Switching traffic between two environments safely",
+      "Offline installation",
+      "Manual testing"
+    ],
+    "correctAnswer": "Switching traffic between two environments safely",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is canary deployment?",
+    "options": [
+      "No testing",
+      "Manual rollout",
+      "Releasing updates to small user group first",
+      "Full deployment instantly"
+    ],
+    "correctAnswer": "Releasing updates to small user group first",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is automation?",
+    "options": [
+      "Manual configuration",
+      "Reducing manual work using scripts/tools",
+      "Hardware repair",
+      "UI editing"
+    ],
+    "correctAnswer": "Reducing manual work using scripts/tools",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is artifact in DevOps?",
+    "options": [
+      "Database record",
+      "Network cable",
+      "Compiled output stored for deployment",
+      "UI layout"
+    ],
+    "correctAnswer": "Compiled output stored for deployment",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is repository?",
+    "options": [
+      "Database index",
+      "Cloud server",
+      "Local folder only",
+      "Storage location for source code"
+    ],
+    "correctAnswer": "Storage location for source code",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is branching in Git?",
+    "options": [
+      "Creating separate line of development",
+      "Running builds",
+      "Deleting code",
+      "Monitoring apps"
+    ],
+    "correctAnswer": "Creating separate line of development",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is merge in Git?",
+    "options": [
+      "Stopping pipeline",
+      "Removing commits",
+      "Encrypting data",
+      "Combining changes from branches"
+    ],
+    "correctAnswer": "Combining changes from branches",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Dev environment?",
+    "options": [
+      "Production server",
+      "Monitoring tool",
+      "Backup storage",
+      "Environment used for development testing"
+    ],
+    "correctAnswer": "Environment used for development testing",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is staging environment?",
+    "options": [
+      "Database server",
+      "Live environment",
+      "Pre-production testing environment",
+      "Local editor"
+    ],
+    "correctAnswer": "Pre-production testing environment",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is production environment?",
+    "options": [
+      "Backup system",
+      "Development IDE",
+      "Live environment used by end users",
+      "Testing setup"
+    ],
+    "correctAnswer": "Live environment used by end users",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is server provisioning?",
+    "options": [
+      "Setting up servers automatically",
+      "Testing apps",
+      "Coding UI",
+      "Deleting servers"
+    ],
+    "correctAnswer": "Setting up servers automatically",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is configuration management?",
+    "options": [
+      "Database indexing",
+      "Maintaining system consistency automatically",
+      "UI optimization",
+      "Manual updates"
+    ],
+    "correctAnswer": "Maintaining system consistency automatically",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Docker image?",
+    "options": [
+      "Server log",
+      "Read-only template used to create containers",
+      "Database schema",
+      "Running container"
+    ],
+    "correctAnswer": "Read-only template used to create containers",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is Docker container lifecycle?",
+    "options": [
+      "UI process",
+      "Network routing",
+      "Database workflow",
+      "Stages from creation to execution and removal"
+    ],
+    "correctAnswer": "Stages from creation to execution and removal",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is cloud deployment?",
+    "options": [
+      "Local installation",
+      "Running applications on cloud infrastructure",
+      "Hardware upgrade",
+      "Offline coding"
+    ],
+    "correctAnswer": "Running applications on cloud infrastructure",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is auto-scaling?",
+    "options": [
+      "Stopping services",
+      "Automatically adjusting resources based on demand",
+      "Fixed servers",
+      "Manual scaling"
+    ],
+    "correctAnswer": "Automatically adjusting resources based on demand",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is observability?",
+    "options": [
+      "Database cleanup",
+      "UI design",
+      "Code formatting",
+      "Understanding system state using logs, metrics, and traces"
+    ],
+    "correctAnswer": "Understanding system state using logs, metrics, and traces",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is DevSecOps?",
+    "options": [
+      "UI development",
+      "Integrating security into DevOps practices",
+      "Manual testing",
+      "Database tuning"
+    ],
+    "correctAnswer": "Integrating security into DevOps practices",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is pipeline failure?",
+    "options": [
+      "Error occurring during automated workflow",
+      "Database backup",
+      "Successful deployment",
+      "UI bug"
+    ],
+    "correctAnswer": "Error occurring during automated workflow",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is YAML used for in DevOps?",
+    "options": [
+      "Programming language",
+      "Database query",
+      "Configuration files for automation pipelines",
+      "Image format"
+    ],
+    "correctAnswer": "Configuration files for automation pipelines",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is container registry?",
+    "options": [
+      "Database table",
+      "Operating system",
+      "Storage for container images",
+      "Code editor"
+    ],
+    "correctAnswer": "Storage for container images",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is GitHub Actions?",
+    "options": [
+      "Cloud storage",
+      "IDE plugin",
+      "Database engine",
+      "Automation tool for CI/CD workflows"
+    ],
+    "correctAnswer": "Automation tool for CI/CD workflows",
+    "difficulty": "medium",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is infrastructure monitoring?",
+    "options": [
+      "Tracking servers and system resources",
+      "UI testing",
+      "Code writing",
+      "App design"
+    ],
+    "correctAnswer": "Tracking servers and system resources",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is fault tolerance?",
+    "options": [
+      "System shutdown",
+      "Manual restart",
+      "System continues working despite failures",
+      "Data deletion"
+    ],
+    "correctAnswer": "System continues working despite failures",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is high availability?",
+    "options": [
+      "Manual updates",
+      "Offline mode",
+      "Ensuring systems remain operational with minimal downtime",
+      "Local storage"
+    ],
+    "correctAnswer": "Ensuring systems remain operational with minimal downtime",
+    "difficulty": "hard",
+    "topic": "DevOps"
+  },
+  {
+    "question": "What is deployment automation?",
+    "options": [
+      "Manual installation",
+      "Code editing",
+      "Hardware setup",
+      "Automatically releasing applications using pipelines"
+    ],
+    "correctAnswer": "Automatically releasing applications using pipelines",
+    "difficulty": "easy",
+    "topic": "DevOps"
+  }
+]
